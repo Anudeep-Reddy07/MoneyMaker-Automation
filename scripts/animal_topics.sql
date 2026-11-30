@@ -4635,7 +4635,7 @@ The eggs hatch at night, and the larvae swim to the water surface where they dri
 Adult H. gammarus live on the continental shelf at depths of 0–150 metres (0–492 ft), although not normally deeper than 50 m (160 ft). They prefer hard substrates, such as rocks or hard mud, and live in holes or crevices, emerging at night to feed.
 The diet of H. gammarus mostly consists of other benthic invertebrates. These include crabs, molluscs, sea urchins, starfish and polychaete worms.
 The three clawed-lobster species Homarus gammarus, H. americanus and Nephrops norvegicus are hosts to the three known species of the animal phylum Cycliophora; the species on H. gammarus has not been described.
-Homarus gammarus is susceptible to the disease gaffkaemia, caused by the bacterium Aerococcus viridans. Although it is frequently found in American lobsters, the disease has only been seen in captive H. gammarus, where prior occupation of the tanks by H. americanus could not be ruled out.','["common lobster", "lobster cooking"]',NULL,'done',1,'active',NULL,0,NULL,'2026-11-27T02:49:57.074630+00:00','wikidata_living');
+Homarus gammarus is susceptible to the disease gaffkaemia, caused by the bacterium Aerococcus viridans. Although it is frequently found in American lobsters, the disease has only been seen in captive H. gammarus, where prior occupation of the tanks by H. americanus could not be ruled out.','["common lobster", "lobster cooking"]',NULL,'done',1,'active',NULL,1,'2026-11-30T08:57:09.283334+00:00','2026-11-27T02:49:57.074630+00:00','wikidata_living');
 INSERT INTO "species" VALUES(1246,'Q282242','Anhinga melanogaster','Oriental darter','Oriental darter',0,50,2957,3.4709981696608736e+00,1.0,'The Oriental darter (Anhinga melanogaster) is a water bird of tropical South Asia and Southeast Asia. It has a long and slender neck with a straight, pointed bill and, like the cormorant, it hunts for fish while its body is submerged in water. It spears a fish underwater, bringing it above the surface, tossing and juggling it before swallowing the fish head first. The body remains submerged as it swims, and the slender neck alone is visible above the water, which accounts for the colloquial name of snakebird. Like the cormorants, it has wettable feathers and it is often found perched on a rock or branch with its wings held open to dry.
 
 == Description ==
@@ -30181,6 +30181,7 @@ INSERT INTO "facts" VALUES(3,181,'In the 1970s, Asian black bears were reported 
 INSERT INTO "facts" VALUES(30,1226,'They can survive without drinking water because their prey provides all needed moisture.','water independent diet','2026-11-28T08:23:44.505667+00:00');
 INSERT INTO "facts" VALUES(31,971,'All members of a giant otter group, including older siblings, cooperate to catch fish for the pups.','cooperative hunting care','2026-11-28T18:25:25.215169+00:00');
 INSERT INTO "facts" VALUES(32,765,'Brant chicks are able to walk, swim, and feed within just one day after hatching.','precocious chick development','2026-11-29T07:55:27.385839+00:00');
+INSERT INTO "facts" VALUES(33,1245,'In life Homarus gammarus is blue, but it turns bright red only when cooked.','color change when cooked','2026-11-30T08:57:09.283334+00:00');
 INSERT INTO "facts" VALUES(4,173,'During heavy rains from March to June, golden toads bred explosively, with males clasping any nearby individual before identifying its sex.','explosive rain breeding','2026-11-11T07:02:51.754409+00:00');
 INSERT INTO "facts" VALUES(5,104,'A male nightingale’s song can include an average of 190 distinct song types, with a maximum of about 250.','average song types count','2026-11-11T18:02:02.418491+00:00');
 INSERT INTO "facts" VALUES(6,314,'Gharials swallow stones weighing up to 4.5 kg, likely to aid digestion or regulate buoyancy.','gastroliths for digestion buoyancy','2026-11-12T07:40:48.263826+00:00');
@@ -30259,6 +30260,7 @@ INSERT INTO "topics" VALUES(160,1179,29,'Why the Steller''s Eider Courts in Comp
 INSERT INTO "topics" VALUES(161,1226,30,'How Kit Foxes Thrive Without Drinking Water','how kit foxes thrive without drinking water','reserved',0,0,'46125566730','2026-11-28T08:23:44.505667+00:00','2026-11-28T08:23:44.505667+00:00');
 INSERT INTO "topics" VALUES(162,971,31,'How Giant Otters All Pitch In to Feed Their Young','how giant otters all pitch in to feed their young','reserved',0,0,'46175718151','2026-11-28T18:25:25.215169+00:00','2026-11-28T18:25:25.215169+00:00');
 INSERT INTO "topics" VALUES(163,765,32,'How Brant Goslings Master Survival in One Day','how brant goslings master survival in one day','reserved',0,0,'46240148088','2026-11-29T07:55:27.385839+00:00','2026-11-29T07:55:27.385839+00:00');
+INSERT INTO "topics" VALUES(164,1245,33,'Why the Common Lobster Turns Red Only After Cooking','why the common lobster turns red only after cooking','reserved',0,0,'46386007914','2026-11-30T08:57:09.283334+00:00','2026-11-30T08:57:09.283334+00:00');
 INSERT INTO "topics" VALUES(17,NULL,NULL,'The bird that flies nonstop for 11 days straight','the bird that flies nonstop for 11 days straight','published',0,1,NULL,'2026-09-22T11:10:24.052387+00:00','2026-09-22T11:10:24.052387+00:00');
 INSERT INTO "topics" VALUES(18,NULL,NULL,'The fish that survives crushing deep-sea pressure','the fish that survives crushing deep sea pressure','published',0,1,NULL,'2026-09-22T16:34:45.830416+00:00','2026-09-22T16:34:45.830416+00:00');
 INSERT INTO "topics" VALUES(19,NULL,NULL,'The anglerfish that lures prey with its own light','the anglerfish that lures prey with its own light','published',0,1,NULL,'2026-09-22T21:02:01.525713+00:00','2026-09-22T21:02:01.525713+00:00');
@@ -30350,7 +30352,7 @@ INSERT INTO "topics" VALUES(96,NULL,NULL,'Glowing Dragonfish: How Its Light Lure
 INSERT INTO "topics" VALUES(97,NULL,NULL,'Mossy Frog''s Toxic Skin: Nature''s Deadliest Defense','mossy frog s toxic skin nature s deadliest defense','published',0,1,NULL,'2026-10-18T09:51:26.748306+00:00','2026-10-18T09:51:26.748306+00:00');
 INSERT INTO "topics" VALUES(98,NULL,NULL,'How Gharial''s Needle‑Sharp Snout Slices Fish Instantly','how gharial s needle sharp snout slices fish instantly','published',0,1,NULL,'2026-10-18T14:07:52.138398+00:00','2026-10-18T14:07:52.138398+00:00');
 INSERT INTO "topics" VALUES(99,NULL,NULL,'Cheetah''s Secret Sprint Boost: How It Hits 70 MPH','cheetah s secret sprint boost how it hits 70 mph','published',0,1,NULL,'2026-10-18T18:16:00.393218+00:00','2026-10-18T18:16:00.393218+00:00');
-INSERT INTO "sqlite_sequence" VALUES('facts',32);
+INSERT INTO "sqlite_sequence" VALUES('facts',33);
 INSERT INTO "sqlite_sequence" VALUES('groups',18);
 INSERT INTO "sqlite_sequence" VALUES('species',1440);
-INSERT INTO "sqlite_sequence" VALUES('topics',163);
+INSERT INTO "sqlite_sequence" VALUES('topics',164);
