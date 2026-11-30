@@ -2458,7 +2458,7 @@ A fertilized man o'' war egg develops into a planula that buds off new zooids as
 == Ecology ==
 
 === Habitat ===
-The Portuguese man o'' war is a member of the neuston, organisms that live on the surface of bodies of water. This community is exposed to a unique set of environmental conditions including prolonged exposure to intense ultraviolet light, risk of desiccation, and rough sea conditions. The gas-filled bladder, or pneumatophore, remains at the surface, while the remainder is submerged. The animal has no means of propulsion; it moves passively, driven by the winds, currents, and tides. Winds can drive them into bays or onto beaches. The Portuguese man o'' war is well known to beachgoers for the painful stings delivered by its tentacles. Because they can sting while beached, the discovery of a man o'' war washed up on a beach may lead to the closure of the beach.','["Portuguese man o'' war", "jellyfish", "siphonophore"]',NULL,'done',1,'active',NULL,0,NULL,'2026-11-25T03:31:56.714820+00:00','wikidata_living');
+The Portuguese man o'' war is a member of the neuston, organisms that live on the surface of bodies of water. This community is exposed to a unique set of environmental conditions including prolonged exposure to intense ultraviolet light, risk of desiccation, and rough sea conditions. The gas-filled bladder, or pneumatophore, remains at the surface, while the remainder is submerged. The animal has no means of propulsion; it moves passively, driven by the winds, currents, and tides. Winds can drive them into bays or onto beaches. The Portuguese man o'' war is well known to beachgoers for the painful stings delivered by its tentacles. Because they can sting while beached, the discovery of a man o'' war washed up on a beach may lead to the closure of the beach.','["Portuguese man o'' war", "jellyfish", "siphonophore"]',NULL,'done',1,'active',NULL,1,'2026-11-30T14:15:16.905148+00:00','2026-11-25T03:31:56.714820+00:00','wikidata_living');
 INSERT INTO "species" VALUES(1122,'Q204111','Ixobrychus cinnamomeus','Cinnamon bittern','Cinnamon bittern',0,52,1754,3.24427712080184305e+00,1.0,'The cinnamon bittern (Botaurus cinnamomeus) or chestnut bittern is a small Old World bittern, breeding in tropical and subtropical Asia from India east to China and Indonesia. It is mainly resident, but some northern birds migrate short distances. This species was formerly placed in the genus Ixobrychus.
 
 == Description ==
@@ -30182,6 +30182,7 @@ INSERT INTO "facts" VALUES(30,1226,'They can survive without drinking water beca
 INSERT INTO "facts" VALUES(31,971,'All members of a giant otter group, including older siblings, cooperate to catch fish for the pups.','cooperative hunting care','2026-11-28T18:25:25.215169+00:00');
 INSERT INTO "facts" VALUES(32,765,'Brant chicks are able to walk, swim, and feed within just one day after hatching.','precocious chick development','2026-11-29T07:55:27.385839+00:00');
 INSERT INTO "facts" VALUES(33,1245,'In life Homarus gammarus is blue, but it turns bright red only when cooked.','color change when cooked','2026-11-30T08:57:09.283334+00:00');
+INSERT INTO "facts" VALUES(34,1121,'The Portuguese man o'' war is a colonial organism composed of many genetically identical zooids that function like organs.','colonial genetically identical zooids','2026-11-30T14:15:16.905148+00:00');
 INSERT INTO "facts" VALUES(4,173,'During heavy rains from March to June, golden toads bred explosively, with males clasping any nearby individual before identifying its sex.','explosive rain breeding','2026-11-11T07:02:51.754409+00:00');
 INSERT INTO "facts" VALUES(5,104,'A male nightingale’s song can include an average of 190 distinct song types, with a maximum of about 250.','average song types count','2026-11-11T18:02:02.418491+00:00');
 INSERT INTO "facts" VALUES(6,314,'Gharials swallow stones weighing up to 4.5 kg, likely to aid digestion or regulate buoyancy.','gastroliths for digestion buoyancy','2026-11-12T07:40:48.263826+00:00');
@@ -30261,6 +30262,7 @@ INSERT INTO "topics" VALUES(161,1226,30,'How Kit Foxes Thrive Without Drinking W
 INSERT INTO "topics" VALUES(162,971,31,'How Giant Otters All Pitch In to Feed Their Young','how giant otters all pitch in to feed their young','reserved',0,0,'46175718151','2026-11-28T18:25:25.215169+00:00','2026-11-28T18:25:25.215169+00:00');
 INSERT INTO "topics" VALUES(163,765,32,'How Brant Goslings Master Survival in One Day','how brant goslings master survival in one day','reserved',0,0,'46240148088','2026-11-29T07:55:27.385839+00:00','2026-11-29T07:55:27.385839+00:00');
 INSERT INTO "topics" VALUES(164,1245,33,'Why the Common Lobster Turns Red Only After Cooking','why the common lobster turns red only after cooking','reserved',0,0,'46386007914','2026-11-30T08:57:09.283334+00:00','2026-11-30T08:57:09.283334+00:00');
+INSERT INTO "topics" VALUES(165,1121,34,'Why the Portuguese Man O'' War Is a Living Colony','why the portuguese man o war is a living colony','reserved',0,0,'46436790729','2026-11-30T14:15:16.905148+00:00','2026-11-30T14:15:16.905148+00:00');
 INSERT INTO "topics" VALUES(17,NULL,NULL,'The bird that flies nonstop for 11 days straight','the bird that flies nonstop for 11 days straight','published',0,1,NULL,'2026-09-22T11:10:24.052387+00:00','2026-09-22T11:10:24.052387+00:00');
 INSERT INTO "topics" VALUES(18,NULL,NULL,'The fish that survives crushing deep-sea pressure','the fish that survives crushing deep sea pressure','published',0,1,NULL,'2026-09-22T16:34:45.830416+00:00','2026-09-22T16:34:45.830416+00:00');
 INSERT INTO "topics" VALUES(19,NULL,NULL,'The anglerfish that lures prey with its own light','the anglerfish that lures prey with its own light','published',0,1,NULL,'2026-09-22T21:02:01.525713+00:00','2026-09-22T21:02:01.525713+00:00');
@@ -30352,7 +30354,7 @@ INSERT INTO "topics" VALUES(96,NULL,NULL,'Glowing Dragonfish: How Its Light Lure
 INSERT INTO "topics" VALUES(97,NULL,NULL,'Mossy Frog''s Toxic Skin: Nature''s Deadliest Defense','mossy frog s toxic skin nature s deadliest defense','published',0,1,NULL,'2026-10-18T09:51:26.748306+00:00','2026-10-18T09:51:26.748306+00:00');
 INSERT INTO "topics" VALUES(98,NULL,NULL,'How Gharial''s Needle‑Sharp Snout Slices Fish Instantly','how gharial s needle sharp snout slices fish instantly','published',0,1,NULL,'2026-10-18T14:07:52.138398+00:00','2026-10-18T14:07:52.138398+00:00');
 INSERT INTO "topics" VALUES(99,NULL,NULL,'Cheetah''s Secret Sprint Boost: How It Hits 70 MPH','cheetah s secret sprint boost how it hits 70 mph','published',0,1,NULL,'2026-10-18T18:16:00.393218+00:00','2026-10-18T18:16:00.393218+00:00');
-INSERT INTO "sqlite_sequence" VALUES('facts',33);
+INSERT INTO "sqlite_sequence" VALUES('facts',34);
 INSERT INTO "sqlite_sequence" VALUES('groups',18);
 INSERT INTO "sqlite_sequence" VALUES('species',1440);
-INSERT INTO "sqlite_sequence" VALUES('topics',164);
+INSERT INTO "sqlite_sequence" VALUES('topics',165);
