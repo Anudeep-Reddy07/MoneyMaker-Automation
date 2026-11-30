@@ -20,6 +20,7 @@ Optional environment variables:
                              animal-content set. Defaults to "general" (original
                              behaviour) when unset — matches the same variable
                              already set by pick_topic.py / animal-video.yml.
+    YOUTUBE_PUBLISH_AT      RFC 3339 UTC time for a scheduled private upload.
 """
 
 from __future__ import annotations
@@ -44,6 +45,23 @@ NICHE = os.environ.get("TOPIC_NICHE", "general").strip().lower()
 # YouTube video category IDs.
 CATEGORY_SCIENCE_TECH = "28"
 CATEGORY_PETS_ANIMALS = "15"
+
+
+def _is_publish_at_rejection(response: requests.Response) -> bool:
+    if response.status_code != 400:
+        return False
+    try:
+        errors = response.json().get("error", {}).get("errors", [])
+    except (ValueError, AttributeError):
+        return False
+    return any(
+        any(
+            marker in str(error.get("reason", "")).lower()
+            for marker in ("publishat", "invalidpublishat")
+        )
+        for error in errors
+        if isinstance(error, dict)
+    )
 
 
 def get_access_token(
@@ -84,6 +102,7 @@ def upload_video(
     privacy_status: str = "public",
 ) -> dict:
     """Upload a video using the YouTube resumable-upload protocol."""
+    publish_at = os.environ.get("YOUTUBE_PUBLISH_AT", "").strip()
     metadata = {
         "snippet": {
             "title": title[:100],  # YouTube title limit
@@ -97,6 +116,9 @@ def upload_video(
             "embeddable": True,
         },
     }
+    if publish_at:
+        metadata["status"]["privacyStatus"] = "private"
+        metadata["status"]["publishAt"] = publish_at
 
     file_size = os.path.getsize(video_file)
     print(
@@ -116,6 +138,27 @@ def upload_video(
         json=metadata,
         timeout=30,
     )
+    if publish_at and _is_publish_at_rejection(init_resp):
+        print(
+            "publishAt rejected, uploading with the previous behaviour",
+            file=sys.stderr,
+        )
+        metadata["status"] = {
+            "privacyStatus": privacy_status,
+            "selfDeclaredMadeForKids": False,
+            "embeddable": True,
+        }
+        init_resp = requests.post(
+            f"{YOUTUBE_UPLOAD_URL}?uploadType=resumable&part=snippet,status",
+            headers={
+                "Authorization": f"Bearer {access_token}",
+                "Content-Type": "application/json; charset=utf-8",
+                "X-Upload-Content-Length": str(file_size),
+                "X-Upload-Content-Type": "video/mp4",
+            },
+            json=metadata,
+            timeout=30,
+        )
     if init_resp.status_code not in (200, 308):
         print(
             f"ERROR: Upload init failed ({init_resp.status_code}): {init_resp.text}",

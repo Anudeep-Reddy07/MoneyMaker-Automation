@@ -2,14 +2,22 @@ name: Animal Generator Claude
 
 on:
   schedule:
-    # 4 videos/day at fixed active-hours slots (UTC 00:40, 05:40, 10:40, 15:40
-    # = IST 06:10, 11:10, 16:10, 21:10). Fewer, better-timed uploads during
-    # peak viewing hours outperform 8 evenly-spread triggers that hit dead-zones
-    # (midnight, 3 AM IST). The 12 AM–4 AM IST gate below also blocks the
-    # near-midnight UTC slot if the runner starts late.
-    - cron: '40 0,5,10,15 * * *'
+    # Start about 2 hours before the publish slots 10:30, 13:00, 15:30 and
+    # 18:00 IST; GitHub cron uses UTC.
+    - cron: '7 3 * * *'
+    - cron: '37 5 * * *'
+    - cron: '7 8 * * *'
+    - cron: '37 10 * * *'
   workflow_dispatch:
     inputs:
+      publish_timing:
+        description: 'Publish immediately or schedule at the next configured slot'
+        required: false
+        type: choice
+        options:
+          - now
+          - scheduled
+        default: now
       topic:
         description: 'Manual topic override (leave empty to pick automatically)'
         required: false
@@ -33,6 +41,8 @@ jobs:
   generate-and-upload:
     runs-on: ubuntu-latest
     timeout-minutes: 45
+    env:
+      PUBLISH_SLOTS_IST: '10:30,13:00,15:30,18:00'
 
     permissions:
       contents: write  # Required to push topic_history.json back to the repo.
@@ -214,6 +224,20 @@ jobs:
       - name: Mark generated
         if: steps.time_check.outputs.skip_run != 'true' && steps.generate.outputs.video_file != '' && hashFiles(format('{0}/animal_topic_id.txt', runner.temp)) != ''
         run: PYTHONPATH=scripts uv run python -m animal_topics.cli mark-generated --topic-id "$(cat $RUNNER_TEMP/animal_topic_id.txt)" --task-id "${{ steps.generate.outputs.task_id }}" --video-file "${{ steps.generate.outputs.video_file }}"
+
+      - name: Set scheduled publish time
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.publish_timing == 'scheduled')
+        run: |
+          PUBLISH_AT_FILE="$RUNNER_TEMP/publish_at.txt"
+          uv run python scripts/next_publish_slot.py > "$PUBLISH_AT_FILE"
+          LINE_COUNT=$(wc -l < "$PUBLISH_AT_FILE" | tr -d ' ')
+          PUBLISH_AT=$(cat "$PUBLISH_AT_FILE")
+          if [ "$LINE_COUNT" -ne 1 ] || [ -z "$PUBLISH_AT" ]; then
+            echo "::error::Publish slot script must output exactly one non-empty line"
+            exit 1
+          fi
+          echo "YOUTUBE_PUBLISH_AT=$PUBLISH_AT" >> "$GITHUB_ENV"
+          echo "scheduled publish at $PUBLISH_AT"
 
       # ── Upload to YouTube ─────────────────────────────────────────────
       - name: Upload to YouTube
