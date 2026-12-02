@@ -8007,7 +8007,7 @@ Some observations on the habits of Eld''s deer common to all three subspecies ar
 
 active most of the time; they seek shelter from the midday sun and migrate for short periods seeking water in the dry season and food in the growing season
 seek areas that are seasonally burned in search of new grasses that grow after the burn
-their diets comprise a variety of grasses, herbaceous plants, and shoots, grasses, fruit and wetland plants and they poach into cultivated crops to graze and browse in nearby fields of rice, lentils, maize, peas and grapes.','["Eld''s deer", "brow-antlered deer", "thamin"]',NULL,'done',1,'active',NULL,0,NULL,'2026-11-30T01:55:30.674385+00:00','wikidata_living');
+their diets comprise a variety of grasses, herbaceous plants, and shoots, grasses, fruit and wetland plants and they poach into cultivated crops to graze and browse in nearby fields of rice, lentils, maize, peas and grapes.','["Eld''s deer", "brow-antlered deer", "thamin"]',NULL,'done',1,'active',NULL,1,'2026-12-02T08:14:23.433068+00:00','2026-11-30T01:55:30.674385+00:00','wikidata_living');
 INSERT INTO "species" VALUES(1423,'Q650126','Marmota bobak','Bobak marmot','Bobak marmot',0,48,2284,3.35888620440586915e+00,1.0,'The bobak marmot (Marmota bobak), also known as the steppe marmot, is a species of marmot that inhabits the steppes of Eastern Europe and Central Asia. It is a social animal and inhabits steppe grassland, including cultivated field borders. It hibernates for more than half the year. Litter sizes average about five offspring and it takes three years for the young marmots to reach sexual maturity. Male offspring leave the home colony after their second winter, and about 60% of mature females give birth in any one year.
 
 
@@ -31347,6 +31347,7 @@ INSERT INTO "facts" VALUES(33,1245,'In life Homarus gammarus is blue, but it tur
 INSERT INTO "facts" VALUES(34,1121,'The Portuguese man o'' war is a colonial organism composed of many genetically identical zooids that function like organs.','colonial genetically identical zooids','2026-11-30T14:15:16.905148+00:00');
 INSERT INTO "facts" VALUES(35,184,'The ocelot is an efficient climber, leaper and swimmer, allowing it to navigate trees, jump across gaps and cross water bodies.','climbing leaping swimming','2026-12-02T00:13:32.174243+00:00');
 INSERT INTO "facts" VALUES(36,1326,'The leaf‑forming fundatrix injects saliva into a leaf to create a gall where it lays eggs parthenogenetically.','fundatrix creates leaf gall','2026-12-02T05:42:05.285130+00:00');
+INSERT INTO "facts" VALUES(37,1422,'During the rutting season, males compete with each other to gain control of a harem of females.','male harem competition','2026-12-02T08:14:23.433068+00:00');
 INSERT INTO "facts" VALUES(4,173,'During heavy rains from March to June, golden toads bred explosively, with males clasping any nearby individual before identifying its sex.','explosive rain breeding','2026-11-11T07:02:51.754409+00:00');
 INSERT INTO "facts" VALUES(5,104,'A male nightingale’s song can include an average of 190 distinct song types, with a maximum of about 250.','average song types count','2026-11-11T18:02:02.418491+00:00');
 INSERT INTO "facts" VALUES(6,314,'Gharials swallow stones weighing up to 4.5 kg, likely to aid digestion or regulate buoyancy.','gastroliths for digestion buoyancy','2026-11-12T07:40:48.263826+00:00');
@@ -31429,6 +31430,7 @@ INSERT INTO "topics" VALUES(164,1245,33,'Why the Common Lobster Turns Red Only A
 INSERT INTO "topics" VALUES(165,1121,34,'Why the Portuguese Man O'' War Is a Living Colony','why the portuguese man o war is a living colony','reserved',0,0,'46436790729','2026-11-30T14:15:16.905148+00:00','2026-11-30T14:15:16.905148+00:00');
 INSERT INTO "topics" VALUES(166,184,35,'How the Ocelot Masters Climbing, Leaping, and Swimming','how the ocelot masters climbing leaping and swimming','reserved',0,0,'46776895916','2026-12-02T00:13:32.174243+00:00','2026-12-02T00:13:32.174243+00:00');
 INSERT INTO "topics" VALUES(167,1326,36,'The Fundatrix That Crafts Leaf Galls for Phylloxera','the fundatrix that crafts leaf galls for phylloxera','reserved',0,0,'46818938796','2026-12-02T05:42:05.285130+00:00','2026-12-02T05:42:05.285130+00:00');
+INSERT INTO "topics" VALUES(168,1422,37,'Why Eld''s Deer Males Battle for Harem Control','why eld s deer males battle for harem control','reserved',0,0,'46839371948','2026-12-02T08:14:23.433068+00:00','2026-12-02T08:14:23.433068+00:00');
 INSERT INTO "topics" VALUES(17,NULL,NULL,'The bird that flies nonstop for 11 days straight','the bird that flies nonstop for 11 days straight','published',0,1,NULL,'2026-09-22T11:10:24.052387+00:00','2026-09-22T11:10:24.052387+00:00');
 INSERT INTO "topics" VALUES(18,NULL,NULL,'The fish that survives crushing deep-sea pressure','the fish that survives crushing deep sea pressure','published',0,1,NULL,'2026-09-22T16:34:45.830416+00:00','2026-09-22T16:34:45.830416+00:00');
 INSERT INTO "topics" VALUES(19,NULL,NULL,'The anglerfish that lures prey with its own light','the anglerfish that lures prey with its own light','published',0,1,NULL,'2026-09-22T21:02:01.525713+00:00','2026-09-22T21:02:01.525713+00:00');
@@ -31520,7 +31522,7 @@ INSERT INTO "topics" VALUES(96,NULL,NULL,'Glowing Dragonfish: How Its Light Lure
 INSERT INTO "topics" VALUES(97,NULL,NULL,'Mossy Frog''s Toxic Skin: Nature''s Deadliest Defense','mossy frog s toxic skin nature s deadliest defense','published',0,1,NULL,'2026-10-18T09:51:26.748306+00:00','2026-10-18T09:51:26.748306+00:00');
 INSERT INTO "topics" VALUES(98,NULL,NULL,'How Gharial''s Needle‑Sharp Snout Slices Fish Instantly','how gharial s needle sharp snout slices fish instantly','published',0,1,NULL,'2026-10-18T14:07:52.138398+00:00','2026-10-18T14:07:52.138398+00:00');
 INSERT INTO "topics" VALUES(99,NULL,NULL,'Cheetah''s Secret Sprint Boost: How It Hits 70 MPH','cheetah s secret sprint boost how it hits 70 mph','published',0,1,NULL,'2026-10-18T18:16:00.393218+00:00','2026-10-18T18:16:00.393218+00:00');
-INSERT INTO "sqlite_sequence" VALUES('facts',36);
+INSERT INTO "sqlite_sequence" VALUES('facts',37);
 INSERT INTO "sqlite_sequence" VALUES('groups',18);
 INSERT INTO "sqlite_sequence" VALUES('species',1500);
-INSERT INTO "sqlite_sequence" VALUES('topics',167);
+INSERT INTO "sqlite_sequence" VALUES('topics',168);
