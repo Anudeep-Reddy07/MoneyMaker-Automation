@@ -9,10 +9,10 @@ DELETE FROM "sqlite_sequence";
 INSERT INTO "meta" VALUES('enrich_reset_v2','1');
 INSERT INTO "meta" VALUES('enrich_reset_v3','1');
 INSERT INTO "meta" VALUES('extinct_min_sitelinks','15');
-INSERT INTO "meta" VALUES('extinct_offset','1116');
+INSERT INTO "meta" VALUES('extinct_offset','1198');
 INSERT INTO "meta" VALUES('legacy_migrated','1');
 INSERT INTO "meta" VALUES('living_min_sitelinks','20');
-INSERT INTO "meta" VALUES('living_offset','1941');
+INSERT INTO "meta" VALUES('living_offset','2018');
 INSERT INTO "meta" VALUES('name_fix_v1','1');
 INSERT INTO "meta" VALUES('text_refresh_v1','1');
 INSERT INTO "meta" VALUES('wishlist_unresolved','[]');
@@ -9439,6 +9439,214 @@ Timeline of ceratopsian research
 
 
 == References ==','["museum skeleton", "dinosaur fossil"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-01T09:23:11.619614+00:00','wikidata_extinct');
+INSERT INTO "species" VALUES(1501,'Q476350','Limnodromus scolopaceus','Long-billed dowitcher','Long-billed dowitcher',0,47,1632,3.21298618473666808e+00,1.0,'The long-billed dowitcher (Limnodromus scolopaceus) is a medium-sized shorebird with a relatively long bill belonging to the sandpiper family, Scolopacidae. In breeding plumage, adults are characterized by a rufous head and underparts with a darker mottled back and a large white upper rump only seen in flight. They feed in various freshwater habitats with their bill underwater in a "sewing machine" motion and have a mating display where males chase females in flight. The genus, Limnodromus is  Ancient Greek  from limne, "marsh" and dromos, "racer". The specific scolopaceus is Neo-Latin for "snipe-like", from Latin scolopax, scolopacis, a snipe or woodcock. The English name is from Iroquois and was first recorded in 1841.
+The long-billed dowitcher is similar in appearance to the short-billed dowitcher and was only recognized as a separate species in 1950. Between the two, the best disting
+
+== Description ==
+The long-billed dowitcher is a medium-sized, stocky sandpiper with a bill about twice the length of its head. In all plumages, the long-billed dowitcher has a whitish supercilium and dark loral stripe that continuous past the eye. The tail is barred black and white with the black being almost twice the width of the white and a large distinctive white rump which extends up to the middle of its back.
+Long-billed dowitcher are in breeding plumage from approximately May to late August or early September. In breeding plumage, adults are characterized by a dark crown on top of their head and a rufous neck, chest, and belly underneath with black bars on their breast and white barring on flanks when plumage is fresh. The older the feathers get the less the black bars may appear leaving the breast dark redish. The crown and the back are a mix of brown, black and buff markings. Wings and upper-bac
+
+== Habitat and distribution ==
+
+=== Breeding ===
+In North America, the long-billed dowitcher breeds mainly throughout western and northern Alaska along the coast from Hooper Bay to w. Mackenzie and south to the foothills of Brooks Range. In this range, while nesting it greatly prefers wet, grass or sedge freshwater meadows but it is also sometimes confined to marshes and will move to lakes, ponds, or estuaries to forage after nesting. In eastern Siberia it breeds from the lower Yana River to Chukotka Peninsula and Anadyr Lowlands with an apparent westward expansion in Russia, also commonly nesting along Bering Sea and inland along rivers draining into the East Arctic Sea of Siberia.
+
+=== Non-breeding ===
+During the non-breeding season, its range has been difficult to determine due to its similarity to Short-billed dowitchers in winter plumage, especially in areas where both species overlap in which case most birds are identified as "dowitchers". Along the Pacific coast however, it winters in various locations from south-western British Columbia to Baja California, also moving inland to Arizona, New Mexico, Texas, and south to Mexico. Along the Atlantic coast, it winters from North Carolina to Florida, also moving west along the Gulf Coast to Mississippi, Louisiana, and Texas. In the winter, this bird can be found in a much larger variety of habitats ranging from mudflats, flooded wetlands, wet meadows and fields to various lakes and marshes preferring water less than three inches deep. In general, long-billed dowitchers seem to prefer fresh over salt water and muddy over sandy habitats i
+
+== Behaviour ==
+
+=== Diet and foraging ===
+Long-billed dowitchers forage by jabbing or probing with a characteristic "sewing machine" motion in shallow water or on wet mud, often with their heads underwater and using tactile receptors on the tip of their bill to locate prey by touch. The long-billed dowitcher, during breeding, consumes large quantities of chironomidae larva and larva of other insects with occasional plant matter and seeds. During migration and in their wintering region, the long-billed dowitcher consumes a far greater range of food types. Dowitchers eat everything from polychaetes to insect larva to crustaceans to mollusks. Also, having night vision, they are known to forage at night during migration.
+
+=== Reproduction ===
+Male long-billed dowitcher will court females by first singing to them and then compete with other males by pursuing the female in flight, displaying an aerial show of speed and agility. After mating, they are known to sing while hovering 15 feet in the air above their territories. Pairs are generally monogamous for a breeding season, but do not retain the same mate for multiple years. Long-billed dowitchers nest in wet areas of tall grasses in the troughs of raised mounds and ridges. The nest is a simple depression in the ground usually lined with grass and leaves.
+The long-billed dowitcher lays an average four eggs per brood. The eggs are oval to pear shaped and range from being a buff olive to a greenish or blueish glaucous. The eggs are also heavily splotched with varying shades of brown near the base of the large end with the underlying marks being dark gray. Incubation of the eggs','["long-billed dowitcher", "shorebird", "marsh bird"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:05:36.938608+00:00','wikidata_living');
+INSERT INTO "species" VALUES(1502,'Q492684','Alectoris graeca','Rock partridge','Rock partridge',0,47,2644,3.42242567637120442e+00,1.0,'The rock partridge or common rock partridge (Alectoris graeca) is a gamebird in the pheasant family, Phasianidae, of the order Galliformes (gallinaceous birds). It is native to southern Europe, and is closely related and very similar to its eastern equivalent, the chukar partridge, A. chukar.
+
+
+== Habitat ==
+It is a resident breeder in dry, open and often hilly country.
+
+
+== Breeding ==
+It nests in a scantily lined ground scrape laying 5–21 eggs.
+
+
+== Diet ==
+The rock partridge takes a wide variety of seeds and some insect food.
+
+
+== Description ==
+The rock partridge is a rotund bird, with a light brown back, grey breast and buff belly. The face is white with a black gorget. It has rufous-streaked flanks and red legs. When disturbed, it prefers to run rather than fly, but if necessary it flies a short distance on rounded wings. It is very similar to the chukar partridge, but is greyer on the back and has a white, not yellowish foreneck. The sharply defined gorget distinguishes this species from red-legged partridge. The song is a noisy ga-ga-ga-ga-chakera- chakera- chakera.
+Some confusion exists in the naming of this species because the name of the species called stone partridge in English translates literally from other languages into English as "rock partridge". For instance, in Dutch the species is rotspatrijs, in German – Felsenhenne, in French – poulette de roche – all literal translations of "rock partridge". The confusion is further compounded as in some languages, Alectoris species are known by names that literally translate as stone partridge. In Dutch, steenpatrijs, in German Steinhuhn; red-legged partridge (A. rufa) being rode steenpatrijs in Dutch. Further complication arises as, particularly within the US, the name "rock partridge" has been used for a variety of Alectoris species and hybrids. The international bird trade, for sport, aviaries'' and meat, has led to misapplication of various of these common and scientific names.
+
+
+== Conservation ==
+This species is declining in parts of its range due to habitat loss and over-hunting. While populations are usually stable, the status of the Sicilian population may be more precarious, and certainly deserves attention (Randi 2006).
+
+
+== Taxonomy ==
+This species is closely related to the chukar, Przevalski''s, and Philby''s partridges, forming a superspecies. The Western Mediterranean red-legged and Barbary partridges with their spotted neck collar are slightly more distant relatives. Nonetheless, although this species'' range does not naturally overlap with that of its relatives, they co-occur where they have been introduced as gamebirds, for example in North America, the United Kingdom, New Zealand, and Russia, and in southeastern France where red-legged partridges have been released. In these areas, hybrids between this species, the chukar, and the red-legged partridge are usually found.(McGowan 1994, see also Randi 2006)
+The rock partridge has four recognized subspecies:
+
+A. g. graeca (Meisner, 1804) - Serbia and Albania to Greece and Bulgaria
+A. g. orlandoi (Priolo, 1984) - Italy
+A. g. saxatilis (Bechstein, 1805) – Alps from France to western Croatia
+A. g. whitakeri (Schiebel, 1934) – Sicily
+A. g. martelensis – paleosubspecies, only known from fossils
+The proposed subspecies from the Apennines, A. g. orlandoi Priolo, 1984, is of doubtful validity. It is usually included in saxatilis, but apparently mostly derives from Albanian A. g. graeca. These probably crossed the Adriatic via a land-bridge during the last ice age, to become isolated only with the sea levels rising at the beginning of the Holocene c.12.000–10.000 years ago, with Alpine birds much less contributing to the Apennines population (Randi 2006).
+Apennine birds are not consistently recognizable by external morphology, and are only weakly differentiated with regard to mtDNA D-loop and hypervariable control region sequences and microsatellite genotyping. As they nonetheless constitute a discrete subpopulation evolving towards subspecies status, their population numbers could arguably deserve monitoring (Randi 2006).
+
+
+== References ==
+
+McGowan, Philip J. K. (1994): 11. Rock Partridge. In: del Hoyo, Josep; Elliott, Andrew & Sargatal, Jordi (editors): Handbook of Birds of the World, Volume 2: New World Vultures to Guineafowl: 485, plate 43. Lynx Edicions, Barcelona. ISBN 84-87334-15-6
+Randi, Ettore (2006). "Evolutionary and conservation genetics of the rock partridge, Alectoris graeca". Acta Zoologica Sinica. 52 (Supplement): 370–374. Archived from the original on March 3, 2016.','["rock partridge", "pheasant family", "dry hilly country"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:05:37.264988+00:00','wikidata_living');
+INSERT INTO "species" VALUES(1503,'Q501063','Pycnonotus jocosus','Red-whiskered bulbul','Red-whiskered bulbul',0,47,8992,3.95390459341346,1.0,'The red-whiskered bulbul (Pycnonotus jocosus), or crested bulbul, is a passerine bird native to Asia. It is a member of the bulbul family. It is a resident frugivore found mainly in tropical Asia. It has been introduced in many tropical areas of the world where populations have established themselves. It has a loud three or four note call, feeds on fruits and small insects and perches conspicuously on trees. It is common in hill forests and urban gardens.
+
+== Description ==
+The red-whiskered bulbul is about 20 cm (7.9 in) in length. It has brown upper-parts and whitish underparts with buff flanks and a dark spur running onto the breast at shoulder level. It has a tall pointed black crest, red face patch and thin black moustachial line. The tail is long and brown with white terminal feather tips, but the vent area is red. Juveniles lack the red patch behind the eye, and the vent area is rufous-orange.
+An albino red-whiskered bulbul has also been recorded.
+The red-whiskered bulbul''s loud and evocative call is a sharp kink-a-joo, also transcribed as pettigrew or kick-pettigrew or pleased to meet you. Its song is a scolding chatter, more often heard than seen; it but often perches conspicuously especially in the mornings when it calls from the tops of trees.
+
+== Distribution and habitat ==
+This is a bird of lightly wooded areas, more open country with bushes and shrubs, and farmland. Irruptions have been noted from early times with Thomas C. Jerdon noting that they were "periodically visiting Madras and other wooded towns in large flocks".
+It has established itself in Australia and in Los Angeles, Hawaii, and Florida in the United States, as well as in Mauritius, on Assumption Island and Mascarene Islands. In Florida, it is only found in a small area, and its population could be extirpated easily.
+It was eradicated from Assumption Island in 2013–2015 to prevent colonisation of nearby Aldabra, the largest introduced bird-free tropical island.
+The red-whiskered bulbul was introduced by the Zoological and Acclimatization Society in 1880 to Sydney, became well established across the suburbs by 1920, and continued to spread slowly to around 100 km away. It is now also found in
+
+== Behaviour and ecology ==
+
+=== Breeding ===
+The red-whiskered bulbul''s breeding season is spread out and peaks from December to May in southern India and March to October in northern India. Breeding occurs once or twice a year. The courtship display of the male involves head bowing, spreading the tail and drooping wings. The nest is cup-shaped, and is built on bushes, thatched walls or small trees. It is woven of fine twigs, roots, and grasses, and embellished with large objects such as bark strips, paper, or plastic bags. Clutches contain two or three eggs. Adults feign injury to distract potential predators away from the nest. The eggs have a pale mauve ground colour with speckles becoming blotches towards the broad end. Eggs measure 21 mm (0.83 in) and are 16 mm (0.63 in) wide. Eggs take 12 days to hatch, and both parents take part in raising the young, feeding them on caterpillars and insects which are replaced by fruits and b
+
+=== Food and feeding ===
+The red-whiskered bulbul feeds on insects, nectar and fruits, including those of the yellow oleander.
+In Florida, it feeds on fruits and berries of as many as 24 exotic plants including loquat (Eriobotrya japonica), Lantana spp., Brazilian pepper (Schinus terebinthifolius) and figs (Ficus).
+In Mauritius, it aids the dispersal of Ligustrum robustum and Clidemia hirta. Seeds that pass through its gut germinate better.
+The red-whiskered bulbul population on the island of Réunion established itself and also aided the spread of alien plant species such as Rubus alceifolius. It has diversified in the course of thirty years and shows variations in bill morphology according to the food resources that it has adapted to utilize.','["red-whiskered bulbul", "tropical forest bird"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:05:37.557898+00:00','wikidata_living');
+INSERT INTO "species" VALUES(1504,'Q503813','Aplodontia rufa','Mountain beaver','Mountain beaver',0,47,12176,4.08554030603694773e+00,1.0,'The mountain beaver (Aplodontia rufa) or sewellel is a North American rodent. It is the only living member of its genus, Aplodontia, and family, Aplodontiidae. It should not be confused with true North American and Eurasian beavers, to which it is not closely related; the mountain beaver is instead more closely related to squirrels. There are seven subspecies of mountain beaver, six of which are found in California and three of which are endemic to the state.
+
+== Description ==
+Mountain beavers are usually dark gray or brown, but their fur can range from slightly more reddish (rufa) to more blackish depending on subspecies, with a light patch under each ear. The animals have distinctively short tails. Adults weigh about 500–900 g (18–32 oz), with a few specimens topping 1,000 g (35 oz). Total length is about 30–50 cm (12–20 in), with a tail length of 1–4 cm (0.39–1.57 in). Their superficial similarity with true beavers reflects only their relatively large size (for rodents), strong odor, preference for living in extremely watery / moist habitats, and propensity to gnaw bark and cut branches. Mountain beavers do not fell trees, build dams, live in lodges, or communicate by slapping their tails (their tail is minute). They are predominantly nocturnal and crepuscular in above ground activities. They are known to climb trees a few meters to acquire food in the form
+
+== Habitat and distribution ==
+Mountain beavers are found in the Cascade Mountains of British Columbia and southward including the rest of the Cascade Range in the United States, the Olympic Mountains and Coast Ranges of Washington and Oregon, plus the Klamath Mountains, and the Sierra Nevada, Point Arena and Pt. Reyes of California and extreme western Nevada. They range from sea level to the tree line.  They can be found in both deciduous and coniferous forests, but throughout most of the range they appear to prefer the former.
+
+== Behavior ==
+Mountain beavers are capable of climbing trees, but rarely travel far from burrows. Their thumbs are slightly opposable and the animals will sit on their hindquarters and manipulate food with their forelimbs and incisors.
+Mountain beavers are asocial and generally do not live in shared burrows.  Burrows usually consist of a network of tunnels built in deep soil.  The entrances to these burrows often contain clumps of wilted vegetation which the animal likely uses as a kind of food cache as well as a source of nesting material.  Mountain beavers seldom travel more than a few meters from their burrow entrances, taking advantage of the protection such burrows offer from predators, such as cougars and owls (though skunks and weasels that also occupy mountain beaver burrows and tunnels may take nestlings as food). They appear to build hay mounds at some burrow entrances, but whether this beha
+
+== Diet ==
+They exhibit coprophagy and eat soft fecal pellets to obtain maximum nutrients; hard fecal pellets are transferred to fecal chambers located within the burrow system. Food includes fleshy herbs and young shoots of more woody plants. Ferns probably make up the bulk of their diets.  They appear to be strictly herbivorous. Their consumption of seedling trees has led some to consider them as pests.
+
+== Ecology ==
+Known predators include bobcats, coyotes, weasels, cougars, golden eagles, and owls.
+Among the parasites of the mountain beaver is the largest flea known, Hystrichopsylla schefferi. Females of this flea can be 8 mm (0.31 in) long.
+Mountain beavers are considered pests in areas of the Pacific Northwest because of the extensive damage they cause to forest trees due to basal-grinding (removal of bark), branch cutting, or clipping small saplings and seedlings. This damage often poses a problem for forest management and reforestation when smaller seedlings are buried or uprooted during mountain beaver feeding and can result in tree deformities, growth suppression, and mortality.  The United States Forest Service has maintained a program to locally exterminate the mountain beaver due to beavers causing economic damage to commercial reforestation.  Damage control measures taken to protect fores
+
+== Breeding ==
+The breeding season is between January and March, with two or three young born February to April. The ovulation period lasts a few weeks and gestation lasts for a month. The young are born hairless, pink, and blind. They are weaned at 6 to 8 weeks and leave the burrow soon after. Lifespans are 5 to 10 years – fairly long for rodents. They are not social, though home ranges can overlap. While mountain beavers are generally solitary creatures, they may form groups due to suitable habitat and food resources being in a small area; population densities vary widely because of this.','["mountain beaver", "squirrel", "rodent"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:05:37.856634+00:00','wikidata_living');
+INSERT INTO "species" VALUES(1505,'Q506604','Eubalaena japonica','North Pacific right whale','North Pacific right whale',0,47,12476,4.09611017508459607e+00,1.0,'The North Pacific right whale (Eubalaena japonica) is a very large, thickset baleen whale species that is extremely rare and endangered.
+The Northeast Pacific population, which summers in the southeastern Bering Sea and Gulf of Alaska, may have no more than 40 animals. A western population that summers near the Commander Islands, along the Kamchatka coast, along the Kuril Islands, and in the Sea of Okhotsk is thought to number in the low hundreds. Before commercial whaling in the North Pacific (i.e., pre-1835), there were probably over 20,000 right whales in the region. The taking of right whales in commercial whaling has been prohibited by one or more international treaties since 1935. Nevertheless, between 1962 and 1968, illegal Soviet whaling killed at least 529 right whales in the Bering Sea and the Gulf of Alaska as well as at least 132 right whales in the Sea of Okhotsk, plus an ad
+
+== Description ==
+E. japonica is a very large, thickset baleen whale. It very closely resembles the North Atlantic right whale (E. glacialis) and the southern right whale (E. australis), so much so that they were long thought to be just one species. Indeed, without knowing which ocean an individual came from, the physical similarities are so extensive that individuals can only be identified to species by genetic analysis. Compared with other right whale species, E. japonica may be slightly larger. Like other baleen whales, female North Pacific right whales are larger than males. Also, North Pacific brindle-colored individuals are less common than they are among southern right whales.
+E. japonica is easily distinguished from other North Pacific whale species by several fieldmarks: lack of dorsal fin or bump, very broad, black back, cyamid-covered callosities on the head and lips, a very arched jaw line, a
+
+== Ecology and behavior ==
+
+=== Feeding ===
+Like right whales in other oceans, North Pacific right whales feed primarily on copepods, mainly the species Calanus marshallae. They also have been reported off Japan and in the Gulf of Alaska, feeding on copepods of the genus Neocalanus with a small quantity of euphausiid larvae, Euphausia pacifica.
+Like other right whale species, the North Pacific right whale feeds by skimming water continuously while swimming; this is in contrast to balaenopterid whales, such as the blue and humpback whales, which engulf prey in rapid lunges, surging upward rapidly from the depths. Right whales do not have pleated throats. Instead, they have very large heads and mouths that allow them to swim with their mouths open (similar to the basking and whale sharks); the water with the copepods flows in, then flows sideways through the right whale''s very long, very fine baleen trapping the copepods, and then o
+
+=== Behavior ===
+There have been very few, short visual observations of right whale behavior in the North Pacific. The mid-19th-century whaling onslaught occurred before there was much scientific interest in whale behavior and included no scientific observation. By the time scientific interest in this species developed, very few whales remained, and nowhere in the eastern North Pacific or Bering Sea could observers reliably find them. Based on limited observations in the 19th century, it was noted that the more extensively whaling was conducted, the more aggressive whales became and the harder they were to approach. These traits correspond to observations made in 2014 documenting that these whales seem to be sensitive to the presence of surface vessels, swimming away or submerging for longer periods of time, enough for onlookers and observers to lose sight of them. Pre-World War I whaling logs from Japan
+
+=== Habitat preferences ===
+Right whales'' habitat preferences vary depending on the time of year. In spring, summer, and fall, the right whales are seeking concentrations of food. In winter, in the North Atlantic and Southern Hemisphere, pregnant females and their calves generally seek out shallow, protected bays in which to give birth and raise their calves. In the North Pacific, the pattern of right whales seeking out areas of high food is the same, but female right whales and calves in the North Pacific do not show the clear pattern of concentrating in nearshore aggregations. The distribution of North Pacific right whales in winter remains a major mystery.
+Since there are so few right whales to observe in the North Pacific and they generally feed far from shore, alternative analyses of habitat preferences are required. Gregr used maps of historic whaling catches and added oceanographic data from other sources to
+
+=== Predation ===
+The 2013 U.S. Recovery Plan noted that there is "currently no evidence" of predation on North Pacific right whale by killer whales, and that none of the photos of North Pacific right whales showed no images of tooth rake marks typical of killer whale attacks, but "this is not to suggest ... this predation does not occur, only that it has not been observed".
+There are records of shark attacks on North Atlantic right whales on their calving grounds. In the Canadian Arctic 17 Inuit reported having seen killer whales attack bowhead whales.
+The U.S. Recovery Plan concludes that any predation would likely have a greater impact on calf and subadult age classes, and that the relative impact of predation on recovery is ranked as low severity and medium uncertainty.','["North Pacific right whale", "right whale", "baleen whale"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:05:38.155650+00:00','wikidata_living');
+INSERT INTO "species" VALUES(1506,'Q527496','Anax imperator','Emperor dragonfly','Emperor dragonfly',0,47,3198,3.50501424008410689e+00,1.0,'The emperor dragonfly or blue emperor (Anax imperator) is a large species of hawker dragonfly of the family Aeshnidae. It is the largest dragonfly in most of Europe, including the United Kingdom, although exceeded in some areas by other species.
+
+
+== Nomenclature ==
+The generic name Anax is from the ancient Greek ἄναξ, "lord"; the specific epithet imperator is the Latin for "emperor", from imperare, to command.
+
+
+== Distribution ==
+This dragonfly has a wide distribution through Afroeurasia; it is found throughout Africa and through most of Europe, the Arabian Peninsula, and south-western and central Asia. Since the 1990s, its range has expanded in Europe, both northwards and to higher altitudes. For example, the first Scandinavian record was in 1994 in Denmark; in 2002 it was first recorded in Sweden and in 2004 first in Scotland; today it is regular in all three countries. The species'' northward expansion has been tied to global warming, and it is among the first odonata to do so.
+
+
+== Identification ==
+The emperor dragonfly is a large and bulky species. It is 73–82 mm (2.9–3.2 in) long, with average being 78 mm (3.1 in) and males growing larger than females. The average wingspan is 104 mm (4.1 in). When they first emerge, both sexes appear pale green with brown markings. The legs are brown with a yellow like base. Wings are born black but grow yellow-brown when they grow. Males have a bright sky blue or turquoise abdomen marked with a diagnostic black dorsal stripe. However, their blue colour may be faded during cold weather spells. The thorax and head of a male is apple green and their prominent eyes are blue. Females have similar markings but they are mainly a duller green. As the females age, their wings become browner. Less immediately visible features for both sexes are the yellow costa and brown spots on the wings. Emperor dragonflies can also be recognised by their flight patterns: they often fly with their abdomen hanging slightly downwards.
+One of the largest species in Europe, the emperor dragonfly is exceeded by magnificent emperor, which occurs only marginally in the east Mediterranean and in length by females of the golden-ringed dragonfly, a species with an unusually long ovipositor. Thus, in most of Europe the emperor is the largest dragonfly species present.
+
+
+== Behaviour ==
+They frequently fly high up into the sky in search of prey, which includes butterflies, other odonata and tadpoles. If their hunt is successful, they eat their smaller prey while flying. The dragonflies breed in a variety of aquatic habitats from large ponds to dikes and slow-moving rivers, but require a plentiful supply of vegetation in the water. They do sometimes breed in brackish water. The females lay the eggs into plants such as pondweed, and always lay alone. The aquatic larvae are very aggressive and are likely to influence the native species composition of freshwater ecosystems they arrive in. The larvae are also very large–around 46 millimetres (1.8 in). The adult male is highly territorial, and difficult to approach.
+
+
+== Conservation ==
+Emperor dragonflies are assessed as a least-concern species by the IUCN. The species is widespread and has a stable population.
+
+
+== Mitochondrial genome ==
+The mitogenome of the emperor dragonfly is the longest of all known dragonfly sequences. It has 16,087 base pairs. For comparison, the human mitogenome has 16,569 bp and the closely related dragonfly Anax parthenope has 15,366.
+
+
+== References ==
+
+
+== External links ==
+Blue Emperor Species text in the Online Atlas of South African Odonata
+ Media related to Anax imperator at Wikimedia Commons','["emperor dragonfly", "dragonfly wings", "water lily"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:05:38.430008+00:00','wikidata_living');
+INSERT INTO "species" VALUES(1507,'Q53462','Macropus rufus','red kangaroo','Macropus rufus',0,47,240,2.38201704257486834e+00,1.0,'The red kangaroo (Osphranter rufus) is the largest of all kangaroos, the largest terrestrial mammal native to Australia, and the largest extant marsupial. It is found across mainland Australia, except for the more fertile areas, such as southern Western Australia, the eastern and southeastern coasts, and the rainforests along the northern coast.
+
+== Description ==
+This species is a very large kangaroo with long, pointed ears and a square shaped muzzle (snout/nose). They are sexually dimorphic; males have short, red-brown fur, fading to pale buff below and on the limbs, while females are smaller than males and are blue-grey with a brown tinge and pale grey below, although arid zone females are coloured more like males. It has two forelimbs with small claws, two muscular hind-limbs, which are used for jumping, and a strong tail which is often used to create a tripod when standing upright.
+Males grow up to a head-and-body length of 1.3–1.6 m (4 ft 3 in – 5 ft 3 in) with a tail that adds a further 1.2 m (3 ft 11 in) to the total length. Adult males are referred to by Australians as "Big Reds". Females are considerably smaller, with a head-and-body length of 85–105 cm (33–41 in) and tail length of 65–85 cm (26–33 in). Females can weigh from 18 to 40 kg
+
+== Ecology and habitat ==
+The red kangaroo ranges throughout western and central Australia. Its range encompasses scrubland, grassland, and desert habitats. It typically inhabits open habitats with some trees for shade. Red kangaroos are capable of conserving enough water and selecting enough fresh vegetation to survive in an arid environment. The kangaroo''s kidneys efficiently concentrate urine, particularly during summer. Red kangaroo primarily eat green vegetation, particularly fresh grasses, forbs and other dicotyledonous flowering plants, and can get enough even when most plants look brown and dry. 
+One study of kangaroos in Central Australia found that green grass makes up 75–95% of the diet, with Eragrostis setifolia dominating at 54%. This grass continues to be green into the dry season. Kangaroos primarily consumed this species, along with Enneapogon avenaceus in western New South Wales, where it compris
+
+== Behaviour ==
+Red kangaroos live in groups of 2–4 members. The most common groups are females and their young. Larger groups can be found in densely populated areas and females are usually with a male. Membership of these groups is very flexible, and males (boomers) are not territorial, fighting only over females (flyers) that come into heat. Males develop proportionately much larger shoulders and arms than females. Most agonistic interactions occur between young males, which engage in ritualised fighting known as boxing. They usually stand up on their hind limbs and attempt to push their opponent off balance by jabbing him or locking forearms. If the fight escalates, they will begin to kick each other. Using their tail to support their weight, they deliver kicks with their powerful hind legs. Compared to other kangaroo species, fights between red kangaroo males tend to involve more wrestling. Fights
+
+=== Reproduction ===
+The red kangaroo breeds all year round. The females have the unusual ability to delay the birth of their baby until their previous joey has left the pouch. This is known as embryonic diapause. Copulation may last 25 minutes. The red kangaroo has the typical reproductive system of a kangaroo. The neonate emerges after only 33 days. Usually only one young is born at a time. It is blind, hairless, and only a few centimetres long. Its hind legs are mere stumps; it instead uses its more developed forelegs to climb its way through the thick fur on its mother''s abdomen into the pouch, which takes about three to five minutes. Once in the pouch, it fastens onto one of the two teats and starts to feed. Almost immediately, the mother''s sexual cycle starts again. Another egg descends into the uterus and she becomes sexually receptive. Then, if she mates and a second egg is fertilised, its developmen','["red kangaroo", "kangaroo hop", "Australian outback"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:05:38.716805+00:00','wikidata_living');
+INSERT INTO "species" VALUES(1508,'Q549108','Capra pyrenaica','Iberian ibex','Iberian ibex',0,47,9124,3.96023287312851213e+00,1.0,'The Iberian ibex (Capra pyrenaica), also known as the Spanish ibex, Spanish wild goat and Iberian wild goat, is a species of ibex endemic to the Iberian Peninsula. Four subspecies have been described; two are now extinct. The Portuguese ibex became extinct in 1892, and the Pyrenean ibex became extinct in 2000 and in 2003. A project to clone the Pyrenean ibex resulted in one clone being born alive in July 2003, making it the first taxon to become "un-extinct", although the clone died a few minutes after birth due to physical defects in its left lung.
+
+== Distribution and habitat ==
+The Iberian ibex populates the Iberian Peninsula and consisted originally of four subspecies. However, with recent extinctions occurring within the last century, only two of the subspecies still exist. Both occur in Spain and in northern Portugal, as well a small reintroduced population in the French Pyrenees. It has been extirpated from Gibraltar and possibly Andorra.
+
+== Behaviour and ecology ==
+
+=== Diet ===
+The Iberian ibex is generally a mixed feeder between a browser and a grazer, depending on the plant availability in their home range. Thus, the percentage of each type of resource that is consumed will vary altitudinally, geographically, and seasonally. The ibex also has a special mechanism in the kidney that stores fat in order to be used as energy during the cold winter times. The highest body storage of kidney fat can be found during the productive warm seasons and the lowest during the cold period. The body storage is characterized by the limited food resources. Foraging in ibexes is also different depending on the season. When food resources are low during the winter, ibexes would reduce their rates of movement when foraging. However, during the spring season, when food is more available, they would increase their rate of movement and become more mobile in finding food. This would b
+
+=== Reproduction and life cycle ===
+Iberian ibex establish two types of social groups: male-only groups and females with young juvenile groups. It is during rutting season (November/December) that the males interact with the females in order to reproduce. Allocation to testes mass was greatest in the rutting season, particularly at ages that are associated with a subordinate status and a coursing,
+rather than mate-guarding, reproductive strategy. Mixed groups are also common during the rest of the winter. During the birth season, the yearling are separated from the female groups at the time of the new births. The males are the first to separate and return to their male-only groups while the female yearlings eventually return to their mothers and spend their next few years with the group.','["Iberian ibex", "Spanish wild goat"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:05:39.014136+00:00','wikidata_living');
+INSERT INTO "species" VALUES(1509,'Q571268','Stercorarius maccormicki','South polar skua','South polar skua',0,47,7062,3.84898920625116725e+00,1.0,'The south polar skua (Stercorarius maccormicki) is a large seabird in the skua family, Stercorariidae. An older name for the bird is MacCormick''s skua, after explorer and naval surgeon Robert McCormick, who first collected the type specimen. This species and the other large skuas, such as the great skua, are sometimes placed in a separate genus Catharacta.
+
+== Description ==
+The south polar skua is a large bird (though small compared to other skuas sometimes placed in Catharacta) that measures around 53 cm (21 in) in length. Adults are greyish brown above, and have a whitish (pale morph) or straw-brown (intermediate morph) head and underparts, and the contrast between head and body makes it easy to separate from similar species with good views. Juveniles and adult dark morphs are harder to distinguish from their relatives, and more subjective or difficult-to-observe criteria, such as the colder brown plumage and blue bill base, must be used.
+
+== Distribution and habitat ==
+It breeds on Antarctic coasts, usually laying two eggs in November and December. It is a migrant, wintering at sea in the Pacific, Indian, and Atlantic Oceans. In the eastern North Atlantic, it is replaced by the closely related great skua (S. skua). South polar skuas have been seen at the actual Geographic South Pole. Megalestris Hill, on Petermann Island in the Wilhelm Archipelago of Antarctica, is named after an obsolete generic name for the south polar skua.
+
+== Behavior ==
+Like other skuas, it flies at the head of a human or other intruder approaching its nest.
+
+=== Feeding ===
+The south polar skua eats mainly fish, often obtained by robbing gulls, terns and even gannets of their catches. It also eats other birds, rabbits, and carrion. Like most other skua species, it continues this piratical behavior throughout the year, showing less agility and more brute force than the smaller skuas (jaegers) when it harasses its victims.','["south polar skua", "seabird", "skua"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:05:39.301404+00:00','wikidata_living');
 INSERT INTO "species" VALUES(151,'Q81091','Bison bonasus','European bison','European bison',0,95,59657,4.77566868979836822e+00,1.0,'The European bison (pl.: bison) (Bison bonasus) or the European wood bison, also known as the wisent ( or ), the zubr (), or sometimes colloquially as the European buffalo, is a European species of bison. It is one of two extant species of bison, alongside the American bison. The European bison is the heaviest wild land animal in Europe, and individuals in the past may have been even larger than their modern-day descendants. During late antiquity and the Middle Ages, bison became extinct in most of Europe and Asia, surviving into the 20th century only in northern-central Europe and the northern Caucasus Mountains. During the early years of the 20th century, the remaining bison were hunted to extinction in the wild, with domestic bison later reintroduced into the wild.
 By the late 2010s, the species numbered several thousand and had been returned to the wild by captive breeding programmes
 
@@ -9458,6 +9666,174 @@ European bison have lived as long as 30 years in captivity, but in the wild thei
 
 === Diet ===
 European bison feed predominantly on grasses, sedges, and herbs, although they also browse on shoots, twigs, bark, and leaves from trees and shrubs; in summer, an adult male can consume 32 kg of food in a day. Mosses, horsetails, ferns, and fungi combined account for 0.1 to 0.7% of the rumen capacity, depending on the season. European bison in the Białowieża Forest in Poland have traditionally been fed hay in the winter for centuries, and large herds may gather around this diet supplement. European bison need to drink every day, and in winter can be seen breaking ice with their heavy hooves.','["European bison", "wisent", "bison herd"]',NULL,'done',1,'active',NULL,0,NULL,'2026-11-01T18:01:12.453942+00:00','wikidata_living');
+INSERT INTO "species" VALUES(1510,'Q596325','Gallus varius','Green junglefowl','Green junglefowl',0,47,6914,3.83979218444532932e+00,1.0,'The green junglefowl (Gallus varius), also known as Javan junglefowl, forktail or green Javanese junglefowl, is the most distantly related and the first to diverge at least 4 million years ago among the four species of the junglefowl. Hybridization with domestic chicken has also been reported. Green junglefowl is a medium-sized (up to 75 cm long) bird in the pheasant family Phasianidae.
+
+== Description ==
+The colouration of the green junglefowl is sexually dimorphic. The male''s plumage is dark and blackish at a distance. A closer view reveals an iridescent mantle of gleaming scales reminiscent in colour and pattern to those seen in the ocellated turkey and green peafowl. Each scale is vivid blue at its base and moves through various shades of gold and bronzed green. Specialized plumes framing the throat of the male green junglefowl are highly light-reflective and appear violet at the proximal and sky blue at the distal edges. The lesser coverts of the wing are a striking burnt orange with bronzed black centers. The distal edges of the greater secondary coverts are vivid ocher. 
+
+Like the related red junglefowl, the breast and ventral regions are a dense, light-absorbing black. Like its closer relative the Sri Lankan junglefowl, the male green junglefowl exhibits vivid ''windows'' of bare fa
+
+== Distribution and habitat ==
+The green junglefowl is endemic to Java, Bali, Lombok, Komodo, Flores, Rinca and small islands linking Java with Flores, Indonesia. It has been introduced to the Cocos (Keeling) Islands where there is a small wild population. It is found from a natural altitude of 0–2000 m in subtropical/tropical lowland moist forest, shrubland and arable land, and has been seen flying from island to island in its native range, where it lives and breeds along coastal areas.
+
+== Behaviour ==
+The green junglefowl usually lives in groups of two to five in the wild led by a dominant male, who takes the flock to feed and drink and then back into the cover of the forest. In the night the flock roosts in bamboo stands at 15–20 feet above the forest floor. In the breeding season the dominant males in each flock are challenged by other males without flocks. The two males clap their wings and crow loudly while fighting each other with their spurs.','["green junglefowl", "red junglefowl"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:05:39.594330+00:00','wikidata_living');
+INSERT INTO "species" VALUES(1511,'Q601913','Lycalopex griseus','South American gray fox','South American gray fox',0,47,5435,3.73527944806045653e+00,1.0,'The South American gray fox (Lycalopex griseus), also known as the Patagonian fox, the chilla or zorro gris (gray fox or gray zorro), is a South American species of Lycalopex (the "false" or lesser foxes) in the Canidae family, which includes dogs, wolves, jackals, coyotes and foxes, among other canids. It is endemic to the southern parts of Argentina and Chile, primarily Patagonia.
+
+== Description ==
+The South American gray fox is a small fox-like canid, weighing 2.5 to 5.45 kilograms (5.5 to 12.0 lb), and measuring 65 to 110 centimetres (26 to 43 in) in length including a tail of 20 to 43 cm (8 to 17 in). The head is reddish-brown flecked with white. The ears are large and there is a distinct black spot on the chin. The pelage is brindled, with agouti guard hairs and a short, dense, pale undercoat. The underparts are pale grey. The limbs are tawny and the thighs are crossed by a dark bar. The long, bushy tail has a dark dorsal stripe and dark tip with a paler, mottled underside.
+The South American gray fox breeds in early austral autumn, around March. After a gestation period of two months, two to four kits are born in a den. Not much else is recorded about its lifestyle.
+
+== Range and habitat ==
+The South American gray fox is found in Argentina and Chile in the Southern Cone of South America. Its range comprises stripes on both sides of the Andes mountain range between parallels 17ºS (northernmost Chile) and 54ºS (Tierra del Fuego).
+In Argentina, this species inhabits the western semiarid region of the country, from the Andean spurs (ca. 69ºW) to meridian 66ºW. South from the Río Grande, the distribution of the fox widens reaching the Atlantic coast. In Chile, it is present throughout the country. Its presence in Peru has been mentioned; to date, however, there has been no confirmation of it. The South American gray fox was introduced to the Falkland Islands in the late 1920s early 1930s and is still present in quite large numbers on Beaver and Weddell Islands plus several smaller islands. It was also introduced to Tierra del Fuego in 1951 to control European rabbit populations.
+
+== Diet ==
+The diet varies in different parts of its range and at different times of year. It consists mainly of mammals, birds, arthropods, bird eggs, reptiles, fruit and carrion. The main prey items seem to be small mammals, especially rodents. Fruits eaten include Cryptocarya alba, Lithraea caustica and Prosopanche spp.','["South American gray fox", "Patagonian fox", "Canidae"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:05:39.892955+00:00','wikidata_living');
+INSERT INTO "species" VALUES(1512,'Q618595','Alopias vulpinus','Common thresher','Common thresher',0,47,7291,3.86284665998293874e+00,1.0,'The common thresher (Alopias vulpinus), also known as Atlantic thresher, is the largest species of thresher shark, family Alopiidae, reaching 6 m (20 ft) in length. About half of its length consists of the elongated upper lobe of its caudal fin. With a streamlined body, short pointed snout, and modestly sized eyes, the common thresher resembles the pelagic thresher (A. pelagicus). It can be distinguished from the latter species by the white of its belly extending in a band over the bases of its pectoral fins. The common thresher is distributed worldwide in tropical and temperate waters, though it prefers cooler temperatures. It can be found both close to shore and in the open ocean, from the surface to a depth of 550 m (1,800 ft). It is seasonally migratory and spends summers at lower latitudes.
+The long tail of the common thresher, the source of many fanciful tales through history, is u
+
+== Description ==
+The common thresher is a fairly robust shark with a torpedo-shaped trunk and a short, broad head. The dorsal profile of the head curves evenly down to the pointed, conical snout. The eyes are moderately large and lack nictitating membranes. The small mouth is arched and, unlike in other thresher sharks, has furrows at the corners. The species has 32–53 upper and 25–50 lower tooth rows; the teeth are small, triangular, and smooth-edged, lacking lateral cusplets. The five pairs of gill slits are short, with the fourth and fifth pairs located over the pectoral fin bases.
+The long, falcate (sickle-shaped) pectoral fins taper to narrowly pointed tips. The first dorsal fin is tall and positioned slightly closer to the pectoral fins than the pelvic fins. The pelvic fins are almost as large as the first dorsal fin and bear long, thin claspers in males. The second dorsal and anal fins are tiny, w
+
+== Habitat ==
+Common threshers are inhabitants of both continental waters and the open ocean. They tend to be most abundant in proximity to land, particularly the juveniles, which frequent near-coastal habitats such as bays. The species has been described as "coastal–oceanic", mostly occurring within 30 km (20 mi) of the coast with considerably lower populations beyond this limit. Most individuals are encountered near the surface, but this species has been recorded to at least a depth of 550 m (1,800 ft). Among eight individuals tagged and tracked for 22–49 hours off southern California, all spent the majority of their time within 40 m (130 ft) of the water surface, but periodically dived much deeper, in five individuals to depths of around 100 m (330 ft) or more. A study from the tropical Marshall Islands indicated that common threshers mainly spend the day at depths of about 160–240 m (520–790 ft) w
+
+== Biology and ecology ==
+Common threshers are active, strong swimmers, with infrequent reports of them leaping completely out of the water. Like the fast-swimming sharks of the family Lamnidae, the common thresher has a strip of aerobic red muscle along its flank that is able to contract powerfully and efficiently for long periods of time. In addition, they have slow-oxidative muscles centrally located within their bodies and a blood vessel countercurrent exchange system called the rete mirabile ("wonderful net"), allowing them to generate and retain body heat. The temperature inside the red muscles of a common thresher averages 2 °C (3.6 °F) above that of the ambient seawater, though significant individual variation is seen. Unlike the pelagic and bigeye threshers, the common thresher lacks an orbital rete mirabile to protect its eyes and brain from temperature changes.
+Immature common threshers fall prey to la
+
+=== Feeding ===
+The long upper tailfin lobe of the common thresher is used to strike and incapacitate prey.
+Some 97% of the common thresher''s diet is composed of bony fishes, mostly small schooling forage fish such as sardine, anchovy, mackerel, hake, bluefish, herring, needlefish, and lanternfish. Before striking, the sharks compact schools of prey by swimming around them and splashing the water with their tails, often in pairs or small groups. Threshers are also known to take large, solitary fishes such as lancetfish, as well as squid and other pelagic invertebrates. Off California, common threshers feed mostly on the northern anchovy (Engraulis mordax), with Pacific hake (Merluccius productus), Pacific sardine (Sardinops sagax), Pacific mackerel (Scomber japonicus), market squid (Loligo opalescens), and pelagic red crab (Pleuroncodes planipes) also being important food items. The sharks concentrate o','["common thresher", "shark", "deep sea"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:05:40.188573+00:00','wikidata_living');
+INSERT INTO "species" VALUES(1513,'Q623466','Spermophilus citellus','European ground squirrel','European ground squirrel',0,47,3769,3.57634135020579302e+00,1.0,'The European ground squirrel (Spermophilus citellus), also known as the European souslik, is a species from the squirrel family, Sciuridae. It is among the few European species in the genus Spermophilus. Like all squirrels, it is a member of the rodent order. It is to be found in eastern and central Europe from southern Ukraine, to Asia Minor, Austria, the Czech Republic, Slovakia, Serbia, Hungary, Greece, Romania, Moldova, Bulgaria, North Macedonia and north as far as Poland but the range is divided in two parts by the Carpathian Mountains.
+The European ground squirrel grows to a length of approximately 20 cm (8 in) and a weight of approximately 300 grams (11 oz). It is a diurnal animal, living in colonies of individual burrows in pastures or grassy embankments. The squirrels emerge during the day to feed upon seeds, plant shoots and roots or flightless invertebrates. The colonies maint
+
+== Description ==
+The European ground squirrel is about the size of a brown rat, with an adult measuring 20 to 23 cm (8 to 9 in) and a weight of 240 to 340 g (8.5 to 12.0 oz). It has a slender build with a short bushy tail. The short dense fur is yellowish-grey, tinged with red, with a few indistinct pale and dark spots on the back. The underside is pale with a sandy-coloured abdomen. The large dark eyes are placed high on the head and the small, rounded ears are hidden in the fur. The dental formula is 1.0.2.31.0.1.3. The legs are powerful with sharp claws well adapted for digging. Males are slightly larger than females otherwise they look alike.
+The European ground squirrel has a shrill alarm call that will cause all other individuals in the vicinity to dive for cover. It also makes various soft chirruping and growling noises.
+The European ground squirrel could be confused with the speckled ground squir
+
+== Distribution and habitat ==
+The European ground squirrel is native to central and southeastern Europe where its range is divided by the Carpathian Mountains. Its range includes land at altitudes of up to 2,593 metres (8,507 ft) in southern Ukraine, Asia Minor, Austria, the Czech Republic, Slovakia, Serbia, Hungary, Greece, Romania, Moldova, Bulgaria, North Macedonia and north as far as Poland. It has become locally extinct in Germany and Poland but was reintroduced successfully into the wild in Poland in 2005. Some of the animals were sourced from the Budapest Ferenc Liszt International Airport.
+The European ground squirrel has very specific habitat requirements. It needs short turf in order to dig its tunnel system. It finds this on the steppes and in pasture, in dry banks, on sports fields, parks and lawns. These conditions are lost when changes in agricultural practice convert grassland into arable land and fore
+
+== Behaviour ==
+The European ground squirrel is a colonial animal and is mainly diurnal. It excavates a branching system of tunnels up to 2 metres (6 ft 7 in) deep with several entrances. At other places in the home range it digs unbranched bolt holes in which to hide if danger threatens. If alarmed it emits a piercing whistle and when it is out in the open it often sits upright and looks around for predators. These include the least weasel, red fox, domestic cat and some species of birds of prey. It feeds on grasses, other plants, flowers, seeds, cultivated crops, insects and occasionally the eggs of ground nesting birds or their chicks. A study in Bulgaria found that the squirrel spent about eleven hours a day outside its burrow in mid-summer but by early autumn this has reduced to seven hours. Rather over half of the day was spent foraging but other activities observed included exploration, running,
+
+== Breeding ==
+After emerging from hibernation in the spring, mating takes place during April or May. The gestation period is about twenty six days and five to eight young are born in a chamber deep in the burrow. They are naked and blind and their eyes open at about 4 weeks old. The female feeds them for six weeks and soon after that they are ready to leave the burrow. They reach maturity the following spring and may live for eight to ten years.','["European ground squirrel", "ground squirrel", "rodent"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:05:40.488474+00:00','wikidata_living');
+INSERT INTO "species" VALUES(1514,'Q628239','Colobus guereza','Mantled guereza','Mantled guereza',0,47,4786,3.68006342748194859e+00,1.0,'The mantled guereza (Colobus guereza), also known simply as the guereza, historically the eastern black-and-white colobus, and Abyssinian black-and-white colobus, is a black-and-white colobus, a type of Old World monkey. It is native to much of west central and east Africa, including Cameroon, Equatorial Guinea, Nigeria, Ethiopia, Kenya, Tanzania, Uganda and Chad. The species consists of several subspecies that differ in appearance. It has a distinctive appearance, which is alluded to in its name; the long white fringes of hair that run along each side of its black trunk are known as a mantle. Its face is framed with white hair and it has a large white tail tuft.
+The mantled guereza is diurnal and arboreal, found in both deciduous and evergreen forests. It is an adaptable species that can cope with habitat disturbance and prefers secondary forest close to rivers or lakes. Although previo
+
+== Physical description ==
+The mantled guereza has a distinctive pelage, which is mostly black, with long white fringes of silky hair—known as a mantle or ornamentation—along the sides of its body and tail. The bands that make up the mantle start at the shoulders and extend along the back until they connect at the lower torso. The tail is long and ends in a white tuft which varies in how much it covers the tail. These features vary in color among subspecies, for example the tail of C. g. guereza is gray until the white tail tuft which covers half of its length, while the tail tuft of C. g. caudatus makes up 80% of the tail. The mantle color ranges from white to cream or yellow. Its face is framed by white hair and it has bushy cheek hairs. The thigh has a white stripe.
+Infants are born with pink skin and white hair. The hair and skin darken as they age and by three to four months they attain adult coloration. Male
+
+== Distribution and habitat ==
+The mantled guereza is distributed throughout Equatorial Africa. It ranges from Nigeria and Cameroon in the west to Ethiopia, Kenya, Uganda, and northern Tanzania in the east. The mantled guereza lives in both deciduous and evergreen forests. It mainly inhabits forest and savannah woodlands and often extend into highland and montane forests. It can be found in other forest habitats, both primary and secondary, such as riparian (near fresh or brackish water), gallery, and upland forests. It is particularly common in forests close to rivers and lakes and at high elevations. It can be found in elevations as high as 3,300 metres (10,800 ft). This species prefers secondary forests and selects them over old-growth forests if given the choice. It is likely that the mantled guereza prefers these forests due to the increased number of food trees and the weaker chemical defenses of the species wit
+
+== Ecology ==
+The mantled guereza is primarily arboreal, but does sometimes descend on the ground to forage and travel, perhaps more so than most other colobines. It is diurnal and rests for up to half the day. Foraging or travelling are the next most common activity. Sometime after dawn, mantled guereza groups leave their sleeping trees and will return to them at dusk. During the day, the mantled guereza has long rest periods in between periods of moving and feeding. Other activities, including grooming, greeting, playing and being vigilant, are performed to a lesser extent.
+
+Despite its reputation as an exclusive leaf-eater, the mantled guereza is not an obligate folivore. While it mainly eats leaves and fruit, its diet is quite variable. It may eat bark, wood, seeds, flowers, petioles, lianas, aquatic-plants, arthropods, soil, and even concrete from buildings. The amount of each food item in its di
+
+== Behaviour ==
+
+=== Social structure ===
+The mantled guereza lives in stable social groups usually containing three to fifteen members. The groups usually contain one male, several females and juveniles. In some populations, groups containing several males are common. In multi-male groups, males tend to be aggressive with one another with one being dominant. Some males may be expelled from these groups. Multi-male groups may contain father-son pairs or unrelated males. Males that are not part of groups either live solitarily or with other outside males in bachelor groups. The females keep the groups cohesive and they are matrilineally related. They rarely disperse from their natal groups, except possibly when they break apart. Males on the other hand, usually leave when they become subadults or adults. They may start out being solitary and or in bachelor groups. They gain entry into a social group either by being on the periphe','["mantled guereza", "colobus monkey"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:05:40.782975+00:00','wikidata_living');
+INSERT INTO "species" VALUES(1515,'Q631822','Apodemus agrarius','Striped field mouse','Striped field mouse',0,47,2113,3.32510498297140744e+00,1.0,'The striped field mouse (Apodemus agrarius) is a rodent in the family Muridae. The range of this species stretches from Eastern Europe to Eastern Asia.
+
+== Description ==
+The upper parts of the striped field mouse are grayish brown with a rusty tint with a prominent mid-dorsal black stripe. The under parts are paler and grayish. The ears and eyes are relatively small. The body length reaches 126 mm, with a tail of up to 90 mm, and it weighs up to 50 g.
+
+== Distribution and habitat ==
+The striped field mouse has an extensive but disjunct distribution, split into two ranges. The first reaches from central and eastern Europe to Lake Baikal (Russia) in the north, and China in the south. The second includes parts of the Russian Far East and from there reaches from Mongolia to Japan. Its expansion across Eastern Europe appears to be relatively recent; the species is thought to have reached Austria in the 1990s.
+The striped field mouse inhabits a wide range of habitats including the edges of woodlands, grasslands and marshes, pastures and gardens, and urban areas. In the winter, it may be found in haystacks, storehouses, and dwellings.
+
+== Ecology ==
+The striped field mouse excavates a short burrow with a nesting chamber at a shallow depth. It is nocturnal during the summer, but mainly diurnal in the winter. Its diet varies and includes green parts of plants, roots, seeds, berries, nuts, and insects. Three to five broods are born in a year with an average of six young per litter and the population can build up rapidly in a good season. Limiting factors include frequent torrential rains during a warm season, early soil freezing, and predation.','["striped field mouse", "wood mouse", "Apodemus"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:05:41.064846+00:00','wikidata_living');
+INSERT INTO "species" VALUES(1516,'Q642685','Anthus petrosus','European rock pipit','European rock pipit',0,47,1363,3.13481437032046,1.0,'The European rock pipit (Anthus petrosus), or simply rock pipit, is a species of small passerine bird that breeds in western Europe on rocky coasts. It has streaked greyish-brown upperparts and buff underparts, and is similar in appearance to other European pipits. There are two subspecies, of which the nominate is non-migratory, and the Fennoscandian one is migratory, wintering in shoreline habitats further west and south in Europe. The European rock pipit is territorial at least in the breeding season, and year-round where it is resident. Males will sometimes enter an adjacent territory to assist the resident in repelling an intruder, behaviour only otherwise known from the African fiddler crab.
+European rock pipits construct a cup nest under coastal vegetation or in cliff crevices and lay four to six speckled pale grey eggs which hatch in about two weeks with a further 16 days to fled
+
+== Description ==
+The European rock pipit is 16.5–17 centimetres (6.5–6.7 in) long and weighs 18–32.5 grams (0.63–1.15 oz). The nominate race has smoky-olive upperparts, weakly streaked with darker brown, and buff underparts, heavily marked with poorly defined brown streaks. The legs, bill and iris are dark brown or blackish, and there is a pale eye-ring. The sexes are alike; although males average slightly brighter than females, the overlap is complete and birds cannot be sexed on appearance or measurements. Immature birds resemble the adult, although they may sometimes be browner and more streaked above, looking superficially similar to meadow pipits.
+The eastern subspecies A. p. littoralis can only be reliably distinguished from the nominate subspecies in summer plumage, when it may show pinkish underparts and a pale supercilium (eyebrow), thereby resembling the water pipit. European rock pipits in win
+
+== Distribution and habitat ==
+The European rock pipit is almost entirely coastal, frequenting rocky areas typically below 100 metres (330 ft), although on St Kilda it breeds at up to 400 metres (1,300 ft). The European rock pipit is not troubled by wind or rain, although it avoids very exposed situations. It may occur further inland in winter or on migration.
+The breeding range is temperate and Arctic Europe on western and Baltic Sea coasts, with a very small number sometimes nesting in Iceland. The nominate race is largely resident, with only limited movement. A. p. littoralis is largely migratory, wintering on coasts from southern Scandinavia to southwest Europe, with a few reaching Morocco. Wanderers have reached Spitsbergen and the Canary Islands, but records in Europe away from the coast are rare. For example, a male shot at Dresden in 1894, now in the collection of the local State Museum of Zoology, is the sole
+
+== Behaviour ==
+The European rock pipit is a much more approachable bird than the water pipit. If startled, it flies a fairly short distance, close to the ground, before it alights, whereas its relative is warier and flies some distance before landing again. Eurasian rock pipits are usually solitary, only occasionally forming small flocks.
+
+=== Breeding ===
+The European rock pipit is highly territorial in the breeding season, and throughout the year where it is resident. Breeding males have a song display in which they fly to 15–30 metres (49–98 ft) above the ground, then circle or descend to the ground with a fluttering "parachute" flight. Territorial males will sometimes enter the territory of an adjacent male to cooperate in evicting an intruder. This behaviour, which requires the ability to distinguish the resident from the intruder, is only otherwise known from the African fiddler crab.
+Eggs are laid from early to mid-April in Britain and Ireland, from mid-May in southern Scandinavia, and from June in the north. The nest is always close to the shore, in a cliff crevice or hole, or under the cover of vegetation. It is constructed by the female from seaweed and dead grass, and lined with finer fibres or hair.
+The clutch is four to six eg
+
+=== Feeding ===
+The European rock pipit''s feeding habitat is rocky coasts, rather than the damp grassland favoured by the water pipit. The European rock pipit feeds mainly on invertebrates, seeking out most of its prey on foot, only occasionally flying to catch insects. It will venture into shallow water as it follows retreating waves, and may take advantage of human activity that exposes sea slaters or other species that hide under stones.
+Food items include snails, worms, small crustaceans, flies and beetles. The proportions of each prey species vary with season and locality. Amphipod larvae are important in Ireland and Scotland, crustaceans in Norway, and the mollusc Assiminea grayana in the Netherlands. Small fish are occasionally eaten, and in hard weather pipits may scavenge for other food, including human food litter. There is little competition from other species for food, since rocky beach spec','["European rock pipit", "bird on cliff"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:05:41.366823+00:00','wikidata_living');
+INSERT INTO "species" VALUES(1517,'Q648494','Fregata minor','Great frigatebird','Great frigatebird',0,47,6057,3.78232926899683707e+00,1.0,'The great frigatebird (Fregata minor) is a large seabird in the frigatebird family. There are major nesting populations in the tropical Pacific Ocean, such as Hawaii and the Galápagos Islands; in the Indian Ocean, colonies can be found in the Seychelles (on Aldabra and Aride Islands) and Mauritius, and there is a tiny population in the South Atlantic, mostly on and around St. Helena and Boatswain Bird Island (Ascension Island).
+The great frigatebird is a large and lightly built seabird up to 105 cm long with predominantly black plumage. The species exhibits sexual dimorphism; the female is larger than the adult male and has a white throat and breast, and the male''s scapular feathers have a purple-green sheen. In the breeding season, the male is able to distend his striking red gular sac. The species feeds on fish taken in flight from the ocean''s surface (mostly flying fish), and indulges
+
+== Description ==
+The great frigatebird measures 85 to 105 cm (33 to 41 in) in length and has a wingspan of 205–230 cm (81–91 in). Male great frigatebirds are smaller than females, but the extent of the variation varies geographically. The male birds weigh 1,000–1,450 g (2.20–3.20 lb) while the heavier female birds weigh 1,215–1,590 g (2.679–3.505 lb).
+
+Frigatebirds have long narrow pointed wings and a long narrow deeply forked tail. They have the highest ratio of wing area to body mass and the lowest wing loading of any bird. This has been hypothesized to enable the birds to use marine thermals created by small differences between tropical air and water temperatures. The plumage of males is black with scapular feathers that have a green iridescence when they refract sunlight. Females are black with a white throat and breast and have a red eye ring. Juveniles are black with a rust-tinged white face, head,
+
+== Distribution and habitat ==
+The great frigatebird has a wide distribution throughout the world''s tropical seas. Hawaii is the northernmost extent of their range in the Pacific Ocean, with around 10,000 pairs nesting mostly in the Northwestern Hawaiian Islands. In the Central and South Pacific, colonies are found on most island groups from Wake Island to the Galápagos to New Caledonia with a few pairs nesting on Australian possessions in the Coral Sea. Colonies are also found on numerous Indian Ocean islands, the most well-known include the Seychelles islands of Aldabra and Aride, Christmas Island, the Maldives and Mauritius. The Atlantic population is very small, restricted to Ascension Island, St. Helena, and the Brazilian islands of Trindade and Martin Vaz.
+Great frigatebirds undertake regular migrations across their range, both regular trips and more infrequent widespread dispersals. Birds marked with wing tags
+
+== Behaviour ==
+
+=== Feeding ===
+The great frigatebird forages in pelagic waters within 80 km (50 mi) of the breeding colony or roosting areas. Flying fish from the family Exocoetidae are the most common item in the diet of the great frigatebird; other fish species and squid may be eaten as well. Prey is snatched while in flight, either from just below the surface or from the air in the case of flying fish flushed from the water. Great frigatebirds will make use of schools of predatory tuna or pods of dolphins that push schooling fish to the surface. Like all frigatebirds they will not alight on the water surface and are usually incapable of taking off should they accidentally do so. They are often seen foraging in large, mixed-species flocks, especially flocking with sooty terns and wedge-tailed shearwaters.
+Great frigatebirds will also hunt seabird chicks at their breeding colonies, taking mostly the chicks of sooty t
+
+=== Breeding ===
+Great frigatebirds are seasonally monogamous, with a breeding season that can take two years from mating to the end of parental care. The species is colonial, nesting in bushes and trees (and on the ground in the absence of vegetation) in colonies of up to several thousand pairs. Nesting bushes are often shared with other species, especially red-footed boobies and other species of frigatebirds.
+Both sexes have a patch of skin at the throat that is the gular sac; in male great frigatebirds this skin is red and can be inflated to attract a mate. Groups of males sit in bushes and trees and force air into their sac, causing it to inflate over a period of 20 minutes into a startling red balloon. As females fly overhead the males waggle their heads from side to side, shake their wings and call. Females will observe many groups of males before forming a pair bond. Having formed a bond the pair','["great frigatebird", "frigatebird", "sea bird"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:05:41.663479+00:00','wikidata_living');
+INSERT INTO "species" VALUES(1518,'Q649513','Stenella longirostris','Spinner dolphin','Spinner dolphin',0,47,7875,3.89630570746608073e+00,1.0,'The spinner dolphin (Stenella longirostris) is a small dolphin found in off-shore tropical waters around the world. It is famous for its acrobatic displays in which it rotates around its longitudinal axis as it leaps through the air. It is a member of the family Delphinidae of toothed whales.
+The distribution of the spinner dolphin extends across the tropical and subtropical waters of all oceans. Spinner dolphins exhibit a diurnal schedule characterised by predictable daily geographic migrations, spending mornings resting and socialising in shallow coastal waters before travelling offshore to forage at night.
+Concerns have been raised regarding the effects of anthropogenic activities on the species. Tourist vessels used for dolphin watching may disrupt normal behaviour, particularly when vessel numbers are high or when vessels approach dolphins more closely than permitted by local guidel
+
+== Description ==
+Spinner dolphins are small cetaceans with a slim build. Adults are typically 129–235 cm long and reach a body mass of 23–79 kg. This species has an elongated rostrum and a triangular or subtriangular dorsal fin. Spinner dolphins generally have tripartite color patterns. The dorsal area is dark gray, the sides light gray, and the underside pale gray or white. Also, a dark band runs from the eye to the flipper, bordered above by a thin, light line. However, the spinner dolphin has more geographic variation in form and coloration than other cetaceans. In the open waters of eastern Pacific, dolphins have relatively small skulls with short rostra. A dwarf form of spinner dolphin occurs around Southeast Asia. In these same subspecies, a dark dorsal cape dims their tripartite color patterns. Further offshore, subspecies tend to have a paler and less far-reaching cape. In certain subspecies, som
+
+== Ecology ==
+The spinner dolphin lives in nearly all tropical and subtropical waters between 40°N and 40°S. The species primarily inhabits coastal waters, islands, or banks. However, in the eastern tropical Pacific, spinner dolphins live far from shore. Spinner dolphins may use different habitats depending on the season.
+The spinner dolphin feeds mainly on small mesopelagic fish, squids, and sergestid shrimps, and will dive 200–300 m to feed on them. Spinner dolphins of Hawaii are nocturnal feeders and forage in deep scattering layers, which contain many species. The dwarf spinner dolphin may feed mostly on benthic fish in reefs and shallow water. Off Oahu, Hawaii, spinner dolphins forage at night and cooperatively herd their prey into highly dense patches. They swim around the prey in a circle and a pair may swim through the circle to make a catch. 
+Spinner dolphins are preyed on by sharks. Other po
+
+== Behavior and life history ==
+Due to the spinner dolphin foraging and feeding at night, in certain regions, such as Hawaii and northern Brazil, dolphins spend the daytime resting in shallow bays near deep water. Spinner dolphins rest as a single unit, moving back and forth slowly in a tight formation but just out of contact with one another. These resting behaviors are observed for about four to five hours daily. During rest periods, spinner dolphins rely on vision rather than echolocation. At dusk, they travel offshore to feed. They travel along the shore during foraging trips, and the individuals that occupy the same bay may change daily. Some individual dolphins do not always go to a bay to rest; however, in Hawaii, dolphins do seem to return to the same site each trip.
+
+Spinner dolphins live in an open and loose social organization. The spinner dolphins of Hawaii live in family groups, but also have associations
+
+=== Spinning behavior ===
+Spinner dolphins are known for their acrobatics and aerial behaviors. A spinner dolphin comes out of the water front first and twists its body as it rises into the air. When it reaches its maximum height, the dolphin descends back into the water, landing on its side. A dolphin can make two to seven spins in one leap; the swimming and rotational speed of the dolphin as it spins underwater affects the number of spins it can do while airborne. These spins may serve several functions. Some of these functions are believed by experts to be acoustic signaling or communication. Another reason is to remove ectoparasites such as remoras. Dolphins may also make nose-outs, tail slaps, flips, head slaps, "salmon leaps", and side and back slaps.','["spinner dolphin", "tropical dolphin"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:05:41.959914+00:00','wikidata_living');
+INSERT INTO "species" VALUES(1519,'Q649549','Dasypus novemcinctus','Nine-banded armadillo','Nine-banded armadillo',0,47,26227,4.41876517499447807e+00,1.0,'The nine-banded armadillo (Dasypus novemcinctus), also called the nine-banded long-nosed armadillo or common armadillo, is a species of armadillo native to South America. The Mexican long-nosed armadillo of North America was formerly treated as a subspecies of the nine-banded armadillo.
+The nine-banded armadillo is a solitary, mainly nocturnal animal, found in many kinds of habitats, from mature and secondary rainforests to grassland and dry scrub. It is an insectivore, feeding chiefly on ants, termites, and other small invertebrates. The armadillo can jump 91–120 cm (3–4 ft) straight in the air if sufficiently frightened, making it a particular danger on roads.
+
+== Description ==
+Nine-banded armadillos generally weigh from 2.5–6.5 kg (5.5–14.3 lb), though the largest specimens can scale up to 10 kg (22 lb). They are one of the largest species of armadillos. Head and body length is 38–58 cm (15–23 in), which combines with the 26–53 cm (10–21 in) tail, for a total length of 64–107 cm (25–42 in). They stand 15–25 cm (5.9–9.8 in) tall at the top of the shell. The outer shell is composed of ossified dermal scutes covered by nonoverlapping, keratinized epidermal scales, which are connected by flexible bands of skin. This armor covers the back, sides, head, tail, and outside surfaces of the legs. The underside of the body and the inner surfaces of the legs have no armored protection. Instead, they are covered by tough skin and a layer of coarse hair. The vertebrae attach to the carapace.
+The claws on the middle toes of the forefeet are elongated for digging, though not
+
+== Habitat ==
+The nine-banded armadillo evolved in a warm, rainy environment, and is still most commonly found in regions resembling its ancestral home. As a very adaptable animal, though, it can also be found in scrublands, open prairies, and tropical rainforests. It cannot thrive in particularly cold or dry environments, as its large surface area, which is not well insulated by fat, makes it especially susceptible to heat and water loss.
+
+== Diet ==
+Nine-banded armadillos are generally insectivores. They forage for meals by thrusting their snouts into loose soil and leaf litter and frantically digging in erratic patterns, stopping occasionally to dig up grubs, beetles (perhaps the main portion of this species'' prey selection), ants, termites, grasshoppers, other insects, millipedes, centipedes, arachnids, worms, and other terrestrial invertebrates, which their sensitive noses can detect through 8 in (20 cm) of soil. They then lap up the insects with their sticky tongues. Nine-banded armadillos have been observed to roll about on ant hills to dislodge and consume the resident ants. They supplement their diets with amphibians and small reptiles, especially in more wintery months when such prey tends to be more sluggish, and occasionally bird eggs and baby mammals. Carrion is also eaten, although perhaps the species is most attracted t
+
+== Behavior ==
+Nine-banded armadillos are solitary, largely nocturnal animals that come out to forage around dusk. They are extensive burrowers, with a single animal sometimes maintaining up to 12 burrows on its range. These burrows are roughly 20 cm (8 in) wide, 210 cm (7 ft) deep, and 760 cm (25 ft) long. Armadillos mark their territory with urine, feces, and excretions from scent glands found on the eyelids, nose, and feet. Males hold breeding territories and may become aggressive in order to keep other males out of their home range to increase chances of pairing with a female. Territorial disputes are settled by kicking and chasing. When they are not foraging, armadillos shuffle along fairly slowly, stopping occasionally to sniff the air for signs of danger.
+
+=== Predation ===
+If alarmed, nine-banded armadillos can flee with surprising speed. Occasionally, a large predator may be able to ambush the armadillo before it can clear a distance, and breach the hard carapace with a well-placed bite or swipe. If the fleeing escape fails, the armadillo may quickly dig a shallow trench and lodge itself inside. Predators are rarely able to dislodge the animal once it has burrowed itself, and abandon their prey when they cannot breach the armadillo''s armor or grasp its tapered tail. Due to their softer carapaces, juvenile armadillos are more likely to fall victim to natural predation and their cautious behavior generally reflects this. Young nine-banded armadillos tend to forage earlier in the day and are more wary of the approach of an unknown animal (including humans) than are adults. Their known natural predators include cougars (perhaps the leading predator), maned wo','["nine-banded armadillo", "armadillo", "South America"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:05:42.244920+00:00','wikidata_living');
 INSERT INTO "species" VALUES(152,'Q80378','Rhincodon typus','Whale shark','Whale shark',0,94,159895,5.20383759945820312e+00,1.0,'The whale shark (Rhincodon typus) is a slow-moving, filter-feeding carpet shark and the largest known extant fish species. An individual with a length of 18.8 m (61.7 ft) has been considered the largest reliably recorded. The whale shark holds many records for size in the animal kingdom, most notably being by far the largest living non-cetacean animal. It is the only living species of the genus Rhincodon and the only extant member of the family Rhincodontidae, which belongs to the subclass Elasmobranchii in the class Chondrichthyes. Before 1984, it was classified as Rhiniodon into Rhinodontidae. An extinct species, Rhincodon ferriolensis, was described in Europe (probably in Spain), in the Late Burdigalian stage.
 The whale shark is an active filter feeder, primarily consuming plankton, krill, fish eggs, and small schooling fish such as sardines and anchovies. The shark can process over 6
 
@@ -9474,6 +9850,158 @@ Evidence suggests that males grow faster than females in the earlier stages of l
 
 == Diet ==
 The whale shark is a filter feeder – one of only three known filter-feeding shark species (along with the basking shark and the megamouth shark). It feeds on plankton including copepods, krill, chaetognaths, jellyfish, fish eggs, Christmas Island red crab larvae and small nektonic life, such as small squid or fish (sardines, anchovies, mackerels and small tunas). It also feeds on clouds of eggs during mass spawning of fish and corals. In addition, they have been found to ingest and partially digest Sargassum, thus making them omnivores. The many rows of vestigial teeth play no role in feeding. Feeding occurs either by ram filtration, in which the animal opens its mouth and swims forward, pushing water and food into the mouth, or by active suction feeding, in which the animal opens and closes its mouth, sucking in volumes of water that are then expelled through the gills. In both cases, t','["whale shark", "filter feeding shark", "marine giant"]',NULL,'done',1,'active',NULL,0,NULL,'2026-11-01T18:01:12.828265+00:00','wikidata_living');
+INSERT INTO "species" VALUES(1520,'Q673380','Oncorhynchus gorbuscha','Pink salmon','Pink salmon',0,47,11592,4.06419583586464305e+00,1.0,'Pink salmon or humpback salmon (Oncorhynchus gorbuscha) is a species of euryhaline ray-finned fish in the family Salmonidae. It is the type species of the genus Oncorhynchus (Pacific salmon), and is the smallest and most abundant of the seven officially recognized species of salmon. The species'' scientific name is based on the Russian common name for this species gorbúša (горбуша), which literally means humpie.
+
+== Description ==
+In the ocean, pink salmon are bright silver fish. After returning to their spawning streams, their coloring changes to pale grey on the back with yellowish-white belly (although some turn an overall dull green color). As with all salmon, in addition to the dorsal fin, they also have an adipose fin. The fish is characterized by a white mouth with black gums, no teeth on the tongue, large oval-shaped black spots on the back, a v-shaped tail, and an anal fin with 13–17 soft rays. During their spawning migration, males develop a pronounced humped back, hence their nickname "humpies". Pink salmon average 4.8 pounds (2.2 kg) in weight. The maximum recorded size was 30 inches (76 cm) and 15 pounds (6.8 kg).
+
+== Ecology ==
+
+=== Habitat ===
+Pink salmon are coldwater fish with a preferred temperature range of 5.6 to 14.6 °C, an optimal temperature of 10.1 °C, and an upper incipient lethal temperature of 25.8 °C.
+
+=== Reproduction ===
+Pink salmon in their native range have a strict two year life cycle, thus odd and even-year populations do not interbreed. In the state of Washington, pink salmon runs occur on odd years.  Adult pink salmon enter spawning streams from the ocean, usually returning to the stream where they originated. Spawning occurs between late June and mid-October, in coastal streams and some longer rivers, and in the intertidal zone or at the mouth of streams if hyporheic freshwater is available. Using her tail, the female digs a trough-shaped nest, called a redd or rede (Scandinavian word for "nest"), in the gravel of the stream bed, where she deposits her eggs. As she expels the eggs, she is approached by one or more males, which fertilize them as they fall into the redd. Subsequently, the female covers the newly deposited zygotes, again with thrusts of her tail, against the gravel at the top of the
+
+=== Diet ===
+In their freshwater stage, juvenile pink salmon consume invertebrates and zooplankton. In the ocean, they feed on a variety of plankton, invertebrates, and small fish. Adults do not feed as they return to freshwater to spawn.','["pink salmon", "Pacific salmon", "salmon spawning"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:05:42.530089+00:00','wikidata_living');
+INSERT INTO "species" VALUES(1521,'Q688641','Eudyptes chrysocome','Western rockhopper penguin','Western rockhopper penguin',0,47,3895,3.59061894820657778e+00,1.0,'The western rockhopper penguin (Eudyptes chrysocome) is a species of rockhopper penguin. It occurs in subantarctic waters around the southern coast of South America and nearby islands.
+The western rockhopper penguin was formerly considered to be conspecific with the eastern rockhopper penguin (Eudyptes filholi) of the western Pacific and Indian Oceans, with the combined species then known as southern rockhopper penguin. These two taxa together had previously also been considered conspecific with the northern rockhopper penguin (E. moseleyi).
+
+== Description ==
+This is the smallest of the yellow-crested, black-and-white penguins in the genus Eudyptes. It reaches a length of 45–58 cm (18–23 in) and typically weighs 2–3.4 kg (4.4–7.5 lb), although there are records of exceptionally large rockhoppers weighing 4.5 kg (9.9 lb). It has slate-grey upper parts and has straight, bright yellow eyebrows ending in long yellowish plumes projecting sideways behind a red eye.
+
+== Ecology ==
+The western rockhopper penguin group has a global population of roughly 1 million pairs. It breeds on the Falkland Islands and on islands off Patagonia. Outside the breeding season, western rockhopper penguins can be found roaming the waters offshore from their colonies.
+These penguins feed on krill, squid, octopus, lantern fish, mollusks, plankton, cuttlefish, and mainly crustaceans.
+A rockhopper penguin named ''Rocky'' in Bergen Aquarium in Norway lived to 29 years 4 months. It died in October 2003. This stands as the age record for rockhopper penguins, and possibly it was the oldest penguin known.
+
+== Behaviour ==
+Their common name refers to the fact that, unlike many other penguins, which get around obstacles by sliding on their bellies or by awkward climbing using their flipper-like wings as aid, rockhoppers will try to jump over boulders and across cracks. This behaviour is by no means unique to this species however; the other "crested" penguins in the genus Eudyptes also hop around rocks. But the rockhopper''s congeners occur on remote islands in the New Zealand region, whereas the rockhopper penguins are found in places that were visited by explorers and whalers since the Early Modern era. Hence, it is this particular species in which this behaviour was first noted.
+
+Their breeding colonies are located from sea level to cliff-tops and sometimes inland. Their breeding season starts in September and ends in November. Two eggs are laid but only one is usually incubated. Incubation lasts 35 days a
+
+=== Variation in foraging behaviour ===
+Rockhopper penguins are known to have complex foraging behaviour. Influenced by factors such as sea ice abundance, prey availability, breeding stage, and seasonality, rockhopper penguins must be able to adapt their behaviour to fit the current conditions. Rockhopper penguins employ different strategies according to their conditions. When making foraging trips, rockhoppers typically leave and return to their colonies in groups. One study showed they are known for going up to 157 km (98 mi) away from their colonies when foraging. Females typically forage during the day in 11–12 hour trips consisting of many dives, but they will occasionally forage at night. Night dives are typically much shallower than day dives. Dives typically last around 12h, but can be up to 15hrs, with penguins leaving the colony around dawn (04:00) and returning at dusk (19:00).
+
+Rockhopper penguins employ different','["western rockhopper penguin", "rockhopper penguin"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:05:42.826892+00:00','wikidata_living');
+INSERT INTO "species" VALUES(1522,'Q695736','Taurotragus derbianus','Giant eland','Giant eland',0,47,11499,4.0606978403536118e+00,1.0,'The giant eland (Tragelaphus derbianus), also known as Lord Derby''s eland or greater eland, is an open-forest and savanna antelope. A species of the family Bovidae and genus Tragelaphus, it was described in 1847 by John Edward Gray. The giant eland is the largest species of antelope, with a body length ranging from 220–290 cm (7.2–9.5 ft). There are two subspecies: T. d. derbianus and T. d. gigas.
+The giant eland is a herbivore, eating grasses, foliage and branches. They usually form small herds consisting of 15–25 members, both males and females. Giant elands are not territorial, and have large home ranges. They are naturally alert and wary, which makes them difficult to approach and observe. They can run at up to 70 km/h (43 mph) and use this speed as a defence against predators. Mating occurs throughout the year but peaks in the wet season. They mostly inhabit broad-leafed savannas, w
+
+== Description ==
+The giant eland is a spiral-horned antelope. Despite its common name, this species broadly overlaps in size with the common eland (Tragelaphus oryx). However, the giant eland is somewhat larger on average than the common eland and is thus the largest species of antelope in the world. It is typically between 219 and 291 cm (7.19 and 9.55 ft) in head-and-body length and stands approximately 128 to 181 cm (4.20 to 5.94 ft) at the shoulder. Giant elands exhibit sexual dimorphism, as males are larger than females. The males weigh 400 to 1,200 kg (880 to 2,650 lb) and females weigh 300 to 600 kg (660 to 1,320 lb). The tail is long, having a dark tuft of hair, and averages 91 cm (36 in) in length. The life expectancy of the giant eland is up to 25 years.
+The smooth coat is reddish-brown to chestnut, usually darker in males than females, with 8–12 well-defined vertical white stripes on the torso
+
+== Habitat and distribution ==
+Giant elands live in the broad-leafed savanna, woodlands, and glades of central and western Africa, which correspond to the two subspecies. They also live in forests as well as on the fringes of deserts. The giant elands can also live in deserts, as they produce very dry dung. They are found in South Sudan and Central African Republic into northern Cameroon and southern Chad.
+They inhabit places near hilly or rocky landscapes and those with water sources nearby. Science author Jonathan Kingdon had thought the giant elands lived only in woodlands of Isoberlinia doka, an African hardwood tree. The giant eland is adapted to these broad-leafed, deciduous Isoberlinia woodlands. Recent studies proved that they also inhabit woodlands with trees of the genera Terminalia, Combretum, and Afzelia.
+In the past, giant elands occurred throughout the relatively narrow belt of savanna woodland that exte
+
+== Ecology and behaviour ==
+Primarily nocturnal, giant elands have large home ranges and seasonal migration patterns. They form separate groups of males and of females and juveniles. Adult males mainly remain alone, and often spend time with females for an hour to a week. A gregarious species, giant eland herds usually consist of 15–25 animals (sometimes even more) and do not disband during the wet season, suggesting that social rather than ecological factors are responsible for herding. During the day, herds often rest in sheltered areas. As many other animals do, giant elands scrape mineral lick sites with the help of horns to loosen soil.
+Giant elands are alert and wary, making them difficult to approach and observe or to hunt. If a bull senses danger, he will give deep-throated barks while leaving the herd, repeating the process until the whole herd is aware of the danger. Giant elands can move quickly, running
+
+=== Diet ===
+Primarily a herbivore, the giant eland eats grasses and foliage, as well as other parts of a plant. In the rainy season, they browse in herds and feed on grasses. They can eat coarse, dry grass and weeds if nothing else is available. They eat fruits too, such as plums. A study in South Africa showed that an eland''s diet consists of 75% shrubs and 25% grasses, with highly varying proportions. They often use their long horns to break off branches.
+As they need a regular intake of water in their diet, they prefer living in places with a nearby water source. However, some adaptations they possess help them to survive even in the lack of water by maintaining a sufficient quantity of it in their body. They produce very dry dung compared to domestic cattle. In deserts, they can get their required water from the moisture of succulent plants. Another way in which they conserve water is by resting','["giant eland", "savanna antelope", "open forest"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:05:43.113721+00:00','wikidata_living');
+INSERT INTO "species" VALUES(1523,'Q720497','Phylloscopus borealis','Arctic warbler','Arctic warbler',0,47,1620,3.20978301484851513e+00,1.0,'The Arctic warbler (Phylloscopus borealis) is a widespread leaf warbler in birch or mixed birch forest near water throughout its breeding range in Fennoscandia and the northern Palearctic. It has established a foothold in North America, breeding in Alaska. This warbler is strongly migratory; the entire population winters in southeast Asia. It therefore has one of the longest migrations of any Old World insectivorous bird.
+It traditionally included populations that breed in Kamchatka, the Kuril Islands and Japan, but genetic and vocal evidence strongly suggested these should be treated as separate species, and are all now considered distinct with the Kamchatka leaf warbler in Kamchatka, Hokkaido and the Kuril Islands, and the Japanese leaf warbler in Japan (except Hokkaido).
+The nest is on the ground in a low shrub. Like most Old World warblers, this small passerine is insectivorous.
+This is a typical leaf warbler in appearance, greyish-green above and off-white below. Its single wing bar distinguishes it from most similar species except the greenish warbler, Phylloscopus trochiloides. It is larger than that species and has a heavier, dagger-like bill, with a dark tip to the lower mandible. Its song is a fast trill.
+This species occurs as an autumn vagrant in western Europe and is annual on Great Britain. There were 225 confirmed arctic warbler sightings in Britain between 1958 and 2001.
+The genus name Phylloscopus is from Ancient Greek phullon, "leaf", and skopos, "seeker" (from skopeo, "to watch"). The specific borealis is from Latin and means "northern".
+
+
+== References ==','["arctic warbler", "leaf warbler"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:05:43.402716+00:00','wikidata_living');
+INSERT INTO "species" VALUES(1524,'Q72260','Microcarbo niger','Little cormorant','Little cormorant',0,47,2546,3.40602894496361496e+00,1.0,'The little cormorant (Microcarbo niger) is a member of the cormorant family of seabirds. Slightly smaller than the Indian cormorant it lacks a peaked head and has a shorter beak. It is widely distributed across the Indian subcontinent and extends east to Java, where it is sometimes called the Javanese cormorant. It forages singly or sometimes in loose groups in lowland freshwater bodies, including small ponds, large lakes, streams and sometimes coastal estuaries. Like other cormorants, it is often found perched on a waterside rock with its wings spread out after coming out of the water. The entire body is black in the breeding season but the plumage is brownish, and the throat has a small whitish patch in the non-breeding season. These birds breed gregariously in trees, often joining other waterbirds at heronries.
+
+== Description ==
+The little cormorant is about 50 centimetres (20 in) long and only slightly smaller than the Indian cormorant (Phalacrocorax fuscicollis). The Indian cormorant has a narrower and longer bill which ends in a prominent hook tip, blue iris and a more pointed head profile. The breeding adult bird has a glistening all black plumage with some white spots and filoplumes on the face. There is also a short crest on the back of the head. The eyes, gular skin and face are dark. In the non-breeding bird or juvenile, the plumage is brownish and the bill and gular skin can appear more fleshy. The crest becomes inconspicuous and a small and well-marked white patch on the throat is sometimes visible. Towards the west of the Indus River valley, its range can overlap with vagrant pygmy cormorants (Microcarbo pygmaeus), which can be difficult to differentiate in the field and are sometimes even considered
+
+== Behaviour and ecology ==
+Little cormorants tend to forage mainly in small loose groups and are often seen foraging alone. They swim underwater to capture their prey, mainly fish. A study in northern India found that the little cormorant fished in water which was less than a metre deep and captured fishes of about 2–8 centimetres (0.79–3.15 in) length. They propel themselves underwater using their webbed feet. Captured fishes are often brought up to the surface to swallow them and during this time other birds including other little cormorants, painted storks, gulls and egrets may attempt to steal them. Indian cormorants tend to fish communally in larger groups. Like all other cormorants, they will emerge from water and will hold out their wings and stay immobile for a while. The behaviour has been suggested to be for wing-drying, but this interpretation is debated. A study in Sri Lanka found that the time spent w','["little cormorant", "cormorant", "seabird"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:05:44.009586+00:00','wikidata_living');
+INSERT INTO "species" VALUES(1525,'Q723904','Gambusia affinis','Mosquitofish','Mosquitofish',0,47,12575,4.09954252869533242e+00,1.0,'The western mosquitofish  (Gambusia affinis) is a North American freshwater poeciliid fish, also known commonly, if ambiguously, as simply mosquitofish or by its generic name, Gambusia, or by the common name gambezi. Its sister species, the eastern mosquitofish (Gambusia holbrooki) is also referred to by these names.
+Mosquitofish are small in comparison to many other freshwater fish, with females reaching a maximum length of 7 cm (2.8 in) and males a maximum length of 4 cm (1.6 in). The female can be distinguished from the male by her larger size and a gravid spot at the posterior of her abdomen. The name "mosquitofish" was given because the fish eats mosquito larvae, and has been used more than any other fishes for the biological control of mosquitoes. Gambusia typically eat zooplankton, beetles, mayflies, caddisflies, mites, and other invertebrates; mosquito larvae make up only a small
+
+== Description ==
+Mosquitofish are small and of a dull grey coloring, with a large abdomen, and have rounded dorsal and caudal fins and an upturned mouth. Sexual dimorphism is seen; mature females reach a maximum overall length of 7 cm (2.8 in), while males reach only 4 cm (1.6 in). Sexual dimorphism is also seen in the physiological structures of the body. The anal fins on adult females resemble the dorsal fins, while the anal fins of adult males are pointed. This pointed fin, referred to as a gonopodium, is used to deposit milt inside the female. The gonopodium of G. affinis has a smooth third ray (the anteriormost elongated ray), while that of G. holbrooki bears minute denticles.  Adult female mosquitofish can be identified by a gravid spot they possess on the posterior of their abdomens.  Other species considered similar to G. affinis include Poecilia reticulata, Poecilia latipinna, and Xiphophorus ma
+
+== Diet ==
+Mosquitofish are diet generalists, but they are considered "larvivorous" because they consume the larvae of mosquitoes and other aquatic insects. Their diet consists of zooplankton, small insects and insect larvae, and detritus material. Mosquitofish feed on mosquito larvae at all stages of life, if mosquito larvae are available in the environment. Adult females can consume up to hundreds of mosquito larvae in one day. Maximum consumption rate in a day by one mosquitofish has been observed to be from 42%–167% of its own body weight. However, they can suffer mortality if fed only mosquito larvae, and survivors of this diet show poor growth and maturation. As generalists, mosquitofish have also shown cannibalistic behavior on the young of their own species.
+
+== Habitat ==
+The native range of the mosquitofish is from southern parts of Illinois and Indiana, throughout the Mississippi River and its tributary waters, to as far south as the Gulf Coast in the northeastern parts of Mexico. They are found most abundantly in shallow water protected from larger fish.
+Mosquitofish can survive relatively inhospitable environments, and are resilient to low oxygen concentrations, high salt concentrations (up to twice that of sea water), and temperatures up to 42 °C (108 °F) for short periods. Because of their notable adaptability to harsh conditions and their global introduction into many habitats for mosquito control, they have been described as the most widespread freshwater fish in the world. Some of their natural predators include the bass, catfish and bluegill.
+
+== Reproduction ==
+Reproduction of the mosquitofish starts with the male arranging the rays of the gonopodium (modified anal fin) into a slight tube. The male mosquitofish uses this tubular fin to secrete milt into the female''s genital aperture in the process of internal fertilization. The female''s genital aperture is located just behind the anal fin and is an opening for the milt to fertilize the ova within the ovary. Mosquitofish are within the infraclass Teleostei and as all teleosts, mosquitofish lack a uterus, so production of oocytes and gestation occur within the ovary of a female mosquitofish. Inside the female, sperm from multiple males can be stored to later fertilize ova. Based on laboratory experiments, female mosquitofish become vitellogenic when springtime temperatures reach 14 °C (57 °F), and then the oocytes mature when the average temperature reaches about 18 °C (64 °F). Then late in the s','["mosquitofish", "freshwater fish", "mosquito control"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:05:44.297321+00:00','wikidata_living');
+INSERT INTO "species" VALUES(1526,'Q725276','Aramus guarauna','Limpkin','Limpkin',0,47,6873,3.83720952780120638e+00,1.0,'The limpkin (Aramus guarauna) is a large wading bird related to rails and cranes, and the only extant species in the family Aramidae. It is found mostly in wetlands in warm parts of the Americas, from Florida to northern Argentina, but individuals have been reported as far north as Wisconsin, and Southern Ontario. It feeds on molluscs, with the diet dominated by apple snails of the genus Pomacea. Its name derives from its seeming limp when it walks. It has also been called "carrao", "courlan", and "crying bird".
+
+== Description ==
+The limpkin is a moderately large bird, 64–73 cm (25–29 in) long, with a wingspan of 101–107 cm (40–42 in). Body mass ranges from 900 to 1,300 g (2.0 to 2.9 lb), averaging 1,080 g (2.38 lb). The males are slightly larger than the females in size, but no difference in plumage is seen. Its plumage is drab—dark brown with an olive luster above. The feathers of the head, neck, wing coverts, and much of the back and underparts (except the rear) are marked with white, making the body look streaked and the head and neck light gray. It has long, dark-gray legs and a long neck. Its bill is long, heavy, and downcurved, yellowish bill with a darker tip. The bill is slightly open near but not at the end to give it a tweezers-like action in removing snails from their shells, and in many individuals the tip curves slightly to the right, like the apple snails'' shells. The white markings are slightly le
+
+== Distribution and habitat ==
+The limpkin occurs from peninsular Florida (and the Okefenokee Swamp in southern Georgia) and southern Mexico through the Caribbean and Central America to northern Argentina. In South America, it occurs widely east of the Andes; west of them its range extends only to the Equator.
+It inhabits freshwater marshes and swamps, often with tall reeds, as well as mangroves. In the Caribbean, it also inhabits dry brushland. In Mexico and northern Central America, it occurs at altitudes up to 1,500 m (4,900 ft). In Florida, the distribution of apple snails is the best predictor of where limpkins can be found.
+The limpkin undertakes some localized migrations, although the extent of these is not fully understood. In some parts in the northern part of the range, females (and a few males) leave the breeding areas at the end of summer, returning at the end of winter. In Brazil, birds breeding in some s
+
+== Behavior and ecology ==
+Limpkins are active during the day, but also forage at night. Where they are not persecuted, they are also very tame and approachable. Even so, they are usually found near cover. They are not aggressive for the most part, being unconcerned by other species and rarely fighting with members of their own species.
+Because of their long toes, they can stand on floating water plants. They also swim well, both as adults or as newly hatched chicks, but they seldom do so. They fly strongly, the neck projecting forward and the legs backward, the wings beating shallowly and stiffly, with a jerky upstroke, above the horizontal most of the time.
+
+=== Feeding ===
+Limpkins forage primarily in shallow water and on floating vegetation such as water hyacinth and water lettuce. When wading, they seldom go deeper than having half the body underwater, and never are submerged up to the back. They walk slowly with a gait described as "slightly undulating" and "giving the impression of lameness or limping", "high-stepping", or "strolling", looking for food if the water is clear or probing with the bill. They do not associate with other birds in mixed-species feeding flocks, as do some other wading birds, but may forage in small groups with others of their species.
+The diet of the limpkin is dominated by apple snails (Ampullariidae) of the genus Pomacea. The availability of this one mollusk has a significant effect on the local distribution of the limpkin. Freshwater mussels, including Anodonta cowperiana, Villosa vibex, Elliptio strigosus, E. jayensis, and
+
+=== Reproduction and breeding ===
+Males have exclusive territories, which can vary in size from 0.15 to 4.0 ha (0.37 to 9.88 acres). In large, uniform swamps, nesting territories can often be clumped together, in the form of large colonies. These are vigorously defended, with males flying to the territory edges to challenge intruders and passing limpkins being chased out of the territory. Territorial displays between males at boundaries include ritualized charging and wing-flapping. Females may also participate in territorial defense, but usually only against other females or juveniles. Territories may be maintained year-round or abandoned temporarily during the nonbreeding season, usually due to lack of food.
+Limpkins may be either monogamous, with females joining a male''s territory, or serially polyandrous, with two or more females joining a male. With the monogamous pairs, banding studies have shown that a small numbe','["limpkin", "rail", "crane"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:05:44.579305+00:00','wikidata_living');
+INSERT INTO "species" VALUES(1527,'Q733375','Cygnus buccinator','Trumpeter swan','Trumpeter swan',0,47,23218,4.36584351153373884e+00,1.0,'The trumpeter swan (Cygnus buccinator), or simply the trumpeter, is a species of swan found in North America. The heaviest living bird native to North America, it is also the largest extant species of waterfowl, with a wingspan of 185 to 304.8 cm (6 ft 2 in to 10 ft 2 in). It is the American counterpart and a close relative of the whooper swan (Cygnus cygnus) of Eurasia and has even been considered the same species by some authorities. By 1933, fewer than 70 wild individuals were known to exist; extinction seemed imminent until aerial surveys discovered a Pacific population of several thousand trumpeter swans around Alaska''s Copper River. Careful reintroductions by wildlife agencies and the Trumpeter Swan Society gradually restored the North American wild population to over 46,000 birds by 2010.
+
+== Description ==
+The trumpeter swan is the largest extant species of waterfowl, and both the heaviest and longest native bird of North America. Adults usually measure 138–165 cm (4 ft 6 in – 5 ft 5 in) long, though large males can exceed 180 cm (5 ft 11 in) in total length. The weight of adult birds is typically 7–13.6 kg (15–30 lb). Possibly due to seasonal variation based on food access and variability due to age, average weights in males have been reported to range from 10.9 to 12.7 kg (24 to 28 lb) and from 9.4 to 10.3 kg (21 to 23 lb) in females.
+It is one of the heaviest living animals capable of flight, and, in terms of average mass, the heaviest flying bird in the world. Alongside the mute swan (Cygnus olor), wild turkey (Meleagris gallopavo), great bustard (Otis tarda), Kori bustard (Ardeotis kori), Dalmatian pelican (Pelecanus crispus), and Andean condor (Vultur gryphus), it is one of a handful
+
+== Range and habitat ==
+Cooperative continental surveys of trumpeter swans have been performed regularly, beginning in 1968, repeated in 1975, and then conducted at 5-year intervals. The most recent survey of trumpeter swans occurred in 2015. The survey assesses trumpeter swan abundance and productivity throughout the entire breeding ranges of the three recognized North American populations: the Pacific Coast (PCP), Rocky Mountain (RMP), and Interior (IP) populations (see Figure). From 1968 to 2010 the population has increased from 3,722 to approximately 46,225 birds, in large part due to re-introductions to the species'' historic range.
+The breeding habitat of trumpeter swans includes large and shallow ponds, undisturbed lakes, pristine wetlands, wide and slow rivers, and marshes in northwestern and central North America. The largest numbers of breeding pairs are found in Alaska. Trumpeter swans prefer nesting
+
+== Diet ==
+These birds feed while swimming, sometimes up-ending or dabbling in reaching submerged food. The diet is almost entirely aquatic plants and occasionally insects. They will eat both the leaves and stems of submerged and emergent vegetation. They will also dig into muddy substrates underwater to extract roots and tubers. In winter, they may also eat grasses and grains in fields. They will often feed at night as well as by day. Feeding activity, and the birds'' weights, often peak in the spring as they prepare for the breeding season. The young initially include insects, small fish, fish eggs and small crustaceans in their diet, providing additional protein, and change to a vegetation-based diet over the first few months.
+
+== Breeding behaviour ==
+
+=== Courtship and mate choice behaviours ===
+Like other swans, trumpeter swans often mate for life, and both parents participate in raising their young, but primarily the female incubates the eggs. Most pair bonds are formed when swans are 5 to 7 years old, although some pairs do not form until they are nearly 20 years old. "Divorces" have been known between birds, in which case the mates will be serially monogamous, with mates in differing breeding seasons. Occasionally, if his mate dies, a male trumpeter swan may not pair again for the rest of his life.
+In late April, breeding pairs meet to begin the process of constructing a nest, which can take 11 to 35 days. Before this grueling process can come to be, much like many other species of birds, these creatures undergo several courtship rituals. Trumpeter swans have a strong tendency to avoid interactions with conspecifics, therefore it is implied that at first contact of a potenti
+
+=== Nesting and incubation behaviour ===
+The fabrication of a nest is an incredibly precise process that takes place over a series of 11 to 35 days and typically breeding pairs will begin construction in late April. The time of year the nest-building process begins can slightly vary due to weather conditions in the previous year; if the environment was colder and wet the females may not be healthy enough to be mating right away and as a result, the nesting behavior might be slightly delayed. It is common to find nests of trumpeter swans surrounded by water or close to water. This is advantageous to the parents because it can reduce the risk of predation, provide optimal foraging sources such as aquatic vegetation, as well as ensure there is nearby water for when the cygnets are hatched.
+The long duration of the nest building process is predominantly due to the nest being so large (1.2 to 3.6m in diameter) and fabricated mainly
+
+=== Parental behaviour ===','["trumpeter swan", "large waterfowl"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:05:44.874777+00:00','wikidata_living');
+INSERT INTO "species" VALUES(1528,'Q737896','Varanus niloticus','Nile monitor','Nile monitor',0,47,16410,4.21513504548026141e+00,1.0,'The Nile monitor (Varanus niloticus) is a large member of the monitor family (Varanidae) found throughout most of Sub-Saharan Africa, particularly in drier regions, and along the Nile River and its tributaries in East Africa. Additionally, there are modern, invasive populations in North America. The population found in West African forests and savannahs is sometimes recognized as a separate species, the West African Nile monitor (V. niloticus stellatus) and Ornate monitor (V. niloticus ornatus). While it is dwarfed by its larger relatives, such as the Komodo dragon, the Asian water monitor or the crocodile monitor, it is still one of the largest lizards in the world, reaching (and even surpassing) Australia''s perentie in size.  Other common names include the African small-grain lizard, as well as iguana and various forms derived from it, such as guana, water leguaan or river leguaan (leg
+
+== Description ==
+The Nile monitor is Africa''s longest lizard. They grow from about 120 to 220 cm (3 ft 11 in to 7 ft 3 in) in length, with the largest specimens attaining 244 cm (8 ft). In an average-sized specimen, the snout-to-vent length will be around 50 cm (1 ft 8 in). In body mass, adults have been reported to vary widely, one study claiming only 0.8 to 1.7 kg (1.8 to 3.7 lb), others state weights ranging from 5.9 to 15 kg (13 to 33 lb) in big monitors. Variations may be due to age or environmental conditions. Exceptionally large specimens may scale as much as 20 kg (44 lb), but this species weighs somewhat less on average than the bulkier rock monitor. 
+They have muscular bodies, strong legs, and powerful jaws. Their teeth are sharp and pointed in juvenile animals and become blunt and peg-like in adults. They also possess sharp claws used for climbing, digging, defense, or tearing at their prey. L
+
+== Distribution and habitat ==
+Nile monitors are native to Sub-Saharan Africa and along the Nile. They are not found in any of the desert regions of Africa (notably Sahara, Kalahari and much of the Horn of Africa), however, they thrive around rivers. Nile monitors were reported to live in and around the Jordan River, Dead Sea, and wadis of the Judaean Desert in Israel until the late 19th century, though they are now extinct in the region.','["Nile monitor", "monitor lizard", "African lizard"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:05:45.167560+00:00','wikidata_living');
+INSERT INTO "species" VALUES(1529,'Q743017','Botaurus lentiginosus','American bittern','American bittern',0,47,7123,3.85272391079120613e+00,1.0,'The American bittern (Botaurus lentiginosus) is a species of wading bird in the heron family. It has a Nearctic distribution, breeding in Canada and the northern and central parts of the United States, and wintering in the U.S. Gulf Coast states, all of Florida into the Everglades, the Caribbean islands and parts of Central America.
+It is a well-camouflaged, solitary brown bird that unobtrusively inhabits marshes and the coarse vegetation at the edge of lakes and ponds. In the breeding season it is chiefly noticeable by the loud, booming call of the male. The nest is built just above the water, usually among bulrushes and cattails, where the female incubates the clutch of olive-colored eggs for about four weeks. The young leave the nest after two weeks and are fully fledged at six or seven weeks.
+The American bittern feeds mostly on fish but also eats other small vertebrates as well as c
+
+== Description ==
+The American bittern is a large, chunky, brown bird, very similar to the Eurasian bittern (Botaurus stellaris), though slightly smaller, and the plumage is speckled rather than being barred. It is 58–85 cm (23–33 in) in length, with a 92–115 cm (36–45 in) wingspan and a body mass of 370–1,072 g (0.816–2.363 lb).
+The crown is chestnut brown with the centers of the feathers being black. The side of the neck has a bluish-black elongated patch which is larger in the male than in the female. The hind neck is olive, and the mantle and scapulars are dark chestnut-brown, barred and speckled with black, some feathers being edged with buff. The back, rump, and upper tail-coverts are similar in color but more finely speckled with black and with grey bases to the feathers. The tail feathers are chestnut brown with speckled edges, and the primaries and secondaries are blackish-brown with buff or ches
+
+== Distribution and habitat ==
+Its range includes much of North America. It breeds in southern Canada as far north as British Columbia, the Great Slave Lake and Hudson Bay, and in much of the United States and possibly central Mexico. It migrates southward in the fall and overwinters in the southern United States of the Gulf Coast region, most notably in the marshy Everglades of Florida, the Caribbean Islands and Mexico, with past records also coming from Panama and Costa Rica. As a long-distance migrant, it is a very rare vagrant in Europe, including Great Britain and Ireland. It is an aquatic bird and frequents bogs, marshes and the thickly-vegetated verges of shallow-water lakes and ponds, both with fresh and brackish or saline water. It sometimes feeds out in the open in wet meadows and pastures.
+
+== Behavior ==
+The American bittern is a solitary bird and usually keeps itself well-hidden and is difficult to observe. It usually hunts by walking stealthily in shallow water and among the vegetation, stalking its prey, but sometimes it stands still in ambush. If it senses that it has been seen, it remains motionless, with its bill pointed upward, its cryptic coloration causing it to blend into the surrounding foliage. It is mainly nocturnal and is most active at dusk. More often heard than seen, the male bittern has a loud, booming call that resembles a congested pump and which has been rendered as "oong, kach, oonk". While uttering this sound, the bird''s head is thrown convulsively upward and then forward, and the sound is repeated up to seven times.
+The process by which the bittern produces its distinctive sound is not fully understood. It has been suggested that the bird gradually puffs out its n','["American bittern", "marsh"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:05:45.453281+00:00','wikidata_living');
 INSERT INTO "species" VALUES(153,'Q127216','Haliaeetus leucocephalus','Bald eagle','Bald eagle',0,93,151279,5.17978151583698309e+00,1.0,'The bald eagle (Haliaeetus leucocephalus) is a bird of prey found in North America. A sea eagle, it has two known subspecies and forms a species pair with the white-tailed eagle (Haliaeetus albicilla), which occupies the same niche as the bald eagle in the Palearctic. Its range includes most of Canada and Alaska, all of the contiguous United States, and northern Mexico. It is found near large bodies of open water with an abundant food supply and old-growth trees for nesting.
 The bald eagle is an opportunistic feeder that subsists mainly on fish, upon which it swoops down and snatches from the water with its talons. It builds the largest nest of any North American bird and the largest tree nests ever recorded for any animal species, up to 4 m (13 ft) deep, 2.5 m (8.2 ft) wide, and 1 metric ton (1.1 short tons) in weight. Sexual maturity is attained at the age of four to five years.
 Bald e
@@ -9493,6 +10021,154 @@ The bald eagle is an opportunistic carnivore with the capacity to consume a grea
 
 === Behavior ===
 To hunt fish, the eagle swoops down over the water and snatches the fish out of the water with its talons. They eat by holding the fish in one claw and tearing the flesh with the other. Eagles have structures on their toes called spicules that allow them to grasp fish. Ospreys also have this adaptation. Bird prey may occasionally be attacked in flight, with prey up to the size of Canada geese attacked and killed in mid-air. It has been estimated that the bald eagle''s grip (measured as newtons per square meter, or pounds per square inch) is ten times stronger than that of a human. Bald eagles can fly with fish at least equal to their own weight, but if the fish is too heavy to lift, the eagle may be dragged into the water. Bald eagles can swim, but in some cases, they drag their catch ashore with their talons. Still, some eagles drown or succumb to hypothermia. Many sources claim that bal','["bald eagle", "white-tailed eagle", "fish eagle"]',NULL,'done',1,'active',NULL,0,NULL,'2026-11-01T18:01:13.198861+00:00','wikidata_living');
+INSERT INTO "species" VALUES(1530,'Q747817','Rhodostethia rosea','Ross''s gull','Ross''s gull',0,47,1844,3.26599637049507895e+00,1.0,'Ross''s gull (Rhodostethia rosea) is a small gull, the only species in its genus, although it has been suggested the genus should be merged with the closely related Hydrocoloeus, which otherwise only includes the little gull.
+This bird is named after the British explorer James Clark Ross. Its breeding grounds were first discovered in 1905 by Sergei Aleksandrovich Buturlin near the village of Pokhodsk in northeastern Yakutia, while visiting the area as a judge. The genus name Rhodostethia is from Ancient Greek rhodon, "rose", and stethos, "breast". The specific rosea is Latin for "rose-coloured".
+
+== Description ==
+This small bird is similar in size and some plumage characteristics to the little gull. It is slightly larger and longer winged than the little gull, and has more pointed wings and a wedge-shaped tail. Its legs are red. Summer adults are pale grey above and white below, with a pink flush to the body feathering, and a neat black neck ring. In winter, the neck collar is lost, and a small dark crescent develops behind the eye; the pink colour, which is diet-related, is lost in some but not all individuals.
+Young birds resemble winter adults, but have a dark "W" pattern on the wings in flight, like young little gulls, and lack the pink tones. The juveniles take two years to attain full adult plumage.
+Ross''s gull measurements:
+
+Length: 29–31 cm (11–12 in)
+Weight: 140–250 g (4.9–8.8 oz)
+Wingspan: 90–100 cm (35–39 in)
+
+== Distribution and habitat ==
+Ross''s gull breeds in the high Arctic of northernmost North America, and northeast Siberia. It migrates only short distances south in autumn, most of the population wintering in northern latitudes at the edge of the pack ice in the northern Bering Sea and in the Sea of Okhotsk, although some birds reach more temperate areas, such as north west Europe; in February 2016 singles were sighted in Cornwall and Ireland according to the BTOs ''BirdTrack'', in December 2021 two were seen in Belgium, one in Nieuwpoort and one in Zeebrugge. In North America, a Ross''s gull has been spotted as far south as Salton Sea in California, although sightings this far south are extremely rare. The summer breeding grounds are tundra with sedges, grass tussocks, dwarf willows, bushes, lichens and pools.','["Ross''s gull", "little gull", "Rhodostethia rosea"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:05:45.738068+00:00','wikidata_living');
+INSERT INTO "species" VALUES(1531,'Q748436','Erinaceus concolor','Southern white-breasted hedgehog','Southern white-breasted hedgehog',0,47,1875,3.27323283404304543e+00,1.0,'The southern white-breasted hedgehog (Erinaceus concolor), sometimes referred to as white-bellied hedgehog or white-chested hedgehog, is a hedgehog native to Eastern Europe and Southwestern Asia. These hedgehogs are becomingly increasingly popular as pets in the United States and Iran.
+
+
+== Description ==
+It is very similar in appearance to the European hedgehog (E. europaeus), but it has a white spot on its chest that easily distinguishes them. They weigh between 680 and 900 grams. Their body weight drops no lower than 600 grams during hibernation.
+
+
+== Origins ==
+The white breasted hedgehog diverged from a split lineage due to geographical features. The Caucasus Mountains played a significant role in dividing the white breasted hedgehog to southern and northern locations. North of the Caucasus Mountains lies Russia, which is where some white breasted hedgehogs are located. Other hedgehogs live in Turkey, Iran, and Israel due to the distribution of this species.
+
+
+== Taxonomy ==
+For a long time these two species were considered to be one. The northern white-breasted hedgehog of Eastern Europe and Russia was formerly recognized as a subspecies of the southern white-breasted hedgehog but newer investigations see both as different species. The southern white-breasted hedgehog and European hedgehog can hybridize.
+
+
+== Similar hedgehogs ==
+Some relatives to the southern white-breasted hedgehog consist of the west European (Erinaceus europaeus) and northern white-breasted hedgehogs (Erinaceus roumanicus). These two species are creating gene flow through reproducing with one another and result in generating hybrids. Gene studies were conducted and discovered that the northern southern white breasted hedgehogs have more expressed genes than the west European hedgehog in the hybrid species.
+
+
+== Behaviour ==
+Like most hedgehogs, the southern white-breasted hedgehog''s habitat ranges from deciduous forests to parks and gardens. Their diet is the same as well, consisting mostly of insects, slugs, snails, and worms. They also prey upon toxic beetles which they happen to be immune to. The breeding period is between March and July, with up to 7 offspring being produced after a gestation period of about 6 weeks. They hibernate from November to March. Unlike its European counterpart, the southern white-breasted hedgehog never digs dens. It prefers building grass nests in secluded places.
+
+
+== Parasites ==
+The species carries a host of ectoparasites such as ticks and fleas and due to their increasing popularity as exotic pets, this can lead to a potential transmission of zoonotic diseases. Lungworm is another type of parasite in the southern white breasted hedgehog. There are two species of lungworm that these hedgehogs can contract: Crenosoma striatum and Capillaria aerophila. Southern white breasted hedgehogs can have one or both types of lungworm infection, which can be life-threatening. Symptoms of lungworm include weight loss, trouble breathing, and reduced physical activity. Scientists discovered a successful treatment plan for deworming the southern white breasted hedgehog by giving a single dose of Moxidectin/Praziquantel.
+Bartonella infection, which is an infection caused by the bacterium Bartonella, was found in 5 out of 57 southern white breasted hedgehogs in a study conducted in 2016. This study was the first to find Bartonella DNA in hedgehogs.
+
+
+== References ==','["southern white-breasted hedgehog", "European hedgehog"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:05:46.035203+00:00','wikidata_living');
+INSERT INTO "species" VALUES(1532,'Q749701','Sitta neumayer','Western rock nuthatch','Western rock nuthatch',0,47,620,2.79309160017658,1.0,'The western rock nuthatch (Sitta neumayer) is a small passerine bird which breeds from Croatia east through Greece and Turkey to Iran. This nuthatch is largely resident apart from some post-breeding dispersal. The eastern rock nuthatch Sitta tephronota is a separate species, which occurs further east in south-central Asia.
+The western rock nuthatch is a bird associated with habitats with bare rocks, especially in mountainous areas. Those at the highest altitudes may move lower down in winter.
+It feeds on insects and spiders in summer, supplemented with seeds and snails in winter. It feeds on the ground, and will wedge larger items in rock crevices while it hammers them open with its strong bill. It will also flycatch.
+The western rock nuthatch is 13.5 cm long, slightly smaller than Eurasian nuthatch, and has the typical big nuthatch head, short tail and powerful bill and feet. It is long
+
+== Behaviour ==
+This territorial species builds a flask-shaped nest from mud, dung and hair or feathers in a rock crevice, cave, or under an overhang on a rock face. Decorative items may be pushed into crevices and cracks near the entrance to the nest. The nest is lined with softer materials and the entrance is sealed with mud. 4-10 eggs are laid, and are white speckled with yellow.
+The western rock nuthatch has a tsik call and a trilled tui tui tui  song. It is common in suitable habitat in most of its range.
+Pliny the Elder believed that it was these birds that inspired man to build homes of earth in imitation of the western rock nuthatch''s nests.','["western rock nuthatch", "mountain rock crevice"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:05:46.334321+00:00','wikidata_living');
+INSERT INTO "species" VALUES(1533,'Q752481','Dendrocopos syriacus','Syrian woodpecker','Syrian woodpecker',0,47,1029,3.01283722470517201e+00,1.0,'The  Syrian woodpecker  (Dendrocopos syriacus) is a member of the woodpecker family, the Picidae.
+
+== Distribution and habitat ==
+The woodpecker is a resident breeding bird from southeastern Europe east to  Iran. Its range has expanded further northwest into Europe in recent years.  It is an inhabitant of open woodlands, cultivation with trees and scrubs, and parks, depending for food and nesting sites upon old trees. It is often an inconspicuous bird, in spite of the plumage.
+
+== Description ==
+The woodpecker is 23 cm (9.1 in) long, and is very similar to the great spotted woodpecker,  Dendrocopos major. The upper parts of the male are glossy black, with a crimson spot on the nape and white on the forehead, sides of the face and neck. On the shoulder is a large white patch and the flight feathers are black with white spots forming three wingbars. The three outer tail feathers show only a few white spots; these show when the short stiff tail is outspread, acting as a support in climbing. The under parts are buffish white, the abdomen and under tail coverts reddish. The long bill is slate black and the legs greenish grey.  The female has no crimson on the nape, and in the young this nape spot is absent, but the crown is crimson.
+It differs from the smaller lesser spotted woodpecker by the crimson on the abdomen and the white shoulder-patches. It is much harder to distinguish Syri
+
+== Behaviour ==
+
+=== Communication ===
+When hidden by the foliage, the Syrian woodpecker''s presence is often advertised by the mechanical drumming, a vibrating rattle, produced by the rapidly repeated blows of its strong bill upon a trunk or branch. This is not merely a mating call or challenge, but a signal of either sex. It is audible from a great distance, depending on the wind and the condition of the wood, and a hollow bough naturally produces a louder note than living wood. The drumming is longer than great spotted woodpecker''s, and decreases in volume. It is faster and shorter than the drumming of white-backed woodpecker.  The call is a sharp quit, quit, softer than great spotted woodpecker, and something like common redshank.
+
+=== Feeding ===
+The Syrian woodpecker''s food mainly consists of those insects which bore into the timber of forest trees, such as the larvae of wood boring moths and beetles. Additional prey includes bees such as Xylocopa pubescens.  The woodpecker usually alights on the trunk, working upwards. During the ascent it taps the bark, breaking off fragments, but often extracts its prey from crevices with the tip of its sticky tongue. Seeds, nuts and berries are eaten when insect food is scarce. Its actions are jerky, and it hops rather than climbs, leaping forward with one foot just in advance of the other. Usually feeding in a vertically ''heads-up" position, it is not uncommon for the woodpecker to assume a vertically or horizontally upside-down attitude while probing a tree for food. When a space is crossed the flight is easy and undulating.
+The Syrian woodpecker attacks polyethylene pipes of both sprinkle
+
+=== Breeding ===
+The neat, round 5 cm diameter nesting hole, is bored in soft or decaying wood horizontally for a few inches, then perpendicularly down. At the bottom of the shaft, a small chamber is excavated, where up to 11 creamy white eggs are laid on wood chips.  The hole is rarely used again, but not infrequently other holes are bored in the same tree. Almost any tree sufficiently rotten is used. The young, when the parents are feeding them, cluster at the mouth of the hole and keep a continuous chatter, but when alarmed slip back into the hole.','["Syrian woodpecker", "woodpecker", "forest"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:05:46.619803+00:00','wikidata_living');
+INSERT INTO "species" VALUES(1534,'Q754885','Larus delawarensis','Ring-billed gull','Ring-billed gull',0,47,5039,3.70243053644552544e+00,1.0,'The ring-billed gull (Larus delawarensis) is a medium-sized gull native to North America, breeding in Canada and the northern Contiguous United States, and wintering mainly in the United States and northern Mexico. The genus name is from Latin Larus which appears to have referred to a gull or other large seabird. The specific delawarensis refers to the Delaware River.
+
+== Description ==
+The ring-billed gull is a medium-sized gull, having an average length of 43 to 54 centimetres (16.9 to 21.3 in) and a wingspan that ranges from 105 to 117 centimetres (41.3 to 46.1 in). Adults weigh from 300 to 700 grams (10.6 to 24.7 oz).
+The head, neck and underparts are white; the relatively short bill is yellow with a black ring; the back and wings are silver grey with black wingtips with white ''mirrors''; and the legs are yellow. The eyes are yellow with red rims. This gull takes three years to reach its breeding plumage starting with the largely brown juvenile plumage, its appearance changing with each fall moult. 
+The average lifespan of an individual that reaches adulthood is 10.9 years. The oldest ring-billed gull on record was observed in Cleveland in 2021, still alive at the age of 28 years.
+
+== Distribution and habitat ==
+The breeding habitat is near lakes, rivers, or the coast across most of Canada, and the northern United States. They nest colonially on the ground, often on islands, but also increasingly on flat factory roofs. This bird tends to be faithful to its nesting site, if not its mate, from year to year.
+The ring-billed gull is a familiar sight in North American parking lots, where it can regularly be found congregating in large numbers. In some areas, it is displacing less aggressive birds such as the common tern.
+
+They are migratory and most move south to the Gulf of Mexico and the Atlantic and Pacific coasts of the United States and northern Mexico; some remain in Canada in winter in the mildest areas, on the Pacific coast in southwest British Columbia, and on the Atlantic coast in Nova Scotia.
+
+== Diet ==
+Ring-billed gulls forage in flight or pick up objects while swimming, walking or wading. They also steal food from other birds and frequently scavenge. They are omnivorous; their diet may include insects, fish, grain, eggs, earthworms and rodents. These birds are opportunistic and have adapted well to taking food when discarded or even left unattended by people. It is regarded as a pest by many beach-goers because of its willingness to steal unguarded food on crowded beaches. The birds congregate at beaches, marinas, docks and parks where people will hand feed them.
+The gull''s natural predators are rats, foxes, dogs, cats, raccoons, coyotes, eagles, hawks (although they have been seen in pairs chasing hawks), and owls.','["ring-billed gull", "gull", "seabird"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:05:46.921525+00:00','wikidata_living');
+INSERT INTO "species" VALUES(1535,'Q754992','Nasua narica','White-nosed coati','White-nosed coati',0,47,17236,4.2364616816268148e+00,1.0,'The white-nosed coati (Nasua narica), also known as the coatimundi (), is a species of coati and a member of the family Procyonidae (raccoons and their relatives). Local Spanish names for the species include antoon, gato solo, pizote, and tejón, depending upon the region. It weighs about 4–6 kg (8.8–13.2 lb), and the nose-to-tail length of the species is about 110 cm (3.6 ft) with about half of that being the tail length. However, small females can weigh as little as 3.1 kg (6.8 lb), while large males can weigh as much as 9 kg (20 lb).
+
+== Distribution and habitat ==
+The white-nosed coati is distributed from as far north as Flagstaff, Arizona, New Mexico, through Mexico, Central America, and the far northwestern region of Colombia near the border with Panama. It inhabits wooded areas in tropical and subtropical dry broadleaf forests and in tropical and subtropical moist broadleaf forests at elevations from sea level to 3,000 m (9,800 ft).
+Coatis from Cozumel Island have been treated as a separate species, the Cozumel Island coati, but the vast majority of recent authorities treat it as a subspecies, N. narica nelsoni, of the white-nosed coati. They are smaller than white-nosed coatis from the adjacent mainland (N. n. yucatanica), but when compared more widely to white-nosed coatis the difference in size is not as clear. The level of other differences also support its status as a subspecies rather than separate species.
+White-nosed coatis have also be
+
+== Behavior and ecology ==
+Unlike many of their Procyonidae cousins, such as raccoons and kinkajous, coatis are diurnal and therefore do much of their foraging during the day.
+
+=== Feeding habits ===
+The white-nosed coati is an omnivore and forages mostly on the ground for small vertebrates, fruits, carrion, insects, snakes, and eggs. It can climb trees easily and uses its tail for balancing.
+
+=== Reproduction and life span ===
+Adult male coatis live solitary lives except during the mating season. Female coatis live in groups, called bands, with their offspring, including males less than two years old. Gestation lasts 10 to 11 weeks, and litters consist of two to seven young. The young are weaned at four months and reach adult size at 15 months.
+Coatis can live as long as seven years in the wild. In captivity, the average lifespan is about 14 years, but some coatis in human care have been known to live into their late teens.','["white-nosed coati", "coati"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:05:47.207939+00:00','wikidata_living');
+INSERT INTO "species" VALUES(1536,'Q756889','Dama mesopotamica','Persian fallow deer','Persian fallow deer',0,47,6998,3.84503599351341485e+00,1.0,'The Persian fallow deer (Dama mesopotamica) is a species of deer that once inhabited most of West Asia, but is currently only found in the wild in Iran and Israel. Since 2008, it has been classified as an endangered species on the IUCN Red List. Owing to a focused program of captive breeding, the population of Persian fallow deer has rebounded from only a handful of deer in the 1960s to over a thousand deer in the 2010s. The species was re-introduced to Israel in 1978, thereafter reaching a stable wild population there, while it continues to occur naturally in Iran. There are smaller populations of Persian fallow deer in captivity at European zoos, particularly in Germany.
+
+== Description ==
+Persian fallow deer have an average body mass of around 70–140 kilograms (150–310 lb), considerably larger than European fallow deer. They reach a shoulder height of around 80–110 centimetres (31–43 in) and a length of 130–240 centimetres (51–94 in). Their palmate (flattened) antlers are somewhat less broad than those of European fallow deer. Other differences include the colour of the tail and having a wider upper end of the nasal bones than European fallow deer.
+
+== Distribution and habitat ==
+The Persian fallow deer prefers woodlands of tamarisk, oak and pistachio. It avoids roads, even when traffic is low, which limits its spread and movement.
+
+== Behaviour and ecology ==
+The Persian fallow deer is a grazing herbivore, with grass comprising 60% of its diet along with leaves and nuts. Persian fallow deer home range sizes vary based on gender and age. Older male deer are more territorial than younger males; however, older females stay closer to the site within an average of 0.9 km (0.56 mi) where they were reintroduced, while younger females migrate an average of 2.3 km (1.4 mi) away from release site. Pregnancy lasts around 230 days, with females continuing to breed until around 15 years of age. The maximum lifespan is around 20 years.
+It lives at least until eleven years old in the wild. A natural predator of the deer is the grey wolf. Spotted hyenas also heavily preyed upon Persian fallow deer during the Late Pleistocene, before their disappearance from the Middle East.','["Persian fallow deer", "fallow deer", "deer herd"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:05:47.483560+00:00','wikidata_living');
+INSERT INTO "species" VALUES(1537,'Q767112','Centropus sinensis','Greater coucal','Greater coucal',0,47,17066,4.2321571884874336e+00,1.0,'The greater coucal or crow pheasant (Centropus sinensis), is a large non-parasitic member of the cuckoo order of birds, the Cuculiformes. A widespread resident in the Indian subcontinent and Southeast Asia, it is divided into several subspecies, some being treated as full species. They are large, crow-like with a long tail and coppery brown wings and found in a wide range of habitats from jungle to cultivation and urban gardens. They are weak fliers, and are often seen clambering about in vegetation or walking on the ground as they forage for insects, eggs and nestlings of other birds. They have a familiar deep resonant call which is associated with omens in many parts of its range.
+
+== Description ==
+This is a large species of cuckoo at 48 cm. The head is black, upper mantle and underside are black glossed with purple. The back and wings are chestnut brown. There are no pale shaft streaks on the coverts. The eyes are ruby red. Juveniles are duller black with spots on the crown and there are whitish bars on the underside and tail. There are several geographic races and some of these populations are sometimes treated as full species. Earlier treatments included the brown coucal (C. (s.) andamanensis) under this name. Rasmussen & Anderton (2005) suggest that the race parroti may be a full species – the southern coucal which is found in peninsular India (northern boundary unclear). The race intermedius of the Assam and Bangladesh region is smaller than the nominate race found in the sub-Himalayan zone. Songs of the races are said to vary considerably. Race parroti of southern India has a
+
+== Behaviour and ecology ==
+The greater coucal is a large bird which takes a wide range of insects, caterpillars, snails and small vertebrates such as the saw-scaled vipers. They are also known to eat bird eggs, nestlings, fruits and seeds. In Tamil Nadu they were found to feed predominantly on snails Helix vittata. They are also known to feed on the toxic fruits of Cascabela thevetia (Yellow Oleander). In oil palm cultivation, they have been noted as an avian pest due to their habit of eating the fleshy mesocarps of the ripe fruits.
+They sunbathe in the mornings singly or in pairs on the top of vegetation with their wings spread out. The territory of a nesting pair has been found in southern India to be 0.9 to 7.2 ha (mean 3.8 ha). They are most active in the warm hours of the morning and in the late afternoon.
+The calls are a booming low coop-coop-coops repeated and with variations and some duets between individu
+
+=== Breeding ===
+The breeding season is after the monsoon in southern India but varies in other parts of its range but chiefly June to September.
+Greater coucals are monogamous, and the courtship display involves chases on the ground and the male brings food gifts for the female. The female lowers her tail and droops her wings to signal acceptance. The nest is built mostly by the male over about three to eight days. The nest is a deep cup with a dome in dense vegetation inside tangles of creepers, bamboo clump or Pandanus crowns. They can be built as high as 6m above the ground and the typical clutch is 3–5 eggs. The eggs (of size 36–28 mm weighing 14.8 g ) are chalky white with a yellow glaze when laid that wears off. Both the male and the female take part in nest building. They lay 2 to 4 eggs that hatch after 15–16 days of incubation. The chicks take 18–22 days to fledge. A study in southern India fou','["greater coucal", "cuckoo", "bird"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:05:47.775878+00:00','wikidata_living');
+INSERT INTO "species" VALUES(1538,'Q795565','Chalcophaps indica','Common emerald dove','Common emerald dove',0,47,3785,3.57818060962777773e+00,1.0,'The emerald dove or common emerald dove (Chalcophaps indica), also called Asian emerald dove and grey-capped emerald dove, is a widespread resident breeding pigeon native to the tropical and subtropical parts of the Indian subcontinent and Southeast Asia.  The dove is also known by the names of green dove and green-winged pigeon. The common emerald dove is the state bird of the Indian state of Tamil Nadu. The Pacific emerald dove and Stephan''s emerald dove were both considered conspecific.
+
+== Description ==
+The common emerald dove is a stocky, medium-sized pigeon, typically 23–27 cm (9.1–10.6 in) in length. The back and wings are bright emerald green. The flight feathers and tail are blackish, and broad black and white bars show on the lower back in flight. The head and underparts are dark vinous pink, fading to greyish on the lower belly. The eyes are dark brown, the bill bright red and legs and feet rufous.
+The male has a white patch on the edge of the shoulders and a grey crown, which the female lacks. Females will tend to have a browner complexion with a grey mark on the shoulder. Immature birds resemble females but have brown scallops on their body and wing plumage.
+
+== Distribution and habitat ==
+This is a common species in tropical forests and similar dense wet woodlands, farms and mangroves. It builds a scant stick nest in a tree up to five metres and lays two cream-coloured eggs.
+
+== Behaviour and ecology ==
+The call of the common emerald dove is a low soft moaning cooing consisting of about six to seven coos, starting quietly and rising. It also calls a nasal "hoo-hoo-hoon". Males perform a bobbing dance during courtship display.
+It is either single, or occurs in pairs or in small groups. It searches for fallen fruit on the ground and spends little time in trees except when roosting. It eats seeds and fruits of a wide variety of plants and is generally tame and approachable.
+Its flight is fast and direct, with the regular beats and an occasional sharp flick of the wings which are characteristic of pigeons in general. It often flies low between patches of dense forest, but when disturbed, it frequently walks away. It is a particularly good weaver when flying through forests.','["common emerald dove", "green dove"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:05:48.054951+00:00','wikidata_living');
+INSERT INTO "species" VALUES(1539,'Q824672','Pterois volitans','Red lionfish','Red lionfish',0,47,8787,3.94389004824847289e+00,1.0,'The red lionfish (Pterois volitans) is a venomous coral reef fish in the family Scorpaenidae, order Scorpaeniformes. It is mainly native to the Indo-Pacific region, but has become an invasive species in the Caribbean Sea, as well as along the East Coast of the United States and East Mediterranean and also found in Brazil at Fernando de Noronha.
+P. volitans and a similar relative, Pterois miles, have both been deemed invasive species. Red lionfish are clad in white stripes alternated with red, maroon or brown stripes. Adults in this species can grow as large as 47 cm (18.5 in) in length, making it one of the largest species of lionfish in the ocean, while juveniles are typically shorter than 1 inch (2.5 cm). The average red lionfish lives around 10 years. As with many species within the family Scorpaenidae, it has large, venomous spines on its dorsal fin (13) as well as other venomous spi
+
+== Life history and behavior ==
+
+=== Reproduction ===
+They are mainly a solitary species and courting is the only time they aggregate, generally one male with several females. Both P. volitans and P. miles are gonochoristic and only show sexual dimorphism during reproduction. Similar courtship behaviors are observed in all Pterois species, including circling, sidewinding, following, and leading. The lionfish are mostly nocturnal, leading to the behaviors typically around nightfall and continuing through the night. After courtship, the female releases two egg masses, fertilized by the male before floating to the surface. The embryos secrete an adhesive mucus allowing them to attach to nearby intertidal rocks and corals before hatching. During one mating session, females can lay up to 30,000 eggs. However, it has been observed that females will lay more eggs in the warmer months.','["red lionfish", "lionfish", "coral reef"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:05:48.353161+00:00','wikidata_living');
 INSERT INTO "species" VALUES(154,'Q130730','Ardea alba','Great egret','Great egret',0,93,49337,4.69318154064280435e+00,1.0,'The great egret (Ardea alba), also known as the common egret, large egret, great white egret, or great white heron, is a large, widely distributed egret.  The four subspecies occur in Asia, Africa, the Americas, and southern Europe. Recently, it has also been spreading to more northern areas of Europe. Distributed across most of the tropical and warmer temperate regions of the world, it builds tree nests in colonies close to water.
 
 == Description ==
@@ -9507,6 +10183,195 @@ The great egret breeds in colonies in trees close to large lakes with reed beds 
 
 === Diet ===
 The great egret forages in shallow water or in drier habitats, feeding mainly on fish, frogs, other amphibians, mice, snakes, crayfish, aquatic insects, grasshoppers, and other insects','["great egret", "heron", "white egret"]',NULL,'done',1,'active',NULL,0,NULL,'2026-11-01T18:01:13.575645+00:00','wikidata_living');
+INSERT INTO "species" VALUES(1540,'Q827245','Vanellus leucurus','White-tailed lapwing','White-tailed lapwing',0,47,739,2.86923171973097623e+00,1.0,'The white-tailed lapwing or white-tailed plover (Vanellus leucurus) is a wader in the lapwing genus. The genus name Vanellus is Medieval Latin for a lapwing and derives from vannus, which refers to a winnowing fan. The specific leucurus is from Ancient Greek leukouros, "white-tailed".
+This medium-sized lapwing is long-legged and fairly long-billed. It is the only lapwing likely to be seen in other than very shallow water, where it picks insects and other small prey mainly from the surface.
+Adults are slim erect birds with a brown back and foreneck, paler face and grey breast. Its long yellow legs, pure white tail and distinctive brown, white and black wings make this species unmistakable. Young birds have a scaly back, and may show some brown in the tail.
+The breeding season call is a peewit, similar to northern lapwing.
+It breeds semi-colonially on inland marshes in Iraq, Kuwait, Iran and southern Russia. Four eggs are laid in a ground nest. The Iraqi and Iranian breeders are mainly residents, but Russian birds migrate south in winter to the Indian subcontinent, the Middle East and north east Africa. It is a very rare vagrant in western Europe, the first example in Britain being found at Packington, Warwickshire on 12 July 1975.
+In some parts of its distribution range the species faces threats related to habitat destruction and unintentional poaching.
+The white-tailed lapwing is one of the species to which the Agreement on the Conservation of African-Eurasian Migratory Waterbirds (AEWA) applies.
+
+
+== References ==
+
+
+== External links ==
+
+"Species factsheet: Vanellus leucurus". BirdLife DataZone. BirdLife International.
+"Vanellus leucurus". Avibase. 
+"White-tailed lapwing media". Internet Bird Collection.
+White-tailed lapwing photo gallery at VIREO (Drexel University)
+Interactive range map of Vanellus leucurus at IUCN Red List
+Audio recordings of White-tailed lapwing on Xeno-canto.','["white-tailed lapwing", "wading bird", "marshland"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:05:48.652375+00:00','wikidata_living');
+INSERT INTO "species" VALUES(1541,'Q842467','Lycalopex sechurae','Sechuran fox','Sechuran fox',0,47,2180,3.3386556655787003e+00,1.0,'The Sechuran fox (Lycalopex sechurae), also called the Peruvian desert fox or the Sechuran zorro, is a small South American species of canid closely related to other South American "false" foxes or zorro. It gets its name for being found in the Sechura Desert in northwestern Peru.
+It is one of ten extant species of canid endemic to South America. This fox inhabits a narrow region west of the Andes Mountains running along the coastline of Peru and southern Ecuador. More specifically, in dry areas such as savannah-like deserts, cliff-sides, along the western side of the Andes mountains, and beaches. The Sechuran Fox is known by the common names Sechura desert fox and Peruvian desert fox. The etymology of its scientific name comes from the Greek "lycos" meaning "wolf", and "alopex" meaning "fox". Before it was classified under Lycalopex, the Sechuran fox was classed under the Dusicyon genus
+
+== Description ==
+The Sechuran fox is small for a canid, weighing 2.6 to 4.2 kg (5.7 to 9.3 lb), with a head-and-body length of 50 to 78 cm (20 to 31 in) and a tail of 27 to 34 cm (11 to 13 in). Its fur is gray agouti over most of the body, fading to white or cream coloured on the underparts. There are reddish-brown markings on the backs of the ears, around the eyes, and on the legs. The muzzle is dark grey, and a grey band runs across the chest. Its tail is tipped with black. It has small teeth, adapted to feed on insects and dry plants, with fox-like canine teeth.
+The species has 74 chromosomes.
+
+== Distribution and habitat ==
+First identified in the Sechura Desert, the fox inhabits arid environments in southwestern Ecuador and western Peru, at elevations from sea level to at least 1,000 metres (3,300 ft), and possibly much higher. Within this region it has been reported from the western foothills of the Andes down to the coast, inhabiting deserts, dry forests, and beaches. There are no recognised subspecies.
+
+== Behavior and diet ==
+The Sechuran fox is nocturnal, and spends the daylight hours in a den dug into the ground. It is generally solitary, although occasionally seen travelling in pairs. Pups are born in October and November, although little else is known of its reproductive behavior.
+The fox is an opportunistic feeder, and its diet varies widely depending on the season and local habitat. It has been found to feed on seed pods, especially those of the shrub Prosopis juliflora and of caper bushes, as well as the fruit of Cordia and mito plants, and is capable of surviving on an entirely herbivorous diet when necessary. More commonly, however, it also eats insects, rodents, bird eggs, and carrion as a part of its diet. It can probably survive for long periods of time without drinking, subsisting on the water in its food. Sechuran fox can disperse as many plant species as other more specialized dispensers, such','["sechuran fox", "Peruvian desert fox", "canid"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:05:48.938914+00:00','wikidata_living');
+INSERT INTO "species" VALUES(1542,'Q849394','Morelia viridis','Green tree python','Green tree python',0,47,9771,3.98998345830139911e+00,1.0,'The green tree python (Morelia viridis), is a species of snake in the family Pythonidae. The species is native to New Guinea, some islands in Indonesia, and the Cape York Peninsula in Australia. First described by Hermann Schlegel in 1872, it was known for many years as Chondropython viridis. As its common name suggests, it is a bright green snake that can reach a total length (including tail) of 2 m (6.6 ft) and a weight of 1.6 kg (3.5 lb), with females slightly larger and heavier than males. Living generally in trees, the green tree python mainly hunts and eats small reptiles and mammals. It is a popular pet, and numbers in the wild have suffered with large-scale smuggling of wild-caught green tree pythons in Indonesia. Despite this, the green tree python is rated as least concern on the IUCN Red List of endangered species.
+
+== Description ==
+The green tree python is characterized by a relatively slim body. The long tail accounts for about 14% of the total length. The head is large and clearly defined from the neck. The snout is large and angular. The body is triangular in cross section with a visible spine. The species usually reaches a total length (including tail) of 150–180 cm (4.9–5.9 ft), but large females may reach 200 cm (6.6 ft). The size also varies depending on the region of origin. The weight is highly dependent upon the nutritional status of the animal. Males can weigh about 1,100–1,400 g (2.4–3.1 lb), females up to 1,600 g (3.5 lb), although wild specimens are typically much lighter than this. Especially large specimens that can weigh up to 2,200 g (4.9 lb) are invariably females, which, like most snakes, are slightly larger and heavier than males.
+
+== Distribution and habitat ==
+M. viridis is found in Eastern Indonesia (Misool, Salawati, Aru Islands, Schouten Islands, most of Western New Guinea), Papua New Guinea (including nearby islands from sea level to 1,800 m elevation, Normanby Island and the d''Entrecasteaux Islands) and Australia (Queensland along the east coast of the Cape York Peninsula). The type locality given is "Aroe-eilanden" (Aru Islands, Indonesia).
+This species is sympatric with M. spilota and the two often compete in the same ecological niche.
+The preferred natural habitat of M. viridis is in or near rainforests, and the species is primarily arboreal, residing in trees, shrubs, and bushes. Occasionally, it is seen on the ground.
+
+=== Behaviour ===
+Primarily arboreal, M. viridis has a particular way of resting in the branches of trees; it loops a coil or two over the branches in a saddle position and places its head in the middle of its loops. This trait is shared with the emerald tree boa (Corallus caninus) of South America. This habit, along with their similar appearance, has caused people to confuse the two species when they are seen outside their natural habitat.
+
+=== Diet ===
+The diet of green tree pythons consists mostly of small mammals, such as murid rodents (Melomys capensis, M. cervinipes, Mus domesticus, Rattus leucopus, other Rattus spp.), and sometimes reptiles, such as geckos and skinks (Carlia longipes), and insects. This snake, like the emerald tree boa, was previously thought to eat birds; however, Switak conducted field work on this issue. In examining stomach contents of more than 1,000 animals, he did not find any evidence of avian prey. Prey is captured by holding onto a branch using the prehensile tail and striking out from an S-shaped position and constricting the prey. Wild specimens have also been observed and photographed wrapped around the base of small tree trunks facing down in an ambush position, presumably waiting for ground mammals to prey upon.
+
+=== Reproduction ===
+M. viridis is oviparous, laying one to 25 viable eggs per clutch. Breeding has never been reported from the wild, but in captivity, eggs are incubated and protected by the female. Hatchlings are lemon-yellow with broken stripes and spots of purple and brown; or golden- or orange-red. For yellow individuals at Iron Range National Park, Australia, the color change occurred over 5–10 days when individuals were 58–60 cm (23–23.5 in) long, which corresponds to about a year old. Color change for red juveniles has not been observed in the wild.
+
+=== Lifespan ===
+Information on actual ages in the wild is limited for Morelia viridis. However, a population at Iron Range on Cape York Peninsula, Australia had an average age of 3.4 years. It is predicted that these pythons could live for at least 15 years, with a maximum age of 19. Green tree pythons in captivity have lived only slightly longer with the record age set at 20 years old.
+
+== Predation ==
+Rufous owls, black butcherbirds and diurnal raptors, such as grey goshawks, long-tailed buzzards, Doria''s hawks, Meyer''s hawks, New Guinea harpy eagles, grey-headed goshawks, black-mantled goshawks, and chestnust-shouldered goshawks are the main predators of green tree pythons. Mangrove monitors, dingoes and New Guinea quolls are also predators.','["green tree python", "tree python"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:05:49.240343+00:00','wikidata_living');
+INSERT INTO "species" VALUES(1543,'Q1097901','Cynocephalus volans','Philippine flying lemur','Philippine flying lemur',0,46,5944,3.77415185895471028e+00,1.0,'The Philippine flying lemur or Philippine colugo (Cynocephalus volans), known locally as the kagwang, is one of two species of colugo. It is the only species in its genus. Despite their colloquial name, flying lemurs are not lemurs, nor are they capable of true powered flight, as they can only glide between trees.
+The kagwang belongs to the order Dermoptera, which contains only one other species, the Sunda flying lemur, found in Indonesia, Thailand, Malaysia, and Singapore. Recent genetic analysis suggests two other species, the Bornean flying lemur and the Javan flying lemur, may be separate from the other species, but they have yet to be officially classified.
+Both species of Dermoptera are classified under the grandorder Euarchonta, which includes treeshrews and primates, as well as an extinct order of mammals, the Plesiadapiformes.
+
+== Habitat and ecology ==
+The Philippine flying lemur is endemic to the southern Philippines. Its population is concentrated in the Mindanao region and Bohol. It may also be found in Samar and Leyte.
+Colugos are found in heavily forested areas, living mainly high up in the trees in lowland and mountainous forests or sometimes in coconut and rubber plantations, rarely coming down to the ground. They spend most of their time at the top of the rainforest canopy or in the forest middle level. With their wide patagia and unopposable thumbs, Philippine flying lemurs are rather slow, clumsy climbers, ascending tree trunks in a series of slow lurches with their heads up and limbs spread to grasp the tree.
+
+== Diet ==
+The Philippine flying lemur is a folivore, eating mainly young leaves and occasionally soft fruits, flowers, plant shoots, and insects. They also obtain a significant amount of their water from licking wet leaves and from the water in the plants and fruits themselves. Most of their nutrition is obtained by jumping and gliding between trees high in the canopy; rarely do they eat on the forest floor.
+
+== Behaviour ==
+The Philippine flying lemur is arboreal and nocturnal, and usually resides in primary and secondary forests, but some wander into coconut, banana, and rubber plantations as deforestation for farming and industry is an increasingly prevalent problem. The colugo sleeps in hollow trees or clings onto branches in dense foliage during daytime. When they engage in this hanging behaviour from branches, they keep their heads upright, unlike bats.
+On the ground, colugos are slow and clumsy, and not able to stand erect, so they rarely leave the canopy level of the forest, where they glide from tree to tree to get to food or their nests, which are also high in the trees. In the trees, though, colugos are quite effective climbers, though they are slow; they move in a series of lingering hops as they use their claws to move up the tree trunk. Foraging only at night, colugos on average forage for 9.4
+
+== Reproduction ==
+Little is known about the reproductive behaviour in colugos. The female usually gives birth to one young after a two-month gestation period. The young is born undeveloped and helpless, and it attaches itself to its mother''s belly, in a pouch formed from the mother''s tail membrane. It is eventually weaned around 6 months old, and leaves its mother''s patagium. Adult size and sexual maturity is reached between two and three years of age. Mating usually occurs between January and March.','["Philippine flying lemur", "colugo", "gliding mammal"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:05:49.526339+00:00','wikidata_living');
+INSERT INTO "species" VALUES(1544,'Q1267654','Crex egregia','African crake','African crake',0,46,1272,3.10482840365365531e+00,1.0,'The African crake (Crecopsis egregia) is a small- to medium-size ground-living bird in the rail family, found in most of central to southern Africa. It is seasonally common in most of its range other than the rainforests and areas that have low annual rainfall. This crake is a partial migrant, moving away from the equator as soon as the rains provide sufficient grass cover to allow it to breed elsewhere. There have been a few records of vagrant birds reaching Atlantic islands. This species nests in a wide variety of grassland types, and agricultural land with tall crops may also be used.
+A smallish crake, the African crake has brown-streaked blackish upperparts, bluish-grey underparts and black-and-white barring on the flanks and belly. It has a stubby red bill, red eyes, and a white line from the bill to above the eye. It is smaller than the corn crake, which is also lighter-plumaged, a
+
+== Description ==
+The African crake is a smallish crake, 20–23 cm (7.9–9.1 in) long with a 40–42 cm (16–17 in) wingspan. The male has blackish upperparts streaked with olive-brown, apart from the nape and hindneck which are plain pale brown; there is a white streak from the base of the bill to above the eye. The sides of the head, foreneck, throat and breast are bluish-grey, the flight feathers are dark brown, and the flanks and sides of the belly are barred black and white. The eye is red, the bill is reddish, and the legs and feet are light brown or grey. The sexes are similar in appearance, although the female is slightly smaller and duller than the male, with a less contrasting head pattern. Immature birds have darker and duller upperparts than the adult, a dark bill, grey eye, and less barring on the underparts. There are no subspecific or other geographical variations in plumage. This crake has a co
+
+== Distribution and habitat ==
+The African crake occurs throughout sub-Saharan Africa from Senegal east to Kenya, and south to KwaZulu-Natal, South Africa, except in arid areas of south and southwest Africa where the annual summer rainfall is less than 300 mm (12 in). It is widespread and locally common in most of its range, apart from the rainforests and the drier regions. Nearly all the South Africa population of about 8,000 birds occur in KwaZulu-Natal and the former Transvaal Province, and much good habitat is protected in the Kruger National Park and iSimangaliso Wetland Park. This crake is only a vagrant to southern Mauritania, southwest Niger, Lesotho, South Africa''s northern and eastern Cape Province and North West Province, and southern Botswana. Further afield, it is rare on Bioko Island (Equatorial Guinea), and there have been two records each for São Tomé and Tenerife, the Canary Islands birds being the fi
+
+== Behaviour ==
+The African crake is active during the day, especially at dusk, during light rain, or after heavier rain. It is less skulking and easier to flush from cover than other crakes, and is often seen at the edges of roads and tracks. An observer in a vehicle can approach to within 1 m (3.3 ft). When a bird is flushed it normally flies less than 50 m (160 ft), but new arrivals may occasionally fly twice as far. A flushed crake will frequently land in a wet area or behind a thicket, and crouch on landing. In short grass, it can escape from a dog using its speed and manoeuvrability, running with the body held almost horizontal. It may roost in a depression near grass tussock and it will bathe in puddles.
+The African crake is territorial on both the breeding and non-breeding grounds; the male threat display involves the bird standing upright and spreading the feathers of the flanks and belly like
+
+=== Breeding ===
+Breeding behavior commences with a courtship chase with the female running in a crouch, pursued by the male, who adopts a more upright stance and has his neck outstretched. The female may stop and lower her head and tail to allow copulation; this takes just a few seconds, but may be repeated several times in an hour. The nest is a shallow cup of grass leaves, sometimes with a loose canopy, built in a depression and hidden under a grass tussock or small bush; it may be on dry ground or slightly raised above standing water, or occasionally floating. The nest is about 20 cm (7.9 in) across with the internal cup 2–5 cm (0.79–1.97 in) deep, and 11–12 cm (4.3–4.7 in) wide. The clutch size is from 3 to 11 pink-coloured eggs; the first is often laid when the nest is little more than a pad of grass, and a further egg is laid on each subsequent day. Both sexes incubate, and the eggs start hatching','["African crake", "grassland"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:05:49.812253+00:00','wikidata_living');
+INSERT INTO "species" VALUES(1545,'Q144218','Coscoroba coscoroba','Coscoroba swan','Coscoroba swan',0,46,4722,3.6742179455767,1.0,'The coscoroba swan (Coscoroba coscoroba) is a species of waterfowl in the subfamily Anserinae of the family Anatidae. It is found in Argentina, Bolivia, Brazil, Chile, Paraguay, Uruguay, and the Falkland Islands. It is one of South America''s largest species of waterfowl.
+
+== Description ==
+The coscoroba swan is among the largest waterfowl in South America, but smaller than the true swans, making it the smallest "swan" species. It is somewhat goose-like in appearance with a duck-like bill. It is shorter-necked than other swans. Unlike other swans, its feathers go straight to the base of the bill. The adults are completely white, except for black tips to the outer six primary feathers. They have bright pink or red legs and feet.
+Their posture and longer legs allow the coscoroba swan to walk easily on land, this also lets them take off into flight quickly from land or water, much faster than the true swans. 
+The sexes are similar, but the male is larger. Males can weigh up to 5.4 kg (12 lb). The coscoroba swan''s wingspan can range 1.4–1.6 m (4.6–5.2 ft), with a body length of 90–115 cm (2.95–3.77 ft). The wing length of males is 44–49.8 cm (17.3–19.6 in) and in females 41.5–4
+
+== Distribution and habitat ==
+The coscoroba swan is a year-round resident of central Argentina and along the Uruguay-southern Brazil coast. It also breeds, but does not winter from southern Chile and Argentina south to Tierra del Fuego and occasionally to the Falkland Islands. In winter, its range extends north to central Chile, northern Argentina, Paraguay, Uruguay, and southern Brazil. It has been recorded as a vagrant in Bolivia and at several locations in Brazil north of its usual limit. The coscoroba swan inhabits well-vegetated lagoons, freshwater swamps, and sometimes human-made reservoirs. It is mainly a bird of the lowlands, though there are scattered records as high as 1,300 m (4,300 ft) and at least one at 2,000 m (6,600 ft).
+
+== Behavior ==
+
+=== Feeding ===
+The coscoroba swan''s diet has not been studied in detail, but it apparently feeds on aquatic and some terrestrial plants, small aquatic invertebrates, and small fish. It forages mainly while swimming or wading in shallow water and in contrast to other swans rarely upends. It also grazes on land. It often feeds with black-necked swans (Cygnus melanocoryphus).
+
+=== Breeding ===
+The coscoroba swan breeds in the local spring, which is May to October in northern Argentina, July to December in Chile, and July and August in southern Brazil. The species forms long-term pair bonds. Its nest is a mound of vegetation lined with soft grass constructed by both members (sometimes mainly the male) of a pair on a small islet, partially floating in a reedbed or long grass close to water. The clutch size is four to nine oval eggs that weigh about 167 g (5.9 oz) with dimensions of around 82–94.5 mm (3.23–3.72 in) in length and 52.9–67 mm (2.08–2.64 in) in width. Males guard females during the incubation period of about 35 days. The chicks hatch with grey-ish white down and a black cap. They are cared for by both adults and fledge at 13–14 weeks of age, and reach adult size after about 8 months. Double-brooding has been documented, where the female began incubating a second clut','["coscoroba swan", "south american waterfowl"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:05:50.097329+00:00','wikidata_living');
+INSERT INTO "species" VALUES(1546,'Q183407','Blicca bjoerkna','Silver Bream','Blicca bjoerkna',0,46,476,2.67851837904011391e+00,1.0,'Blicca is a monospecific genus of freshwater ray-finned fish belonging to the family Leuciscidae. The only species in the genus is Blicca bjoerkna, the white bream or silver bream. This species is found in Europe and Western Asia.
+
+
+== Distribution ==
+Blicca bjoerkna is distributed across most of Europe and in adjacent Western Asia. The natural distribution, though, excludes peripheral areas such as northern Sweden, northern Finland and Norway, and most parts of the British Isles (except Southern England), as well as the Iberian and Italian peninsulas. Introduced populations occur also in Spain and Italy. The Asian distribution is in the Caspian Sea and Aral Sea basins, and in Anatolian Black Sea drainages.
+
+
+== Description ==
+
+Small silver bream are very similar in overall appearance to the immature common, or bronze bream, Abramis brama, but can be distinguished by their larger scales. Counting the scale rows from the front of the dorsal fin to the lateral line, and including the lateral line scale, is the most reliable first step in determining the species. Bronze bream have 13 scales or more, while silver bream have 9–11. The lateral line scale count for silver bream is 44–49, while for bronze bream it is 49 and above, and usually well above 50.
+Larger specimens are far easier to discern, because of marked differences in color and body shape. By the time both species attain sexual maturity, they become relatively easy to tell apart. The silver bream''s scales remain a bright, highly reflective, silver colour all their lives, whilst the scales of the bronze bream begin to take on a variety of hues, from dark brown to a light ochre yellow. However, some bronze bream do remain a silvery colour all their lives, depending upon habitat. Confusion arises when sexually mature silver bream and sexually immature bronze bream are cursorily compared in the field, because bronze bream grow to the same size as sexually mature silver bream very quickly whilst still very young, and when they are almost invariably a silver colour themselves.
+The maximum weight a silver bream varies with the habitat quality, but in optimum conditions can be 1.6 kg (3 lb 8 oz). Nevertheless, in normal conditions, most silver bream never exceed 0.45 kg (1 lb), and in small ponds not even 0.3 kg (11 oz).
+The body shape in males and females is subtly different. The female is less compressed than the male, has a rounded form by comparison, and is a little deeper overall, often with a pronounced bulge of the chest. The male is slimmer, and far more compressed. The bulge in the chest is absent, and he may only be two-thirds the width of a comparative female of the same length, and consequently may weigh far less. The male''s head is quite pointed and the snout appears slightly upturned, whilst the female''s head is rounder with a snub nose. In the breeding season, males become covered in tubercles and often display a reddish flush on their bellies and intense vermilion pectoral and ventral fin colouration, whilst all other fins can become very dark and opaque. The females, at the same time, can become very rotund and deep set.
+
+The eye of a silver bream is very large by comparison with its head, and this characteristic also distinguishes it from the bronze bream, as well as from all other European fishes in the family Leuciscidae apart from the bleak. The eye is round and protruding, with a yellowish cornea and black iris. Head length from tip of snout to far extent of gill plate is about four times the eye diameter, and head depth is over twice as large, irrespective of the age of the fish. In bronze bream, the relationship between eye size and head length changes considerably over the lifetime of the fish, being initially similar to the ratios in silver bream, but in full-grown fish, the head length can be as much as six to seven times eye width, and head depth four to five times. The measurements are taken along lines bisecting the eye in both directions. The eye is also set very close the end of the snout, and close to the top of the head, but in bronze bream, this is far less the case.
+Silver bream have light pink to vermilion pectoral and ventral fins. The anal fin is transparent grey to dark grey, as are the deeply forked caudal fin and the dorsal fin. The anal fin has 21–23 branched rays.
+Silver bream rarely have mucus on their bodies, and if they do, the amount is small. In contrast, bronze bream are often very slimy, especially when young.
+
+
+== References ==','["silver bream", "white bream", "common bream"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:05:50.385640+00:00','wikidata_living');
+INSERT INTO "species" VALUES(1547,'Q18836','Turnix sylvaticus','Common buttonquail','Common buttonquail',0,46,1696,3.22968184231767585e+00,1.0,'The common buttonquail (Turnix sylvaticus), also called Kurrichane buttonquail and Andalusian hemipode, is a buttonquail, one of a small family of birds that resemble but are not closely related to the true quails.
+
+== Description ==
+The common buttonquail resembles the common quail. It has streaked sandy brown upperparts, buff underparts with black flank markings, and a plain face. In flight, a whitish wingbar contrasts with the grey wing. Sexes are similar, but immature birds are more spotted below. This tiny buttonquail is notoriously difficult to see. It is a small, 15 cm (5.9 in) long drab running bird, which avoids flying.
+
+== Distribution and habitat ==
+This species is resident from southern Spain and Africa through India and tropical Asia to Indonesia. It inhabits warm grasslands or scrub jungle and feeds on insects and seeds. This species avoids thick forest and hilly country, and lives by preference in cornfields and stretches of grassy plain though it may also be found in any type of low herbage and open scrub jungle.
+
+== Behaviour ==
+It skulks and is flushed with difficulty, rising often close by one''s feet. When flushed it flies low over the ground and soon settles again, after which it is very difficult to put up a second time. The female calls with a deep hoom-hoom-hoom and the male replies kek-kek-kek.
+
+=== Breeding ===
+The female initiates courtship and builds the ground nest. The male incubates the normally four speckled greyish eggs, and tends the young, which can run as soon as they are hatched. The nesting season is June to September. The nest is a slight pad of grass placed in a natural hollow in the ground where it is usually tucked away amongst the stems of a tuft of grass. Very occasionally the grass is bent over it in a sort of canopy.','["common buttonquail", "common quail", "red-breasted buttonquail"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:05:50.680374+00:00','wikidata_living');
+INSERT INTO "species" VALUES(1548,'Q192158','Isurus oxyrinchus','Shortfin mako shark','Shortfin mako shark',0,46,41853,4.62173696997357108e+00,1.0,'The shortfin mako shark (; Māori: [ˈmakɔ]; Isurus oxyrinchus), also known as the shortfin mako, blue pointer, or bonito shark, is a species of large mackerel shark. It is commonly referred to as the mako shark, as is the longfin mako shark (Isurus paucus). The fastest known shark species, able to reach speeds of 74 km/h (46 mph) in bursts, the shortfin mako can attain sizes of more than 4 m (13 ft) in length and weigh over 570 kg (1,260 lb). The species is classified as Endangered by the IUCN.
+
+== Description ==
+The shortfin mako is a fairly large species of shark. Growth rates appear to be somewhat accelerated in comparison to other species in the lamnid family. A typical adult specimen measures around 2.5 to 3.2 m (8.2 to 10.5 ft) in length and weighs 60–140 kg (130–310 lb). The species is sexually dimorphic, with females typically larger than males. Large specimens are known, with a few large, mature females exceeding a length of 3.8 m (12 ft) and a weight of 550 kg (1,210 lb). The largest taken on hook-and-line was 600 kg (1,300 lb), caught off the coast of California on June 3, 2013, and the longest verified length was 4.45 m (14.6 ft) caught off the Mediterranean coast of France in September 1973. A specimen caught off the coast of Italy and examined in an Italian fish market in 1881 was reported to weigh an extraordinary 1,000 kg (2,200 lb) at a length of 4 m (13 ft). Yet another fish was
+
+== Ecology ==
+
+=== Range and habitat ===
+The shortfin mako shark is a cosmopolitan species, inhabiting offshore temperate and tropical seas worldwide.
+It is a pelagic species that can be found from the surface to depths of 150 m (490 ft), normally far from land, though occasionally closer to shore, around islands or inlets. The shortfin mako is one of the very few known endothermic sharks, although it is seldom found in waters colder than 16 °C (61 °F).
+In the western Atlantic, it can be found from Argentina and the Gulf of Mexico to Browns Bank off of Nova Scotia. In Canadian waters, these sharks are neither abundant nor rare. Swordfish are good indicators of shortfin mako populations, as the former are a source of food and prefer similar environmental conditions. The shark is one of the most commonly found in the waters of New Zealand.
+Shortfin mako sharks travel long distances to seek prey or mates. In December 1998, a femal
+
+=== Feeding ===
+The shortfin mako shark primarily feeds upon squid (such as Loligo pealeii and Illex illecebrosus), other cephalopods, and bony fish including bluefish, mackerel, herring, tuna, bonito, saury, and billfish, but may also eat other sharks (such as blue and grey reef), porpoises, dolphins, sea turtles, seabirds, and crustaceans. They hunt by lunging vertically up and tearing off chunks of their preys'' flanks and fins. Mako swim below their prey, so they can see what is above and have a high probability of reaching prey before it notices them. In Ganzirri and Isola Lipari, Sicily, shortfin mako have been found with amputated swordfish bills impaled into their head and gills, suggesting swordfish may sometimes fight back and seriously injure or even kill them. In addition, this location, and the late spring and early summer timing, corresponding to the swordfish''s spawning cycle, suggests the
+
+== Behavior ==
+The shortfin mako is a fast, athletic species and is highly sought after as a game fish, particularly notable for its tendency to leap high into the air when hooked. Some cases of shortfin mako jumping into a boat after having been hooked have been reported.
+
+=== Reproduction ===
+The shortfin mako shark is a yolk-sac ovoviviparous shark that gives birth to live young. Developing embryos feed on unfertilized eggs within the uterus during the 15 to 18 month long gestation period. Unlike the sand tiger shark, they are not known to cannibalize other embryos. The four to 18 surviving young are born in the late winter and early spring at a length of about 70 cm (28 in). Females may rest for 18 months after giving birth before mating again. On average, shortfin mako sharks bear young every three years.
+A common mating strategy of shortfin mako sharks has been documented as using multiple paternity as a mating strategy, known as polyandry. This strategy is used to produce a single brood sired by multiple males (multiple paternity) and is a common strategy in many taxa, including invertebrates and vertebrates.
+
+=== Lifespan ===
+Shortfin mako sharks, as with most other sharks, are aged by sectioning vertebrae — one of the few bony structures in sharks — and counting growth bands. The age of shortfin mako, and therefore important parameters, such as age at sexual maturity and longevity, were severely underestimated until 2006 (e.g. claims of sexual maturity at 4–6 years, claims of longevity as low as 11 years), because of a poorly supported belief that shortfin mako sharks deposited two growth bands per year in their vertebrae. This belief was overturned by a landmark study which proved that shortfin mako sharks only deposit one band in their vertebrae per year, as well as providing validated ages for numerous specimens. Natanson et al. (2006) aged 258 shortfin mako specimens and recorded:
+
+Maximum age of 29 years in males (260 cm or 8.5 ft fork length (FL))
+Maximum age of 32 years in females (335 cm or 10.99 ft','["shortfin mako shark", "fastest shark"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:05:50.959511+00:00','wikidata_living');
+INSERT INTO "species" VALUES(1549,'Q2340546','Phascolarctos stirtoni','Giant koala','Giant koala',1,18,2981,3.47450763911697579e+00,1.0,'The giant koala (Phascolarctos stirtoni) is an extinct arboreal marsupial which existed in Australia during the Pleistocene epoch. Phascolarctos stirtoni was about one-third larger than the contemporary koala, P. cinereus, and has an estimated weight of 13 kg (29 lb), which is the same weight as a large contemporary male koala. 
+Although considered a part of the Australian megafauna, its body mass excludes it from most formal definitions of megafauna. It is better described as a more robust koala, rather than a "giant"; in contrast, a number of Australian megafauna, such as Diprotodon and Procoptodon, were unambiguously giants, even if not compared to their closest relatives.
+The two koala species co-existed during the Pleistocene, occupying the same arboreal niche. The reason for the extinction of the larger of the two about 50,000 years ago is unknown, although there are various hypotheses for their extinction.
+
+
+== Taxonomy ==
+A description of the species was published by Alan Bartholomai in 1968, based on a partial maxilla with remains of teeth that was uncovered at the Cement Mills limestone quarry near Gore, Queensland. The material was determined to have occurred at a Pleistocene horizon of the site. The author assigned the species to the genus of the extant koala as Phascolarctos stirtoni, the specific epithet commemorates the American professor, R. A. Stirton, in recognition of his work on marsupial fossils.
+
+
+== Description ==
+The giant koala was an arboreal marsupial weighing about 13 kg, a little more than modern koalas. It is the largest known tree dwelling marsupial ever to have lived. Scientists say there is a clear similarity between the physical appearance of P. stirtoni and the modern koala. It is assumed that the giant koala was a folivore which was specialised to feed on eucalyptus leaves, like its extant relative.
+
+
+== Extinction ==
+Fossil remains of Phascolarctos stirtoni have been discovered in Lake Eyre and Lake Tarkarooloo basins in South Australia. It was once thought that the modern-day koala was descended from the giant koala, but this has now been determined to be incorrect. Gilbert Price, of the University of Queensland, used improved dating techniques to analyse fossils of both types of koala to find that the two species were living together in the same arboreal niche. It is unclear from what the koalas descend, and why one species survived while the other became extinct. It is hypothesized that a change in climate and a restriction of food supply caused P. stirtoni''s extinction. Another possible reason is hunting by humans, particularly for larger animals like P. stirtoni. The "dwarfing" hypothesis, based on the similarities of the two koalas has been used to support both ideas.
+
+
+== References ==
+
+Piper, Katarzyna J. (2005). "An Early Pleistocene Record of a Giant Koala (Phascolarctidae, Marsupalia) from Western Victoria" (PDF). Australian Mammalogy. 2 (27). CSIRO Publishing: 221–223. doi:10.1071/AM05221.
+"Giant Koala Phascolarctos stirtoni". JoyZine. Art Web Design. Retrieved 1 December 2015.
+Marks, Kathy (22 October 2011). "Scientists unlock secrets of Australia''s giant 30kg koalas". Independent. Retrieved 2 December 2015.','["koala", "fossil skeleton"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:05:59.801630+00:00','wikidata_extinct');
 INSERT INTO "species" VALUES(155,'Q132576','Aepyceros melampus','Impala','Impala',0,93,39124,4.59245435055450457e+00,1.0,'The impala or rooibok (Aepyceros melampus, lit. ''black-footed high-horn'' in Ancient Greek) is a medium-sized antelope found in eastern and southern Africa. The only extant member of the genus Aepyceros, and tribe Aepycerotini, it was first described to Europeans by German zoologist Hinrich Lichtenstein in 1812. Two subspecies are recognised—the grassland-dwelling common impala (sometimes referred to as the Kenyan impala), and the larger and darker black-faced impala, which lives in slightly more arid, scrubland environments. The impala reaches 70–92 cm (28–36 in) at the shoulder and weighs 40–65 kg (88–143 lb). It features a glossy, reddish brown coat. The male''s slender, lyre-shaped horns are 45–92 cm (18–36 in) long.
 Active mainly during the day, the impala may be gregarious or territorial depending upon the climate and geography. Three distinct social groups can be observed: the terri
 
@@ -9525,6 +10390,189 @@ Impala feed on soft and nutritious grasses such as Digitaria macroblephara; toug
 Males are sexually mature by the time they are a year old, though successful mating generally occurs only after four years. Mature males start establishing territories and try to gain access to females. Females can conceive after they are a year and a half old; oestrus lasts for 24 to 48 hours, and occurs every 12–29 days in non-pregnant females. The annual three-week-long rut (breeding season) begins toward the end of the wet season, typically in May. Gonadal growth and hormone production in males begin a few months before the breeding season, resulting in greater aggressiveness and territoriality. The bulbourethral glands are heavier, testosterone levels are nearly twice as high in territorial males as in bachelors, and the neck of a territorial male tends to be thicker than that of a bachelor during the rut. Mating tends to take place between full moons.
 
 Rutting males fight over domi','["black-faced impala", "impala herd", "African savanna"]',NULL,'done',1,'active',NULL,0,NULL,'2026-11-01T18:01:13.949253+00:00','wikidata_living');
+INSERT INTO "species" VALUES(1550,'Q2701043','Juratyrant langhami','Juratyrant','Juratyrant',1,18,2857,3.45606222445495125e+00,1.0,'Juratyrant (meaning "Jurassic tyrant") is a genus of tyrannosauroid dinosaur from the late Jurassic period (early Tithonian age) of England. The genus contains a single species, Juratyrant langhami, which was once classified as a species of Stokesosaurus.
+
+
+== Discovery ==
+ 
+The species is known from a single specimen consisting of an "associated partial skeleton represented by a complete pelvis" as well as a partially complete leg and neck, back and tail vertebrae. This skeleton was discovered in 1984 in Dorset. The specimen was mentioned in several papers, but was not formally described until 2008. The species was named in honor of commercial fossil collector Peter Langham, who uncovered the specimen. The specimen was discovered in strata of the Kimmeridge Clay dating from the Tithonian, the final stage of the Late Jurassic, and belonging to the Pectinatites pectinatus ammonite zone, indicating the fossil is between 149.3 and 149 million years old.
+
+
+== Description ==
+In 2013, Zanno and Makovicky estimated that Juratyrant weighed up to 648 kilograms (1,429 lb). In 2016, Paul listed it at five metres (16 ft) and 300 kilograms (660 lb).
+The holotype of Juratyrant is a partial skeleton composed of specimens OUMNH J.3311-1 through OUMNH J.3311-30. Its components include a cervical vertebra, five dorsal vertebrae, a complete sacrum, five caudal vertebrae, a complete pelvic girdle, both femurs, both tibiae, and various other fragments. Although initially considered a species of Stokesosaurus due to various traits of the ilium, subsequent review has shown that due to the limited amount of pelvic material for basal tyrannosauroids, these traits cannot be assumed to only be present in these two species and thus S. langhami must be placed in its own genera. Once separated from Stokesosaurus, Juratyrant can be characterized by four autapomorphies, as well as two assumed autapomorphies (which are difficult to assess due to preservation):
+
+An ischial apron with a "folded" appearance.
+A fibular flange that continues as a distinct low ridge to the proximal end of the tibia.
+A convex tubercule on the ischium.
+A deep lateral fossa on the pubis below the acetabulum.
+A thin but prominent hyposphene on the fifth sacral vertebra (assumed).
+A broad, concave extensor groove of the femur (assumed).
+
+
+== Classification ==
+
+The species was originally assigned to the genus Stokesosaurus, as Stokesosaurus langhami, by Roger Benson in 2008. However, later studies showed that it was not necessarily a close relative of Stokesosaurus clevelandi, the type species of that genus. It was formally re-classified in its own genus, Juratyrant, by Benson and Stephen L. Brusatte in 2013 and placed as a sister taxon to Stokesosaurus clevelandi in a clade (also including Eotyrannus) of basal tyrannosauroids more advanced than Dilong. 
+However, in 2013 Loewen et al. published a cladogram placing Juratyrant as a sister taxon to Stokesosaurus inside Proceratosauridae due to sharing with Sinotyrannus a narrow preacetabular notch. Many basal tyrannosauroids have incomplete or unknown ilia and this trait may be more widespread than currently known. This cladogram is shown below.
+
+However, a 2016 analysis by Brusatte and Carr utilizing both parsimonious and Bayesian phylogeny placed Stokesosaurus and Juratyrant as tyrannosauroids slightly more advanced than the Proceratosauridae and Dilong. In addition, Eotyrannus is recovered as a sister taxon of these genera in the parsimonious phylogeny.
+In their 2025 revision of the enigmatic Brazilian coelurosaurians Mirischia and Santanaraptor, Delcourt et al. found the placement of Juratyrant to be highly labile to analytical method: Using equal-weight phylogenetic analyses, it resolved as an ancestral megaraptoran outside Megaraptoridae; if this is correct, it would be the oldest record of the Megaraptora at that time. However, implied-weight phylogenetic analyses gave a wholly different placement, largely consistent with the 2013 results of Loewen et al.. Here, Juratyrant formed a clade with Mirischia, Santanaraptor and Tanycolagreus; if this is correct, Stokesosaurus and perhaps Sinotyrannus would also belong to this group, which in contrast to the 2013 results turns up basal within Maniraptoromorpha (and outside Tyrannosauroidea) in the 2025 study, close to Proceratosauridae but not actually within them. In either case however, Santanaraptor resolves as a close relative of Juratyrant.
+
+
+== See also ==
+Timeline of tyrannosaur research
+
+
+== References ==','["Tyrannosaurus rex skeleton", "Jurassic Park dinosaur museum"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:06:00.093551+00:00','wikidata_extinct');
+INSERT INTO "species" VALUES(1551,'Q301328','Brotomys voratus','Hispaniolan edible rat','Hispaniolan edible rat',1,18,689,2.83884909073725522e+00,1.0,'The Hispaniolan edible rat (Brotomys voratus) is a recently extinct species of rodent in the family Echimyidae. It is the only species in the genus Brotomys. It was endemic to the island of Hispaniola in the Caribbean, in what is today the Dominican Republic and Haiti. Its natural habitat was subtropical or tropical moist lowland forests.
+
+
+== Description ==
+Brotomys was described by American zoologist Gerrit Smith Miller Jr. in the early 20th century from remains found in archaeological middens of Hispaniola. Miller identified Brotomys with the "mohuy", an animal recorded by the 16th-century Spanish historiographer and colonial mayor of Santo Domingo, Gonzalo Fernández de Oviedo y Valdés, in his General and Natural History of the Indies (1535):
+
+The mohuy is an animal somewhat smaller than the hutia: its color is paler and likewise gray. This was the food most valued and esteemed by the caciques and chiefs of this island; and the character of the animal was much like the hutia except that the hair was denser and coarser (or more stiff), and very pointed and standing erect or straight above. I have not seen this animal, but there are many who declared it to be as aforesaid; and in this island there are many persons who have seen it and eaten it, and who praise this meat as better than all the others we have spoken about.
+The erect hair is typical of the Echyimidae, which are called "spiny rats" because of it. The mentioned "hutia" could be the likewise extinct genera Quemisia or Isolobodon, both of greater size than Brotomys.
+Despite its highly sought meat, the species is thought to have been primarily driven to extinction by introduced Old World rats rather than human hunting. A mandible of Brotomys was carbon dated to 340 ± 60 years BP (1550-1670 AD), proving it survived the Spanish conquest of Hispaniola.
+
+
+== References ==','["Caribbean hutia", "museum skeleton"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:06:00.385328+00:00','wikidata_extinct');
+INSERT INTO "species" VALUES(1552,'Q3501055','Euryapteryx curtus','Broad-billed moa','Broad-billed moa',1,18,1209,3.08278537031645027e+00,1.0,'The broad-billed moa, stout-legged moa, or coastal moa (Euryapteryx curtus) is an extinct species of moa that was endemic to New Zealand. It is the only species in the genus Euryapteryx.
+
+== Description ==
+The broad-billed moa was a stout bird with a blunt and decurved bill, wide feet and short, thick legs. The species exhibits a notable variation in size due to sexual dimorphism: females generally weighed about twice as much as males. Like other moa, Euryapteryx curtus carried its head forward rather than upright, allowing it to comfortably feed on low-laying vegetation. Broad-billed moa also tended to be larger further south. 
+The windpipe of the broad-billed moa was elongated and looped through its body, which suggests that its call was deep and resonant, similar to that of the modern cassowary.
+
+== Behaviour and ecology ==
+
+=== Diet ===
+Analysis of broad-billed moa gizzard remains and beak shape suggest that it primarily fed on leaves, fruits, and other herbaceous plants, unlike other moa species such as the giant moa, whose diet was more fibrous.
+
+=== Reproduction ===
+Like other moa species, the broad-billed moa likely had a clutch of one or two eggs per nesting season.
+As of 2006, half of all complete or mostly complete moa eggs in museum collections are likely broad-billed moa specimens. Of the specimens traditionally given the name Euryapteryx gravis, the eggs have an average length of 205 mm (8.1 in) and width of 143 mm (5.6 in), while the group traditionally assigned to the name Euryapteryx curtus had an average length of 122 mm (4.8 in) and width of 94 mm (3.7 in).
+
+== Habitat and distribution ==
+Euryapteryx curtus was one of the most widespread moa species, inhabiting mostly open areas. These moa lived on both the North and the South Islands of New Zealand, and remains have also been recovered from nearby Stewart Island. It inhabited lowland environments like duneland, forest, shrubland, and grassland.','["ostrich skeleton", "emu"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:06:00.675889+00:00','wikidata_extinct');
+INSERT INTO "species" VALUES(1553,'Q40400','Afropithecus turkanensis','Afropithecus','Afropithecus',1,18,1043,3.01870049866624334e+00,1.0,'Afropithecus is a genus of Miocene hominoid with the sole species Afropithecus turkanensis, it was excavated from a small site near Lake Turkana called Kalodirr in northern Kenya in 1986 and named by Richard Leakey and Meave Leakey. The estimated age of Afropithecus is between 16 and 18 million years old, which was determined with radiometric dating techniques and the geological studies conducted by Broschetto and Brown from the University of Utah. In total there are 46 recovered specimens from Kalodirr relating to Afropithecus consisting of cranial, mandible, dentition and post-cranial remains. The type specimen of Afropithecus turkanensis is KNM-WK 16999.
+
+
+== Morphology ==
+Richard Leakey and Meave Leakey first described Afropithecus turkanensis to be a large hominoid which appeared to have relatively thick enamel. Leakey suggested that A. turkanensis shared postcranial features with the species Proconsul nyanzae, which is the best-known Miocene genus with literally hundreds of fossils having been found representing almost all skeletal elements, and sharing cranial features with Aegyptopithecus zeuxis and Heliopithecus which had two weathered molars that indicated a general distinction from known large early catarrhines, and later concluded that A. turkanenensis was a primitive, arboreal quadruped similar to P. nyanzae, and that A. turkanensis had primitive facial morphology and derived dental characteristics that would suggest a diet of hard fruits. Leakey also synonymised Heliopithecus with Afropithecus.
+
+
+=== Cranial morphology ===
+The type specimen, KNM-WT 16999 is composed of a long distinct snout, the facial skeleton, frontal, much of the coronal structure, most of the sphenoid, and relatively unworn adult dentition; the right orbit (virtually complete), the right zygomatic, the pterygoid, most of the sphenoid and lesser wings, the maxilla and premaxilla, and adult dentition with procumbent incisors. The surface on the right side maxilla and premaxilla along with the enamel on the right molars has been lost over time and has been replaced with calcite crystals, which only provide the general shape and not the details.
+From dentition it is known that the palate, which is almost completely calcified, of A. turkanensis is shallow, long and narrow with tooth rows that converge posteriorly, and it is probable the tooth rows were originally nearly parallel. A. turkanensis had a 6.5 mm diastema between its very procumbent second incisor (KNM-WT 16999 had large, broad incisors) and the canine.
+The thickness of the enamel on the molars is often reported when fossils are being recorded and used to make comparisons across taxa. The thickness is referred to either as "thin" or "thick" and is commonly assessed as a linear measurement of the enamel on worn or naturally fractured teeth. From enamel testing it has been suggested that A. turkanensis is the oldest-known thick-enamelled hominoid, which is what would distinguish it from Kenyapithecus.
+
+
+=== Post-cranial morphology ===
+Post cranial remains such as KNM-WK 16901, includes an associated right fibula (lacking the proximal portion, and is approximately the same size as Pan troglodytes; 184 mm), a right proximal third metatarsal, a right fourth metatarsal lacking the head, and an incomplete first metatarsal head.
+Other post-cranial remains include: KNM-WK 17016P a large right ulna, and foot or hand bones: KNM-WK 17008, KNM-WK 18395.
+
+
+== Feeding ==
+Morphological analysis of the teeth and palate of Afropithecus suggests that it utilized a sclerocarpic foraging diet similar to members of Pitheciidae, in contrast to that of Morotopithecus.
+
+
+== See also ==
+
+
+== References ==
+
+Patel BA, Grossman A (November 2006). "Dental metric comparisons of Morotopithecus and Afropithecus: implications for the validity of the genus Morotopithecus". J. Hum. Evol. 51 (5): 506–12. Bibcode:2006JHumE..51..506P. doi:10.1016/j.jhevol.2006.07.002. PMID 16914180.
+
+
+== External links ==
+
+Planet of the Apes | Primates','["chimpanzee", "museum skeleton", "fossil"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:06:00.969203+00:00','wikidata_extinct');
+INSERT INTO "species" VALUES(1554,'Q4920467','Chitala lopis','Giant Featherback','Chitala lopis',1,18,1703,3.23146959043068138e+00,1.0,'Chitala lopis, also known as the belida or giant featherback, is a  species of freshwater fish, endemic to the islands of Java and Sumatra in Indonesia. It inhabits lowland river mainstreams and tributaries with rocky and sunken wood bottoms, as well as forest-covered streams. It feeds on smaller fishes, insects and vertebrates, mostly at night.  The species was declared to be extinct on 2020 and hasn''t been updated since, but rediscovered at the type locality in 2023.
+
+
+== References ==','["redbelly catfish", "museum skeleton"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:06:01.266805+00:00','wikidata_extinct');
+INSERT INTO "species" VALUES(1555,'Q634119','Nqwebasaurus thwazi','Nqwebasaurus','Nqwebasaurus',1,18,2242,3.35082927358296789e+00,1.0,'Nqwebasaurus is a probable ornithomimosaurian theropod from the Early Cretaceous of South Africa. The genus contains a single species, Nqwebasaurus thwazi, representing the oldest known coelurosaur in Africa and the evidence for basal coelurosaurian dinosaurs inhabiting Gondwana since the earliest Cretaceous period.
+
+
+== History of discovery ==
+The type specimen of Nqwebasaurus was discovered from the Kirkwood Formation of the Uitenhage Group by William J. de Klerk of the Albany Museum and Callum Ross of the Stony Brook University in July 1996 during a joint expedition. The fossil is remarkably complete and is considered an extremely rare find as no coelurosaur fossils had previously been found in Africa at this time. It has an unofficial nickname "Kirky", since it was found in the Kirkwood Formation.
+The name Nqwebasaurus is derived from the Xhosa word Nqweba which is the local name for the Kirkwood district, and thwazi is ancient Xhosa for "fast runner".
+
+
+== Description ==
+
+Nqwebasaurus is considered to have been a small to medium-sized coelurosaur. The type specimen is approximately 30 cm (1 ft) high and is estimated to have been 90 cm (3 ft) long, although its complete length is not known due to the caudal vertebrae of the type specimen being incomplete. Gregory S. Paul estimated its adult size at 1 m (3.3 ft) in length and 1 kg (2.2 lb) in body mass. In addition the type specimen is thought to be a late juvenile, although with the type specimen being the only fossil representing its species it is currently not possible to compare the fossil with another member of its species.
+Nqwebasaurus has a long, three-fingered hand which includes a partially opposable thumb with a recurved claw. The claws on its hands differ in shape where the claws of the first and second digits are recurved and the third claw is not. This trait is unusual in theropod dinosaurs, however, it has been observed in some ornithomimosaurs such as Struthiomimus. Nqwebasaurus also lacks serrations on its maxillary teeth, has a reduced dentition, and contains gastroliths in its abdominal cavity, which is unusual for carnivorous theropod dinosaurs, as gastroliths are more commonly found in herbivorous vertebrates and modern ostriches.
+
+
+== Classification ==
+The most recent phylogenetic analyses that include Nqwebasaurus recovered it in the position as the basalmost member of Ornithomimosauria. However, many older studies have recovered different positions for the taxon amongst Coelurosauria, ranging from a basal member of the group, a compsognathid, or an alvarezsaurid. In combination with the rather divergent anatomy of Nqwebasaurus in comparison to other ornithomimosaurs, it is potentially uncertain what the taxon''s phylogenetic affinities may be. Some later studies have uncritically supported the ornithomimosaurian affinities of Nqwebasaurus.
+The cladogram below follows an analysis by Yuong-Nam Lee, Rinchen Barsbold, Philip J. Currie, Yoshitsugu Kobayashi, Hang-Jae Lee, Pascal Godefroit, François Escuillié & Tsogtbaatar Chinzorig. The analysis was published in 2014, and displays the current phylogenetic position of Nqwebasaurus.
+
+
+== See also ==
+Timeline of ornithomimosaur research
+
+
+== References ==','["coelurosaur skeleton", "Gondwana dinosaur fossil"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:06:01.562151+00:00','wikidata_extinct');
+INSERT INTO "species" VALUES(1556,'Q7092026','Ochopristis','Onchopristis','Onchopristis',1,18,3683,3.56631962152481118e+00,1.0,'Onchopristis is an extinct genus of sclerorhynchoid, or sawskate, from the Cretaceous of North Africa, Europe, North America, and potentially South America. The genus contains two valid species, O. numida and O. dunklei, though some researchers argue that both may be considered a single taxon with variation in morphology caused by a wide geographical range. Specimens of Onchopristis have been discovered in coastal and fluvial deposits dated from the Barremian to the Cenomanian ages (~125-94 mya), making this genus one of the oldest known sclerorhynchoids.
+
+== Description ==
+Specimens of O. numida, IPUW 353500 and IGR 2818, suggest a length estimate of 2.94–4.25 m (9.6–13.9 ft) and 2.21–3.15 m (7.3–10.3 ft), respectively; such individuals would have weighed 70–150 kg (150–330 lb). Isolated rostral denticles are the most common fossils of Onchopristis, but rostra, chondrocrania, jaws, oral teeth, vertebrae, and dermal denticles have also been found.
+
+=== Predation ===
+Specimens of Onchopristis have been associated with the jaws of Spinosaurus in North Africa, indicating that Spinosaurus would have preyed upon Onchopristis based on direct evidence of piscivory. An isolated fish vertebra, tentatively referred to Onchopristis, has been associated with the tooth alveolus of a possible specimen of Spinosaurus (MSNM V 4047). Similarly, the dentary fragment of Spinosaurus aegyptiacus (MPDM 31) is associated with the rostral denticle of Onchopristis. Additionally, the teeth of Spinosaurus and rostral denticles of Onchopristis form a bone bed at one locality in the Kem Kem beds of Morocco (Errachidia Province).','["shark skeleton", "fossil skeleton"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:06:01.849032+00:00','wikidata_extinct');
+INSERT INTO "species" VALUES(1557,'Q731684','Pseudobulweria rupinarum','Saint Helena petrel','Saint Helena petrel',1,18,426,2.63042787502502406e+00,1.0,'The Saint Helena petrel (Pterodroma rupinarum), also known as the Saint Helena gadfly petrel or large Saint Helena petrel, is an extinct species of seabird in the family Procellariidae.  It was endemic to the island of Saint Helena in the South Atlantic Ocean.  It most likely became extinct after overpredation by people, soon after the island''s discovery in 1502. DNA results place it within the group of Atlantic Pterodroma species.
+
+
+== External links ==
+BirdLife species factsheet
+Pterodroma rupinarum
+DNA analysis','["common diving-petrel", "Saint Helena petrel skeleton"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:06:02.148973+00:00','wikidata_extinct');
+INSERT INTO "species" VALUES(1558,'Q1080909','Amazona martinicana','Martinique amazon','Martinique amazon',1,17,776,2.89042101880091406e+00,1.0,'The Martinique amazon (Amazona martinicana) is a hypothetical extinct species of Caribbean parrot in the family Psittacidae. It is not known from any material remains, but was said to be similar to the red-necked amazon (A. arausiaca) from Dominica, the next major island to the north of Martinique. Natives are known to have traded extensively in parrots between the Antilles, and it seems that the Martinique population was in some way related to or even descended from A. arausiaca.
+
+
+== Description ==
+Jean-Baptiste Labat described them as follows in 1742:
+
+Those of Dominica have some red feathers on the wings, under the throat, and in the tail; all the rest is green (Amazona bouqueti, w.r.). Those of Martinique have the same plumage as the last mentioned, but the top of the head is slate colour with a small amount of red.
+Assuming it was a genuine and distinct taxon, it was endemic to Martinique and became extinct due to habitat loss as Martinique was cleared for agriculture. It has not been recorded since 1722.
+The Guadeloupe amazon ("A. violacea"), a similarly speculative "species", was said to inhabit the island of Guadeloupe. It is sometimes considered to be the same as  "A. martinicana". However, it is more widely held to be related or identical to the imperial amazon (A. imperialis), the second Amazona species of Dominica.
+
+
+== References ==
+
+ Media related to Amazona martinicana at Wikimedia Commons','["red-necked amazon", "Dominica Amazon", "caribbean parrot"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:06:02.441797+00:00','wikidata_extinct');
+INSERT INTO "species" VALUES(1559,'Q134063','Gondwanatitan','Gondwanatitan ("giant from Gondwana")','Gondwanatitan',1,17,987,2.99475694458762831e+00,1.0,'Gondwanatitan (meaning "giant from Gondwana") was a titanosaurian sauropod dinosaur. Gondwanatitan was found in Brazil, at the time part of the southern supercontinent Gondwana, in the late Cretaceous Period (70 mya). Like some other sauropods, Gondwanatitan was tall and ate tough shoots and leaves from the tops of trees. Its closest relative was Aeolosaurus. The type species is Gondwanatitan faustoi, formally described by Kellner and de Azevedo in 1999.
+
+
+== Etymology ==
+Gondwanatitan means "Gondwana Titan", and is named after Gondwana, the supercontinent that the genus'' South American range was once part of, and the Titans of classical Greek mythology. The type and only named species, G. faustoi, is a patronym honoring Dr. Fausto L. de Souza Cunha, a former curator at the Museu Nacional/UFRJ who led the excavation of the type specimen.
+
+
+== Description ==
+Gondwanatitan was a fairly small sauropod, only 7 meters (23 ft) long and weighing about 1 tonne (1.1 short tons). It had relatively gracile limb bones. The middle caudal vertebrae are distinctively "heart-shaped", which allows isolated caudal vertebrae to be easily distinguished from those of Aeolosaurus.
+The vertebrae from the middle part of its tail had elongated centra. Gondwanatitan had vertebral lateral fossae that resembled shallow depressions. Fossae that similarly resemble shallow depressions are known from Saltasaurus, Alamosaurus, Malawisaurus, and Aeolosaurus. 
+Its middle tail vertebrae''s neural spines are angled anteriorly when the vertebrae are aligned. These vertebrae resemble those of Cedarosaurus, Venenosaurus, and Aeolosaurus.
+
+
+== Classification ==
+Gondwanatitan is a member of the clade Aeolosauridae. It is closely related to the genera Pitekunsaurus, Aeolosaurus, and Overosaurus.
+
+
+== Provenance ==
+The type specimen of Gondwanatitan faustoi was found in strata of the Adamantina Formation. Other material assigned to the genus has been found in the Cambabe Formation.
+
+
+== History ==
+The type specimen of Gondwanatitan faustoi was discovered in 1983 on the farm of Yoshitoshi Myzobuchi in São Paulo, Brazil. The specimen was excavated between 1984 and 1986, but preparation work on the specimen did not begin in earnest until 1997. It was finally described as a new genus and species in 1999. In 2001, G. faustoi was briefly transferred to the genus Aeolosaurus, making Gondwanatitan a junior synonym of that genus, but it has since been widely regarded as separate. Some elements of the holotype were lost in the National Museum of Brazil fire on 2 September 2018, but several elements survived the fire and were recovered.
+
+
+== References ==
+
+
+== External links ==
+Gondwanatitan site (in French)
+Gondwanatitan  in the Paleobiology Database','["sauropod skeleton", "fossil museum exhibit"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:06:02.741777+00:00','wikidata_extinct');
 INSERT INTO "species" VALUES(156,'Q26106','Perdix perdix','Grey partridge','Grey partridge',0,93,10234,4.01008784699852416e+00,1.0,'The grey partridge (Perdix perdix) is a bird in the pheasant family Phasianidae of the order Galliformes, gallinaceous birds. The scientific name is the Latin for "partridge".
 
 
@@ -9578,6 +10626,11 @@ Game & Wildlife Conservation Trust - Grey Partridge
 Gray Partridge Species Account – Cornell Lab of Ornithology
 Ageing and sexing (PDF; 2.6 MB) by Javier Blasco-Zumeta & Gerd-Michael Heinze
 Feathers of Grey partridge (Perdix perdix) Archived 2018-03-27 at the Wayback Machine','["grey partridge", "partridge", "pheasant"]',NULL,'done',1,'active',NULL,0,NULL,'2026-11-01T18:01:14.335016+00:00','wikidata_living');
+INSERT INTO "species" VALUES(1560,'Q134395','Magnirostris','Bagaceratops','Magnirostris',1,17,103,2.01703333929878025e+00,1.0,'Bagaceratops (meaning "small-horned face") is a genus of small protoceratopsid dinosaurs that lived in Asia during the Late Cretaceous, around 72 to 71 million years ago. Bagaceratops remains have been reported from the Barun Goyot Formation and Bayan Mandahu Formation. One specimen may argue the possible presence of Bagaceratops in the Djadochta Formation.
+Bagaceratops was among the smallest ceratopsians, growing up to 1–1.5 m (3.3–4.9 ft) in length, with a weight about 22.7–45 kg (50–99 lb). Although emerging late in the reign of the dinosaurs, Bagaceratops had a fairly primitive anatomy—when compared to the much derived ceratopsids—and kept the small body size that characterized early ceratopsians. Unlike its close relative, Protoceratops, Bagaceratops lacked premaxillary teeth (cylindrical, blunt teeth near the tip of the upper jaw).
+
+== Description ==
+Bagaceratops was a small-sized protoceratopsid, reaching adult dimensions of about 1–1.5 m (3.3–4.9 ft) in length and 22.7–45 kg (50–99 lb) in body mass based on Maginostris. It had a smaller frill, about ten grinding teeth per jaw, and more triangular skull than its close relative, Protoceratops. Although both Bagaceratops and Protoceratops were very similar (mostly in the postcranial skeleton), the former had a much derived (advanced) skull morphology. Bagaceratops lacked primitive premaxillary teeth, had paired (fused) nasal bones, and an oval-shaped fenestra (hole) was developed in the maxilla—otherwise known as accessory antorbital fenestra.','["ceratopsian skeleton", "dinosaur museum"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:06:03.028129+00:00','wikidata_extinct');
 INSERT INTO "species" VALUES(157,'Q33504','Neophron percnopterus','Egyptian vulture','Egyptian vulture',0,93,18756,4.27316337841234528e+00,1.0,'The Egyptian vulture (Neophron percnopterus), also called the white scavenger vulture or pharaoh''s chicken, is a small, Old World vulture in the monotypic genus Neophron. It is widely distributed from the Iberian Peninsula and North Africa to West Asia and India. The contrasting underwing pattern and wedge-shaped tail make it distinctive in flight, as it soars in thermals during the warmer parts of the day. Egyptian vultures feed mainly on carrion, but are opportunistic and also prey on small mammals, birds, and reptiles. They also feed on the eggs of other birds, breaking larger ones by tossing a large pebble onto them.
 The use of tools is rare in birds and apart from the use of a pebble as a hammer, Egyptian vultures also use twigs to roll up wool for use in their nest. Egyptian vultures that breed in the temperate regions migrate south in winter, while tropical populations are relativ
 
@@ -28202,26 +29255,220 @@ INSERT INTO "species_groups" VALUES(150,2);
 INSERT INTO "species_groups" VALUES(1500,12);
 INSERT INTO "species_groups" VALUES(1500,15);
 INSERT INTO "species_groups" VALUES(1500,18);
+INSERT INTO "species_groups" VALUES(1501,14);
+INSERT INTO "species_groups" VALUES(1501,15);
+INSERT INTO "species_groups" VALUES(1501,16);
+INSERT INTO "species_groups" VALUES(1501,17);
+INSERT INTO "species_groups" VALUES(1501,2);
+INSERT INTO "species_groups" VALUES(1502,15);
+INSERT INTO "species_groups" VALUES(1502,17);
+INSERT INTO "species_groups" VALUES(1502,2);
+INSERT INTO "species_groups" VALUES(1503,15);
+INSERT INTO "species_groups" VALUES(1503,17);
+INSERT INTO "species_groups" VALUES(1503,2);
+INSERT INTO "species_groups" VALUES(1504,1);
+INSERT INTO "species_groups" VALUES(1504,15);
+INSERT INTO "species_groups" VALUES(1504,17);
+INSERT INTO "species_groups" VALUES(1505,1);
+INSERT INTO "species_groups" VALUES(1505,14);
+INSERT INTO "species_groups" VALUES(1505,17);
+INSERT INTO "species_groups" VALUES(1506,16);
+INSERT INTO "species_groups" VALUES(1506,17);
+INSERT INTO "species_groups" VALUES(1506,6);
+INSERT INTO "species_groups" VALUES(1507,1);
+INSERT INTO "species_groups" VALUES(1507,15);
+INSERT INTO "species_groups" VALUES(1507,17);
+INSERT INTO "species_groups" VALUES(1508,1);
+INSERT INTO "species_groups" VALUES(1508,15);
+INSERT INTO "species_groups" VALUES(1508,17);
+INSERT INTO "species_groups" VALUES(1509,14);
+INSERT INTO "species_groups" VALUES(1509,16);
+INSERT INTO "species_groups" VALUES(1509,17);
+INSERT INTO "species_groups" VALUES(1509,2);
 INSERT INTO "species_groups" VALUES(151,1);
 INSERT INTO "species_groups" VALUES(151,15);
 INSERT INTO "species_groups" VALUES(151,17);
+INSERT INTO "species_groups" VALUES(1510,15);
+INSERT INTO "species_groups" VALUES(1510,17);
+INSERT INTO "species_groups" VALUES(1510,2);
+INSERT INTO "species_groups" VALUES(1511,1);
+INSERT INTO "species_groups" VALUES(1511,15);
+INSERT INTO "species_groups" VALUES(1511,17);
+INSERT INTO "species_groups" VALUES(1512,14);
+INSERT INTO "species_groups" VALUES(1512,17);
+INSERT INTO "species_groups" VALUES(1512,5);
+INSERT INTO "species_groups" VALUES(1513,1);
+INSERT INTO "species_groups" VALUES(1513,15);
+INSERT INTO "species_groups" VALUES(1513,17);
+INSERT INTO "species_groups" VALUES(1514,1);
+INSERT INTO "species_groups" VALUES(1514,15);
+INSERT INTO "species_groups" VALUES(1514,17);
+INSERT INTO "species_groups" VALUES(1515,1);
+INSERT INTO "species_groups" VALUES(1515,15);
+INSERT INTO "species_groups" VALUES(1515,17);
+INSERT INTO "species_groups" VALUES(1516,15);
+INSERT INTO "species_groups" VALUES(1516,17);
+INSERT INTO "species_groups" VALUES(1516,2);
+INSERT INTO "species_groups" VALUES(1517,14);
+INSERT INTO "species_groups" VALUES(1517,16);
+INSERT INTO "species_groups" VALUES(1517,17);
+INSERT INTO "species_groups" VALUES(1517,2);
+INSERT INTO "species_groups" VALUES(1518,1);
+INSERT INTO "species_groups" VALUES(1518,14);
+INSERT INTO "species_groups" VALUES(1518,17);
+INSERT INTO "species_groups" VALUES(1519,1);
+INSERT INTO "species_groups" VALUES(1519,15);
+INSERT INTO "species_groups" VALUES(1519,17);
 INSERT INTO "species_groups" VALUES(152,14);
 INSERT INTO "species_groups" VALUES(152,17);
 INSERT INTO "species_groups" VALUES(152,5);
+INSERT INTO "species_groups" VALUES(1520,14);
+INSERT INTO "species_groups" VALUES(1520,17);
+INSERT INTO "species_groups" VALUES(1520,5);
+INSERT INTO "species_groups" VALUES(1521,14);
+INSERT INTO "species_groups" VALUES(1521,17);
+INSERT INTO "species_groups" VALUES(1521,2);
+INSERT INTO "species_groups" VALUES(1522,1);
+INSERT INTO "species_groups" VALUES(1522,15);
+INSERT INTO "species_groups" VALUES(1522,17);
+INSERT INTO "species_groups" VALUES(1523,16);
+INSERT INTO "species_groups" VALUES(1523,17);
+INSERT INTO "species_groups" VALUES(1523,2);
+INSERT INTO "species_groups" VALUES(1524,14);
+INSERT INTO "species_groups" VALUES(1524,15);
+INSERT INTO "species_groups" VALUES(1524,17);
+INSERT INTO "species_groups" VALUES(1524,2);
+INSERT INTO "species_groups" VALUES(1525,14);
+INSERT INTO "species_groups" VALUES(1525,17);
+INSERT INTO "species_groups" VALUES(1525,5);
+INSERT INTO "species_groups" VALUES(1526,14);
+INSERT INTO "species_groups" VALUES(1526,17);
+INSERT INTO "species_groups" VALUES(1526,2);
+INSERT INTO "species_groups" VALUES(1527,14);
+INSERT INTO "species_groups" VALUES(1527,15);
+INSERT INTO "species_groups" VALUES(1527,17);
+INSERT INTO "species_groups" VALUES(1527,2);
+INSERT INTO "species_groups" VALUES(1528,15);
+INSERT INTO "species_groups" VALUES(1528,17);
+INSERT INTO "species_groups" VALUES(1528,3);
+INSERT INTO "species_groups" VALUES(1529,14);
+INSERT INTO "species_groups" VALUES(1529,17);
+INSERT INTO "species_groups" VALUES(1529,2);
 INSERT INTO "species_groups" VALUES(153,14);
 INSERT INTO "species_groups" VALUES(153,16);
 INSERT INTO "species_groups" VALUES(153,17);
 INSERT INTO "species_groups" VALUES(153,2);
+INSERT INTO "species_groups" VALUES(1530,14);
+INSERT INTO "species_groups" VALUES(1530,16);
+INSERT INTO "species_groups" VALUES(1530,17);
+INSERT INTO "species_groups" VALUES(1530,2);
+INSERT INTO "species_groups" VALUES(1531,1);
+INSERT INTO "species_groups" VALUES(1531,15);
+INSERT INTO "species_groups" VALUES(1531,17);
+INSERT INTO "species_groups" VALUES(1532,15);
+INSERT INTO "species_groups" VALUES(1532,16);
+INSERT INTO "species_groups" VALUES(1532,17);
+INSERT INTO "species_groups" VALUES(1532,2);
+INSERT INTO "species_groups" VALUES(1533,15);
+INSERT INTO "species_groups" VALUES(1533,17);
+INSERT INTO "species_groups" VALUES(1533,2);
+INSERT INTO "species_groups" VALUES(1534,14);
+INSERT INTO "species_groups" VALUES(1534,16);
+INSERT INTO "species_groups" VALUES(1534,17);
+INSERT INTO "species_groups" VALUES(1534,2);
+INSERT INTO "species_groups" VALUES(1535,1);
+INSERT INTO "species_groups" VALUES(1535,15);
+INSERT INTO "species_groups" VALUES(1535,17);
+INSERT INTO "species_groups" VALUES(1536,1);
+INSERT INTO "species_groups" VALUES(1536,15);
+INSERT INTO "species_groups" VALUES(1536,17);
+INSERT INTO "species_groups" VALUES(1537,15);
+INSERT INTO "species_groups" VALUES(1537,16);
+INSERT INTO "species_groups" VALUES(1537,17);
+INSERT INTO "species_groups" VALUES(1537,2);
+INSERT INTO "species_groups" VALUES(1538,15);
+INSERT INTO "species_groups" VALUES(1538,16);
+INSERT INTO "species_groups" VALUES(1538,17);
+INSERT INTO "species_groups" VALUES(1538,2);
+INSERT INTO "species_groups" VALUES(1539,14);
+INSERT INTO "species_groups" VALUES(1539,17);
+INSERT INTO "species_groups" VALUES(1539,5);
 INSERT INTO "species_groups" VALUES(154,14);
 INSERT INTO "species_groups" VALUES(154,16);
 INSERT INTO "species_groups" VALUES(154,17);
 INSERT INTO "species_groups" VALUES(154,2);
+INSERT INTO "species_groups" VALUES(1540,15);
+INSERT INTO "species_groups" VALUES(1540,17);
+INSERT INTO "species_groups" VALUES(1540,2);
+INSERT INTO "species_groups" VALUES(1541,1);
+INSERT INTO "species_groups" VALUES(1541,15);
+INSERT INTO "species_groups" VALUES(1541,17);
+INSERT INTO "species_groups" VALUES(1542,15);
+INSERT INTO "species_groups" VALUES(1542,17);
+INSERT INTO "species_groups" VALUES(1542,3);
+INSERT INTO "species_groups" VALUES(1543,1);
+INSERT INTO "species_groups" VALUES(1543,15);
+INSERT INTO "species_groups" VALUES(1543,17);
+INSERT INTO "species_groups" VALUES(1544,15);
+INSERT INTO "species_groups" VALUES(1544,17);
+INSERT INTO "species_groups" VALUES(1544,2);
+INSERT INTO "species_groups" VALUES(1545,14);
+INSERT INTO "species_groups" VALUES(1545,15);
+INSERT INTO "species_groups" VALUES(1545,16);
+INSERT INTO "species_groups" VALUES(1545,17);
+INSERT INTO "species_groups" VALUES(1545,2);
+INSERT INTO "species_groups" VALUES(1546,14);
+INSERT INTO "species_groups" VALUES(1546,17);
+INSERT INTO "species_groups" VALUES(1546,5);
+INSERT INTO "species_groups" VALUES(1547,15);
+INSERT INTO "species_groups" VALUES(1547,17);
+INSERT INTO "species_groups" VALUES(1547,2);
+INSERT INTO "species_groups" VALUES(1548,14);
+INSERT INTO "species_groups" VALUES(1548,17);
+INSERT INTO "species_groups" VALUES(1548,5);
+INSERT INTO "species_groups" VALUES(1549,1);
+INSERT INTO "species_groups" VALUES(1549,15);
+INSERT INTO "species_groups" VALUES(1549,18);
 INSERT INTO "species_groups" VALUES(155,1);
 INSERT INTO "species_groups" VALUES(155,15);
 INSERT INTO "species_groups" VALUES(155,17);
+INSERT INTO "species_groups" VALUES(1550,12);
+INSERT INTO "species_groups" VALUES(1550,15);
+INSERT INTO "species_groups" VALUES(1550,18);
+INSERT INTO "species_groups" VALUES(1551,1);
+INSERT INTO "species_groups" VALUES(1551,15);
+INSERT INTO "species_groups" VALUES(1551,18);
+INSERT INTO "species_groups" VALUES(1552,15);
+INSERT INTO "species_groups" VALUES(1552,18);
+INSERT INTO "species_groups" VALUES(1552,2);
+INSERT INTO "species_groups" VALUES(1553,1);
+INSERT INTO "species_groups" VALUES(1553,15);
+INSERT INTO "species_groups" VALUES(1553,18);
+INSERT INTO "species_groups" VALUES(1554,14);
+INSERT INTO "species_groups" VALUES(1554,18);
+INSERT INTO "species_groups" VALUES(1554,5);
+INSERT INTO "species_groups" VALUES(1555,12);
+INSERT INTO "species_groups" VALUES(1555,15);
+INSERT INTO "species_groups" VALUES(1555,18);
+INSERT INTO "species_groups" VALUES(1556,14);
+INSERT INTO "species_groups" VALUES(1556,18);
+INSERT INTO "species_groups" VALUES(1556,5);
+INSERT INTO "species_groups" VALUES(1557,16);
+INSERT INTO "species_groups" VALUES(1557,18);
+INSERT INTO "species_groups" VALUES(1557,2);
+INSERT INTO "species_groups" VALUES(1558,15);
+INSERT INTO "species_groups" VALUES(1558,16);
+INSERT INTO "species_groups" VALUES(1558,18);
+INSERT INTO "species_groups" VALUES(1558,2);
+INSERT INTO "species_groups" VALUES(1559,12);
+INSERT INTO "species_groups" VALUES(1559,15);
+INSERT INTO "species_groups" VALUES(1559,18);
 INSERT INTO "species_groups" VALUES(156,15);
 INSERT INTO "species_groups" VALUES(156,17);
 INSERT INTO "species_groups" VALUES(156,2);
+INSERT INTO "species_groups" VALUES(1560,12);
+INSERT INTO "species_groups" VALUES(1560,15);
+INSERT INTO "species_groups" VALUES(1560,18);
 INSERT INTO "species_groups" VALUES(157,15);
 INSERT INTO "species_groups" VALUES(157,16);
 INSERT INTO "species_groups" VALUES(157,17);
@@ -31524,5 +32771,5 @@ INSERT INTO "topics" VALUES(98,NULL,NULL,'How Gharial''s Needle‑Sharp Snout Sl
 INSERT INTO "topics" VALUES(99,NULL,NULL,'Cheetah''s Secret Sprint Boost: How It Hits 70 MPH','cheetah s secret sprint boost how it hits 70 mph','published',0,1,NULL,'2026-10-18T18:16:00.393218+00:00','2026-10-18T18:16:00.393218+00:00');
 INSERT INTO "sqlite_sequence" VALUES('facts',37);
 INSERT INTO "sqlite_sequence" VALUES('groups',18);
-INSERT INTO "sqlite_sequence" VALUES('species',1500);
+INSERT INTO "sqlite_sequence" VALUES('species',1560);
 INSERT INTO "sqlite_sequence" VALUES('topics',168);
