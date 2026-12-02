@@ -6171,7 +6171,7 @@ In France, one of the desperate measures of grape growers was to bury a live toa
 
 === Response ===
 
-By the end of the 19th century, hybridization became a popular avenue of research for stopping phylloxera.  Hybridization is the breeding of V. vinifera with resistant species. Most native American grapes are naturally phyllox','["grape phylloxera", "grapevine", "root galls"]',NULL,'done',1,'active',NULL,0,NULL,'2026-11-29T01:14:09.049232+00:00','wikidata_living');
+By the end of the 19th century, hybridization became a popular avenue of research for stopping phylloxera.  Hybridization is the breeding of V. vinifera with resistant species. Most native American grapes are naturally phyllox','["grape phylloxera", "grapevine", "root galls"]',NULL,'done',1,'active',NULL,1,'2026-12-02T05:42:05.285130+00:00','2026-11-29T01:14:09.049232+00:00','wikidata_living');
 INSERT INTO "species" VALUES(1327,'Q381760','Desmana moschata','Russian desman','Russian desman',0,49,5193,3.71550194529328381e+00,1.0,'The Russian desman (Desmana moschata; Russian: выхухоль vykhukhol'') is a small semiaquatic mammal that inhabits the Volga, Don and Ural River basins in Russia. Some authorities, citing old Soviet sources, claim the animal can be found in Eastern Ukraine and Northern Kazakhstan, but, as of 2020, the accuracy of such claims is disputed. It constructs burrows into the banks of ponds and slow-moving streams, but prefers small, overgrown ponds with abundance of insects, crayfish and amphibians. The Russian desman often lives in small groups of two to five animals, that are usually not related, and appears to have a complex (but largely unstudied) communication and social system.
 
 
@@ -31346,6 +31346,7 @@ INSERT INTO "facts" VALUES(32,765,'Brant chicks are able to walk, swim, and feed
 INSERT INTO "facts" VALUES(33,1245,'In life Homarus gammarus is blue, but it turns bright red only when cooked.','color change when cooked','2026-11-30T08:57:09.283334+00:00');
 INSERT INTO "facts" VALUES(34,1121,'The Portuguese man o'' war is a colonial organism composed of many genetically identical zooids that function like organs.','colonial genetically identical zooids','2026-11-30T14:15:16.905148+00:00');
 INSERT INTO "facts" VALUES(35,184,'The ocelot is an efficient climber, leaper and swimmer, allowing it to navigate trees, jump across gaps and cross water bodies.','climbing leaping swimming','2026-12-02T00:13:32.174243+00:00');
+INSERT INTO "facts" VALUES(36,1326,'The leaf‑forming fundatrix injects saliva into a leaf to create a gall where it lays eggs parthenogenetically.','fundatrix creates leaf gall','2026-12-02T05:42:05.285130+00:00');
 INSERT INTO "facts" VALUES(4,173,'During heavy rains from March to June, golden toads bred explosively, with males clasping any nearby individual before identifying its sex.','explosive rain breeding','2026-11-11T07:02:51.754409+00:00');
 INSERT INTO "facts" VALUES(5,104,'A male nightingale’s song can include an average of 190 distinct song types, with a maximum of about 250.','average song types count','2026-11-11T18:02:02.418491+00:00');
 INSERT INTO "facts" VALUES(6,314,'Gharials swallow stones weighing up to 4.5 kg, likely to aid digestion or regulate buoyancy.','gastroliths for digestion buoyancy','2026-11-12T07:40:48.263826+00:00');
@@ -31427,6 +31428,7 @@ INSERT INTO "topics" VALUES(163,765,32,'How Brant Goslings Master Survival in On
 INSERT INTO "topics" VALUES(164,1245,33,'Why the Common Lobster Turns Red Only After Cooking','why the common lobster turns red only after cooking','reserved',0,0,'46386007914','2026-11-30T08:57:09.283334+00:00','2026-11-30T08:57:09.283334+00:00');
 INSERT INTO "topics" VALUES(165,1121,34,'Why the Portuguese Man O'' War Is a Living Colony','why the portuguese man o war is a living colony','reserved',0,0,'46436790729','2026-11-30T14:15:16.905148+00:00','2026-11-30T14:15:16.905148+00:00');
 INSERT INTO "topics" VALUES(166,184,35,'How the Ocelot Masters Climbing, Leaping, and Swimming','how the ocelot masters climbing leaping and swimming','reserved',0,0,'46776895916','2026-12-02T00:13:32.174243+00:00','2026-12-02T00:13:32.174243+00:00');
+INSERT INTO "topics" VALUES(167,1326,36,'The Fundatrix That Crafts Leaf Galls for Phylloxera','the fundatrix that crafts leaf galls for phylloxera','reserved',0,0,'46818938796','2026-12-02T05:42:05.285130+00:00','2026-12-02T05:42:05.285130+00:00');
 INSERT INTO "topics" VALUES(17,NULL,NULL,'The bird that flies nonstop for 11 days straight','the bird that flies nonstop for 11 days straight','published',0,1,NULL,'2026-09-22T11:10:24.052387+00:00','2026-09-22T11:10:24.052387+00:00');
 INSERT INTO "topics" VALUES(18,NULL,NULL,'The fish that survives crushing deep-sea pressure','the fish that survives crushing deep sea pressure','published',0,1,NULL,'2026-09-22T16:34:45.830416+00:00','2026-09-22T16:34:45.830416+00:00');
 INSERT INTO "topics" VALUES(19,NULL,NULL,'The anglerfish that lures prey with its own light','the anglerfish that lures prey with its own light','published',0,1,NULL,'2026-09-22T21:02:01.525713+00:00','2026-09-22T21:02:01.525713+00:00');
@@ -31518,7 +31520,7 @@ INSERT INTO "topics" VALUES(96,NULL,NULL,'Glowing Dragonfish: How Its Light Lure
 INSERT INTO "topics" VALUES(97,NULL,NULL,'Mossy Frog''s Toxic Skin: Nature''s Deadliest Defense','mossy frog s toxic skin nature s deadliest defense','published',0,1,NULL,'2026-10-18T09:51:26.748306+00:00','2026-10-18T09:51:26.748306+00:00');
 INSERT INTO "topics" VALUES(98,NULL,NULL,'How Gharial''s Needle‑Sharp Snout Slices Fish Instantly','how gharial s needle sharp snout slices fish instantly','published',0,1,NULL,'2026-10-18T14:07:52.138398+00:00','2026-10-18T14:07:52.138398+00:00');
 INSERT INTO "topics" VALUES(99,NULL,NULL,'Cheetah''s Secret Sprint Boost: How It Hits 70 MPH','cheetah s secret sprint boost how it hits 70 mph','published',0,1,NULL,'2026-10-18T18:16:00.393218+00:00','2026-10-18T18:16:00.393218+00:00');
-INSERT INTO "sqlite_sequence" VALUES('facts',35);
+INSERT INTO "sqlite_sequence" VALUES('facts',36);
 INSERT INTO "sqlite_sequence" VALUES('groups',18);
 INSERT INTO "sqlite_sequence" VALUES('species',1500);
-INSERT INTO "sqlite_sequence" VALUES('topics',166);
+INSERT INTO "sqlite_sequence" VALUES('topics',167);
