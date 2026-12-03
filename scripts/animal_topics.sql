@@ -22542,7 +22542,7 @@ Bongos favour disturbed forest mosaics that provide fresh, low-level, green vege
 === Diet ===
 Like many forest ungulates, bongos are herbivorous browsers and feed on leaves, bushes, vines, bark and pith of rotting trees, grasses/herbs, roots, cereals, and fruits.
 Bongos require salt in their diets and are known to visit natural salt licks regularly. They  also are known to eat burnt wood after a storm, a rich source of salt and minerals. This behavior is believed to be a means of getting salts and minerals into their diets. This behavior has also been reported in the okapi. Another similarity to the okapi, though the bongo is unrelated, is that the bongo has a long, prehensile tongue, which it uses to grasp grasses and leaves.
-Suitable habitats for bongos must have permanent water available. As a large animal, they are restricted to areas with abundant year-round growth of herbs and low shrubs.','["bongo antelope", "mountain bongo"]',NULL,'done',1,'active',NULL,0,NULL,'2026-11-19T01:52:11.504201+00:00','wikidata_living');
+Suitable habitats for bongos must have permanent water available. As a large animal, they are restricted to areas with abundant year-round growth of herbs and low shrubs.','["bongo antelope", "mountain bongo"]',NULL,'done',1,'active',NULL,1,'2026-12-03T02:02:02.422724+00:00','2026-11-19T01:52:11.504201+00:00','wikidata_living');
 INSERT INTO "species" VALUES(746,'Q194031','Carassius carassius','Crucian carp','Crucian carp',0,60,8540,3.93150872186661759e+00,1.0,'The crucian carp (Carassius carassius) is a medium-sized member of the carp family Cyprinidae. It occurs widely in northern European regions. Its name derives from the Low German karusse or karutze, possibly from Medieval Latin coracinus (a kind of river fish).
 
 == Predator defenses ==
@@ -32595,6 +32595,7 @@ INSERT INTO "facts" VALUES(34,1121,'The Portuguese man o'' war is a colonial org
 INSERT INTO "facts" VALUES(35,184,'The ocelot is an efficient climber, leaper and swimmer, allowing it to navigate trees, jump across gaps and cross water bodies.','climbing leaping swimming','2026-12-02T00:13:32.174243+00:00');
 INSERT INTO "facts" VALUES(36,1326,'The leaf‑forming fundatrix injects saliva into a leaf to create a gall where it lays eggs parthenogenetically.','fundatrix creates leaf gall','2026-12-02T05:42:05.285130+00:00');
 INSERT INTO "facts" VALUES(37,1422,'During the rutting season, males compete with each other to gain control of a harem of females.','male harem competition','2026-12-02T08:14:23.433068+00:00');
+INSERT INTO "facts" VALUES(38,745,'Bongos have a long, prehensile tongue they use to grasp grasses and leaves.','prehensile tongue feeding','2026-12-03T02:02:02.422724+00:00');
 INSERT INTO "facts" VALUES(4,173,'During heavy rains from March to June, golden toads bred explosively, with males clasping any nearby individual before identifying its sex.','explosive rain breeding','2026-11-11T07:02:51.754409+00:00');
 INSERT INTO "facts" VALUES(5,104,'A male nightingale’s song can include an average of 190 distinct song types, with a maximum of about 250.','average song types count','2026-11-11T18:02:02.418491+00:00');
 INSERT INTO "facts" VALUES(6,314,'Gharials swallow stones weighing up to 4.5 kg, likely to aid digestion or regulate buoyancy.','gastroliths for digestion buoyancy','2026-11-12T07:40:48.263826+00:00');
@@ -32678,6 +32679,7 @@ INSERT INTO "topics" VALUES(165,1121,34,'Why the Portuguese Man O'' War Is a Liv
 INSERT INTO "topics" VALUES(166,184,35,'How the Ocelot Masters Climbing, Leaping, and Swimming','how the ocelot masters climbing leaping and swimming','reserved',0,0,'46776895916','2026-12-02T00:13:32.174243+00:00','2026-12-02T00:13:32.174243+00:00');
 INSERT INTO "topics" VALUES(167,1326,36,'The Fundatrix That Crafts Leaf Galls for Phylloxera','the fundatrix that crafts leaf galls for phylloxera','reserved',0,0,'46818938796','2026-12-02T05:42:05.285130+00:00','2026-12-02T05:42:05.285130+00:00');
 INSERT INTO "topics" VALUES(168,1422,37,'Why Eld''s Deer Males Battle for Harem Control','why eld s deer males battle for harem control','reserved',0,0,'46839371948','2026-12-02T08:14:23.433068+00:00','2026-12-02T08:14:23.433068+00:00');
+INSERT INTO "topics" VALUES(169,745,38,'The Bongo''s Long Prehensile Tongue for Grabbing Food','the bongo s long prehensile tongue for grabbing food','reserved',0,0,'47016241292','2026-12-03T02:02:02.422724+00:00','2026-12-03T02:02:02.422724+00:00');
 INSERT INTO "topics" VALUES(17,NULL,NULL,'The bird that flies nonstop for 11 days straight','the bird that flies nonstop for 11 days straight','published',0,1,NULL,'2026-09-22T11:10:24.052387+00:00','2026-09-22T11:10:24.052387+00:00');
 INSERT INTO "topics" VALUES(18,NULL,NULL,'The fish that survives crushing deep-sea pressure','the fish that survives crushing deep sea pressure','published',0,1,NULL,'2026-09-22T16:34:45.830416+00:00','2026-09-22T16:34:45.830416+00:00');
 INSERT INTO "topics" VALUES(19,NULL,NULL,'The anglerfish that lures prey with its own light','the anglerfish that lures prey with its own light','published',0,1,NULL,'2026-09-22T21:02:01.525713+00:00','2026-09-22T21:02:01.525713+00:00');
@@ -32769,7 +32771,7 @@ INSERT INTO "topics" VALUES(96,NULL,NULL,'Glowing Dragonfish: How Its Light Lure
 INSERT INTO "topics" VALUES(97,NULL,NULL,'Mossy Frog''s Toxic Skin: Nature''s Deadliest Defense','mossy frog s toxic skin nature s deadliest defense','published',0,1,NULL,'2026-10-18T09:51:26.748306+00:00','2026-10-18T09:51:26.748306+00:00');
 INSERT INTO "topics" VALUES(98,NULL,NULL,'How Gharial''s Needle‑Sharp Snout Slices Fish Instantly','how gharial s needle sharp snout slices fish instantly','published',0,1,NULL,'2026-10-18T14:07:52.138398+00:00','2026-10-18T14:07:52.138398+00:00');
 INSERT INTO "topics" VALUES(99,NULL,NULL,'Cheetah''s Secret Sprint Boost: How It Hits 70 MPH','cheetah s secret sprint boost how it hits 70 mph','published',0,1,NULL,'2026-10-18T18:16:00.393218+00:00','2026-10-18T18:16:00.393218+00:00');
-INSERT INTO "sqlite_sequence" VALUES('facts',37);
+INSERT INTO "sqlite_sequence" VALUES('facts',38);
 INSERT INTO "sqlite_sequence" VALUES('groups',18);
 INSERT INTO "sqlite_sequence" VALUES('species',1560);
-INSERT INTO "sqlite_sequence" VALUES('topics',168);
+INSERT INTO "sqlite_sequence" VALUES('topics',169);
