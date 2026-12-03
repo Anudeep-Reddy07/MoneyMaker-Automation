@@ -10527,7 +10527,7 @@ INSERT INTO "species" VALUES(1557,'Q731684','Pseudobulweria rupinarum','Saint He
 == External links ==
 BirdLife species factsheet
 Pterodroma rupinarum
-DNA analysis','["common diving-petrel", "Saint Helena petrel skeleton"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:06:02.148973+00:00','wikidata_extinct');
+DNA analysis','["common diving-petrel", "Saint Helena petrel skeleton"]',NULL,'done',1,'active',NULL,1,'2026-12-03T10:08:38.268036+00:00','2026-12-02T16:06:02.148973+00:00','wikidata_extinct');
 INSERT INTO "species" VALUES(1558,'Q1080909','Amazona martinicana','Martinique amazon','Martinique amazon',1,17,776,2.89042101880091406e+00,1.0,'The Martinique amazon (Amazona martinicana) is a hypothetical extinct species of Caribbean parrot in the family Psittacidae. It is not known from any material remains, but was said to be similar to the red-necked amazon (A. arausiaca) from Dominica, the next major island to the north of Martinique. Natives are known to have traded extensively in parrots between the Antilles, and it seems that the Martinique population was in some way related to or even descended from A. arausiaca.
 
 
@@ -32598,6 +32598,7 @@ INSERT INTO "facts" VALUES(37,1422,'During the rutting season, males compete wit
 INSERT INTO "facts" VALUES(38,745,'Bongos have a long, prehensile tongue they use to grasp grasses and leaves.','prehensile tongue feeding','2026-12-03T02:02:02.422724+00:00');
 INSERT INTO "facts" VALUES(39,328,'During spawning, a female European perch lays a white ribbon of eggs up to one meter long on aquatic plants or submerged branches.','egg ribbon length','2026-12-03T05:30:50.630365+00:00');
 INSERT INTO "facts" VALUES(4,173,'During heavy rains from March to June, golden toads bred explosively, with males clasping any nearby individual before identifying its sex.','explosive rain breeding','2026-11-11T07:02:51.754409+00:00');
+INSERT INTO "facts" VALUES(40,1557,'The Saint Helena petrel is an extinct species of seabird.','extinct seabird','2026-12-03T10:08:38.268036+00:00');
 INSERT INTO "facts" VALUES(5,104,'A male nightingale’s song can include an average of 190 distinct song types, with a maximum of about 250.','average song types count','2026-11-11T18:02:02.418491+00:00');
 INSERT INTO "facts" VALUES(6,314,'Gharials swallow stones weighing up to 4.5 kg, likely to aid digestion or regulate buoyancy.','gastroliths for digestion buoyancy','2026-11-12T07:40:48.263826+00:00');
 INSERT INTO "facts" VALUES(7,460,'Aye-ayes tap on tree trunks up to eight times per second to locate insect larvae.','rapid tapping detection','2026-11-13T07:12:49.894904+00:00');
@@ -32683,6 +32684,7 @@ INSERT INTO "topics" VALUES(168,1422,37,'Why Eld''s Deer Males Battle for Harem 
 INSERT INTO "topics" VALUES(169,745,38,'The Bongo''s Long Prehensile Tongue for Grabbing Food','the bongo s long prehensile tongue for grabbing food','reserved',0,0,'47016241292','2026-12-03T02:02:02.422724+00:00','2026-12-03T02:02:02.422724+00:00');
 INSERT INTO "topics" VALUES(17,NULL,NULL,'The bird that flies nonstop for 11 days straight','the bird that flies nonstop for 11 days straight','published',0,1,NULL,'2026-09-22T11:10:24.052387+00:00','2026-09-22T11:10:24.052387+00:00');
 INSERT INTO "topics" VALUES(170,328,39,'How European Perch Deposits One-Meter Long Egg Ribbons','how european perch deposits one meter long egg ribbons','reserved',0,0,'47043007380','2026-12-03T05:30:50.630365+00:00','2026-12-03T05:30:50.630365+00:00');
+INSERT INTO "topics" VALUES(171,1557,40,'Why the Saint Helena Petrel Is an Extinct Seabird','why the saint helena petrel is an extinct seabird','reserved',0,0,'47082924144','2026-12-03T10:08:38.268036+00:00','2026-12-03T10:08:38.268036+00:00');
 INSERT INTO "topics" VALUES(18,NULL,NULL,'The fish that survives crushing deep-sea pressure','the fish that survives crushing deep sea pressure','published',0,1,NULL,'2026-09-22T16:34:45.830416+00:00','2026-09-22T16:34:45.830416+00:00');
 INSERT INTO "topics" VALUES(19,NULL,NULL,'The anglerfish that lures prey with its own light','the anglerfish that lures prey with its own light','published',0,1,NULL,'2026-09-22T21:02:01.525713+00:00','2026-09-22T21:02:01.525713+00:00');
 INSERT INTO "topics" VALUES(2,NULL,NULL,'How desert beetles harvest water from thin air','how desert beetles harvest water from thin air','published',0,1,NULL,'2026-09-19T10:32:49.577222+00:00','2026-09-19T10:32:49.577222+00:00');
@@ -32773,7 +32775,7 @@ INSERT INTO "topics" VALUES(96,NULL,NULL,'Glowing Dragonfish: How Its Light Lure
 INSERT INTO "topics" VALUES(97,NULL,NULL,'Mossy Frog''s Toxic Skin: Nature''s Deadliest Defense','mossy frog s toxic skin nature s deadliest defense','published',0,1,NULL,'2026-10-18T09:51:26.748306+00:00','2026-10-18T09:51:26.748306+00:00');
 INSERT INTO "topics" VALUES(98,NULL,NULL,'How Gharial''s Needle‑Sharp Snout Slices Fish Instantly','how gharial s needle sharp snout slices fish instantly','published',0,1,NULL,'2026-10-18T14:07:52.138398+00:00','2026-10-18T14:07:52.138398+00:00');
 INSERT INTO "topics" VALUES(99,NULL,NULL,'Cheetah''s Secret Sprint Boost: How It Hits 70 MPH','cheetah s secret sprint boost how it hits 70 mph','published',0,1,NULL,'2026-10-18T18:16:00.393218+00:00','2026-10-18T18:16:00.393218+00:00');
-INSERT INTO "sqlite_sequence" VALUES('facts',39);
+INSERT INTO "sqlite_sequence" VALUES('facts',40);
 INSERT INTO "sqlite_sequence" VALUES('groups',18);
 INSERT INTO "sqlite_sequence" VALUES('species',1560);
-INSERT INTO "sqlite_sequence" VALUES('topics',170);
+INSERT INTO "sqlite_sequence" VALUES('topics',171);
