@@ -18640,7 +18640,7 @@ The dunlin moves along the coastal mudflat beaches it prefers with a characteris
 
 === Breeding ===
 The nest is a shallow scrape on the ground lined with vegetation, into which typically four eggs are laid and incubated by the male and female parents. Chicks are precocial, but are brooded during early development. They start to fly at approximately three weeks of age. The majority of brood care is provided by the male, as the female deserts the brood and often leaves the breeding area.
-Apparent hybrids between this species and the white-rumped sandpiper as well as with the purple sandpiper have been reported from the Atlantic coasts of North America and Europe, respectively.','["dunlin", "small wader"]',NULL,'done',1,'active',NULL,0,NULL,'2026-11-14T23:53:39.820602+00:00','wikidata_living');
+Apparent hybrids between this species and the white-rumped sandpiper as well as with the purple sandpiper have been reported from the Atlantic coasts of North America and Europe, respectively.','["dunlin", "small wader"]',NULL,'done',1,'active',NULL,1,'2026-12-04T06:16:09.710590+00:00','2026-11-14T23:53:39.820602+00:00','wikidata_living');
 INSERT INTO "species" VALUES(509,'Q26816','Charadrius hiaticula','Common ringed plover','Common ringed plover',0,70,4336,3.63718942214876195e+00,1.0,'The common ringed plover, great ringed plover or ringed plover (Charadrius hiaticula) is a species of bird in the family Charadriidae. It breeds across much of northern Eurasia, as well as Greenland.
 
 == Description ==
@@ -33729,6 +33729,7 @@ INSERT INTO "facts" VALUES(4,173,'During heavy rains from March to June, golden 
 INSERT INTO "facts" VALUES(40,1557,'The Saint Helena petrel is an extinct species of seabird.','extinct seabird','2026-12-03T10:08:38.268036+00:00');
 INSERT INTO "facts" VALUES(41,1492,'Nanosaurus possessed thin, cartilaginous intercostal plates along its ribs.','intercostal rib plates','2026-12-03T12:52:07.776310+00:00');
 INSERT INTO "facts" VALUES(42,1035,'They store large amounts of food in the morning and afternoon to build a fat layer that fuels their long hibernation.','fat layer for hibernation','2026-12-04T04:08:01.158374+00:00');
+INSERT INTO "facts" VALUES(43,508,'When feeding on mudflats, dunlins use a characteristic "sewing machine" action, methodically picking tiny food items.','sewing machine feeding','2026-12-04T06:16:09.710590+00:00');
 INSERT INTO "facts" VALUES(5,104,'A male nightingale’s song can include an average of 190 distinct song types, with a maximum of about 250.','average song types count','2026-11-11T18:02:02.418491+00:00');
 INSERT INTO "facts" VALUES(6,314,'Gharials swallow stones weighing up to 4.5 kg, likely to aid digestion or regulate buoyancy.','gastroliths for digestion buoyancy','2026-11-12T07:40:48.263826+00:00');
 INSERT INTO "facts" VALUES(7,460,'Aye-ayes tap on tree trunks up to eight times per second to locate insect larvae.','rapid tapping detection','2026-11-13T07:12:49.894904+00:00');
@@ -33817,6 +33818,7 @@ INSERT INTO "topics" VALUES(170,328,39,'How European Perch Deposits One-Meter Lo
 INSERT INTO "topics" VALUES(171,1557,40,'Why the Saint Helena Petrel Is an Extinct Seabird','why the saint helena petrel is an extinct seabird','reserved',0,0,'47082924144','2026-12-03T10:08:38.268036+00:00','2026-12-03T10:08:38.268036+00:00');
 INSERT INTO "topics" VALUES(172,1492,41,'Why the Prehistoric Nanosaurus Had Cartilaginous Rib Plates','why the prehistoric nanosaurus had cartilaginous rib plates','reserved',0,0,'47109720008','2026-12-03T12:52:07.776310+00:00','2026-12-03T12:52:07.776310+00:00');
 INSERT INTO "topics" VALUES(173,1035,42,'How Alpine Marmots Pack Fat for Winter Hibernation','how alpine marmots pack fat for winter hibernation','reserved',0,0,'47264161864','2026-12-04T04:08:01.158374+00:00','2026-12-04T04:08:01.158374+00:00');
+INSERT INTO "topics" VALUES(174,508,43,'The Dunlin''s Sewing Machine Feeding Technique','the dunlin s sewing machine feeding technique','reserved',0,0,'47279893628','2026-12-04T06:16:09.710590+00:00','2026-12-04T06:16:09.710590+00:00');
 INSERT INTO "topics" VALUES(18,NULL,NULL,'The fish that survives crushing deep-sea pressure','the fish that survives crushing deep sea pressure','published',0,1,NULL,'2026-09-22T16:34:45.830416+00:00','2026-09-22T16:34:45.830416+00:00');
 INSERT INTO "topics" VALUES(19,NULL,NULL,'The anglerfish that lures prey with its own light','the anglerfish that lures prey with its own light','published',0,1,NULL,'2026-09-22T21:02:01.525713+00:00','2026-09-22T21:02:01.525713+00:00');
 INSERT INTO "topics" VALUES(2,NULL,NULL,'How desert beetles harvest water from thin air','how desert beetles harvest water from thin air','published',0,1,NULL,'2026-09-19T10:32:49.577222+00:00','2026-09-19T10:32:49.577222+00:00');
@@ -33907,7 +33909,7 @@ INSERT INTO "topics" VALUES(96,NULL,NULL,'Glowing Dragonfish: How Its Light Lure
 INSERT INTO "topics" VALUES(97,NULL,NULL,'Mossy Frog''s Toxic Skin: Nature''s Deadliest Defense','mossy frog s toxic skin nature s deadliest defense','published',0,1,NULL,'2026-10-18T09:51:26.748306+00:00','2026-10-18T09:51:26.748306+00:00');
 INSERT INTO "topics" VALUES(98,NULL,NULL,'How Gharial''s Needle‑Sharp Snout Slices Fish Instantly','how gharial s needle sharp snout slices fish instantly','published',0,1,NULL,'2026-10-18T14:07:52.138398+00:00','2026-10-18T14:07:52.138398+00:00');
 INSERT INTO "topics" VALUES(99,NULL,NULL,'Cheetah''s Secret Sprint Boost: How It Hits 70 MPH','cheetah s secret sprint boost how it hits 70 mph','published',0,1,NULL,'2026-10-18T18:16:00.393218+00:00','2026-10-18T18:16:00.393218+00:00');
-INSERT INTO "sqlite_sequence" VALUES('facts',42);
+INSERT INTO "sqlite_sequence" VALUES('facts',43);
 INSERT INTO "sqlite_sequence" VALUES('groups',18);
 INSERT INTO "sqlite_sequence" VALUES('species',1620);
-INSERT INTO "sqlite_sequence" VALUES('topics',173);
+INSERT INTO "sqlite_sequence" VALUES('topics',174);
