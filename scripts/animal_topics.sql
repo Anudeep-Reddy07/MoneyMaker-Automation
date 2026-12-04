@@ -1710,7 +1710,7 @@ The yellow-throated marten is a diurnal hunter, which usually hunts in pairs, bu
 === Reproduction ===
 Estrus occurs twice a year, from mid-February to late March and from late June to early August. During these periods, the males fight each other for access to females. They usually give birth in very secured places, away from hawks and other predators . The pair guard alternatively the place and often change the place to hide the newborn/s. In Chopta forest one such Yellow throated marten was photographed with a just-born cub in mouth on a high tree top by a Bengali Wildlife photographer (Koushik Ranjan Das) and the photo was exhibited in an exhibition (by Lensnwings of Kolkata) on January 2024. Probably this is the first ever taken such photo of just-born cub of Yellow throated marten in the world exhibited for public view. 
 
-Litters typically consist of two or three and rarely four.','["yellow-throated marten", "Himalayan marten"]',NULL,'done',1,'active',NULL,0,NULL,'2026-11-25T03:31:45.582016+00:00','wikidata_living');
+Litters typically consist of two or three and rarely four.','["yellow-throated marten", "Himalayan marten"]',NULL,'done',1,'active',NULL,1,'2026-12-04T16:53:06.297704+00:00','2026-11-25T03:31:45.582016+00:00','wikidata_living');
 INSERT INTO "species" VALUES(1083,'Q221056','Balaenoptera brydei','Bryde''s whale','Bryde''s whale',0,53,25670,4.40944278670895606e+00,1.0,'Bryde''s whale ( BRUU-dəz), or the Bryde''s whale complex, putatively comprises three species of rorqual and possibly four. The "complex" means the number and classification remain unclear because of a lack of definitive information and research. The common Bryde''s whale (Balaenoptera brydei, Olsen, 1913) is a larger form that occurs worldwide in warm temperate and tropical waters, and the Sittang or Eden''s whale (Balaenoptera edeni, Anderson, 1879) is a smaller form that may be restricted to the Indo-Pacific. Also, a smaller, coastal form of B. brydei is found off southern Africa, and perhaps another form in the Indo-Pacific differs in skull morphology, tentatively referred to as the Indo-Pacific Bryde''s whale. The recently described Omura''s whale (B. omurai, Wada et al. 2003), was formerly thought to be a pygmy form of Bryde''s, but is now recognized as a distinct species. Rice''s whale (B
 
 == Description ==
@@ -33730,6 +33730,7 @@ INSERT INTO "facts" VALUES(40,1557,'The Saint Helena petrel is an extinct specie
 INSERT INTO "facts" VALUES(41,1492,'Nanosaurus possessed thin, cartilaginous intercostal plates along its ribs.','intercostal rib plates','2026-12-03T12:52:07.776310+00:00');
 INSERT INTO "facts" VALUES(42,1035,'They store large amounts of food in the morning and afternoon to build a fat layer that fuels their long hibernation.','fat layer for hibernation','2026-12-04T04:08:01.158374+00:00');
 INSERT INTO "facts" VALUES(43,508,'When feeding on mudflats, dunlins use a characteristic "sewing machine" action, methodically picking tiny food items.','sewing machine feeding','2026-12-04T06:16:09.710590+00:00');
+INSERT INTO "facts" VALUES(44,1082,'They have been known to feed on human corpses, and folklore once claimed they could attack an unarmed man when three or four martens cooperate.','human corpse feeding','2026-12-04T16:53:06.297704+00:00');
 INSERT INTO "facts" VALUES(5,104,'A male nightingale’s song can include an average of 190 distinct song types, with a maximum of about 250.','average song types count','2026-11-11T18:02:02.418491+00:00');
 INSERT INTO "facts" VALUES(6,314,'Gharials swallow stones weighing up to 4.5 kg, likely to aid digestion or regulate buoyancy.','gastroliths for digestion buoyancy','2026-11-12T07:40:48.263826+00:00');
 INSERT INTO "facts" VALUES(7,460,'Aye-ayes tap on tree trunks up to eight times per second to locate insect larvae.','rapid tapping detection','2026-11-13T07:12:49.894904+00:00');
@@ -33819,6 +33820,7 @@ INSERT INTO "topics" VALUES(171,1557,40,'Why the Saint Helena Petrel Is an Extin
 INSERT INTO "topics" VALUES(172,1492,41,'Why the Prehistoric Nanosaurus Had Cartilaginous Rib Plates','why the prehistoric nanosaurus had cartilaginous rib plates','reserved',0,0,'47109720008','2026-12-03T12:52:07.776310+00:00','2026-12-03T12:52:07.776310+00:00');
 INSERT INTO "topics" VALUES(173,1035,42,'How Alpine Marmots Pack Fat for Winter Hibernation','how alpine marmots pack fat for winter hibernation','reserved',0,0,'47264161864','2026-12-04T04:08:01.158374+00:00','2026-12-04T04:08:01.158374+00:00');
 INSERT INTO "topics" VALUES(174,508,43,'The Dunlin''s Sewing Machine Feeding Technique','the dunlin s sewing machine feeding technique','reserved',0,0,'47279893628','2026-12-04T06:16:09.710590+00:00','2026-12-04T06:16:09.710590+00:00');
+INSERT INTO "topics" VALUES(175,1082,44,'Why the Yellow-Throated Marten Is Said To Attack Humans In Packs','why the yellow throated marten is said to attack humans in packs','reserved',0,0,'47380747898','2026-12-04T16:53:06.297704+00:00','2026-12-04T16:53:06.297704+00:00');
 INSERT INTO "topics" VALUES(18,NULL,NULL,'The fish that survives crushing deep-sea pressure','the fish that survives crushing deep sea pressure','published',0,1,NULL,'2026-09-22T16:34:45.830416+00:00','2026-09-22T16:34:45.830416+00:00');
 INSERT INTO "topics" VALUES(19,NULL,NULL,'The anglerfish that lures prey with its own light','the anglerfish that lures prey with its own light','published',0,1,NULL,'2026-09-22T21:02:01.525713+00:00','2026-09-22T21:02:01.525713+00:00');
 INSERT INTO "topics" VALUES(2,NULL,NULL,'How desert beetles harvest water from thin air','how desert beetles harvest water from thin air','published',0,1,NULL,'2026-09-19T10:32:49.577222+00:00','2026-09-19T10:32:49.577222+00:00');
@@ -33909,7 +33911,7 @@ INSERT INTO "topics" VALUES(96,NULL,NULL,'Glowing Dragonfish: How Its Light Lure
 INSERT INTO "topics" VALUES(97,NULL,NULL,'Mossy Frog''s Toxic Skin: Nature''s Deadliest Defense','mossy frog s toxic skin nature s deadliest defense','published',0,1,NULL,'2026-10-18T09:51:26.748306+00:00','2026-10-18T09:51:26.748306+00:00');
 INSERT INTO "topics" VALUES(98,NULL,NULL,'How Gharial''s Needle‑Sharp Snout Slices Fish Instantly','how gharial s needle sharp snout slices fish instantly','published',0,1,NULL,'2026-10-18T14:07:52.138398+00:00','2026-10-18T14:07:52.138398+00:00');
 INSERT INTO "topics" VALUES(99,NULL,NULL,'Cheetah''s Secret Sprint Boost: How It Hits 70 MPH','cheetah s secret sprint boost how it hits 70 mph','published',0,1,NULL,'2026-10-18T18:16:00.393218+00:00','2026-10-18T18:16:00.393218+00:00');
-INSERT INTO "sqlite_sequence" VALUES('facts',43);
+INSERT INTO "sqlite_sequence" VALUES('facts',44);
 INSERT INTO "sqlite_sequence" VALUES('groups',18);
 INSERT INTO "sqlite_sequence" VALUES('species',1620);
-INSERT INTO "sqlite_sequence" VALUES('topics',174);
+INSERT INTO "sqlite_sequence" VALUES('topics',175);
