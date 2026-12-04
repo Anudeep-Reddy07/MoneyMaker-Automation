@@ -785,7 +785,7 @@ Marmots are abundant in their core population; in the Romanian Carpathians, for 
 Marmots may be seen "sun bathing", but actual
 
 === Diet ===
-Alpine marmots eat plants such as grasses and herbs, as well as grain, insects, spiders and worms. They prefer young and tender plants over any other kind, and hold food in their forepaws while eating. They mainly emerge from their burrows to engage in feeding during the morning and afternoon, as they are not well suited to heat, which may result in them not feeding at all on very warm days. In favorable weather, they consume large amounts of food to build a fat layer that enables survival through their long hibernation.','["alpine marmot", "marmot", "Alpine meadow"]',NULL,'done',1,'active',NULL,0,NULL,'2026-11-24T04:44:18.221379+00:00','wikidata_living');
+Alpine marmots eat plants such as grasses and herbs, as well as grain, insects, spiders and worms. They prefer young and tender plants over any other kind, and hold food in their forepaws while eating. They mainly emerge from their burrows to engage in feeding during the morning and afternoon, as they are not well suited to heat, which may result in them not feeding at all on very warm days. In favorable weather, they consume large amounts of food to build a fat layer that enables survival through their long hibernation.','["alpine marmot", "marmot", "Alpine meadow"]',NULL,'done',1,'active',NULL,1,'2026-12-04T04:08:01.158374+00:00','2026-11-24T04:44:18.221379+00:00','wikidata_living');
 INSERT INTO "species" VALUES(1036,'Q286809','Emberiza rustica','Rustic bunting','Rustic bunting',0,54,1080,3.03382569395331,1.0,'The rustic bunting (Schoeniclus rusticus) is a small passerine bird in the Old World bunting family Emberizidae, a group now separated by most modern authors from the finches in the family Fringillidae. It breeds in the northern Palearctic from Scandinavia eastwards to the Kamchatka Peninsula and winters to south-eastern China, southern Japan and the Korean Peninsula.
 
 
@@ -33728,6 +33728,7 @@ INSERT INTO "facts" VALUES(39,328,'During spawning, a female European perch lays
 INSERT INTO "facts" VALUES(4,173,'During heavy rains from March to June, golden toads bred explosively, with males clasping any nearby individual before identifying its sex.','explosive rain breeding','2026-11-11T07:02:51.754409+00:00');
 INSERT INTO "facts" VALUES(40,1557,'The Saint Helena petrel is an extinct species of seabird.','extinct seabird','2026-12-03T10:08:38.268036+00:00');
 INSERT INTO "facts" VALUES(41,1492,'Nanosaurus possessed thin, cartilaginous intercostal plates along its ribs.','intercostal rib plates','2026-12-03T12:52:07.776310+00:00');
+INSERT INTO "facts" VALUES(42,1035,'They store large amounts of food in the morning and afternoon to build a fat layer that fuels their long hibernation.','fat layer for hibernation','2026-12-04T04:08:01.158374+00:00');
 INSERT INTO "facts" VALUES(5,104,'A male nightingale’s song can include an average of 190 distinct song types, with a maximum of about 250.','average song types count','2026-11-11T18:02:02.418491+00:00');
 INSERT INTO "facts" VALUES(6,314,'Gharials swallow stones weighing up to 4.5 kg, likely to aid digestion or regulate buoyancy.','gastroliths for digestion buoyancy','2026-11-12T07:40:48.263826+00:00');
 INSERT INTO "facts" VALUES(7,460,'Aye-ayes tap on tree trunks up to eight times per second to locate insect larvae.','rapid tapping detection','2026-11-13T07:12:49.894904+00:00');
@@ -33815,6 +33816,7 @@ INSERT INTO "topics" VALUES(17,NULL,NULL,'The bird that flies nonstop for 11 day
 INSERT INTO "topics" VALUES(170,328,39,'How European Perch Deposits One-Meter Long Egg Ribbons','how european perch deposits one meter long egg ribbons','reserved',0,0,'47043007380','2026-12-03T05:30:50.630365+00:00','2026-12-03T05:30:50.630365+00:00');
 INSERT INTO "topics" VALUES(171,1557,40,'Why the Saint Helena Petrel Is an Extinct Seabird','why the saint helena petrel is an extinct seabird','reserved',0,0,'47082924144','2026-12-03T10:08:38.268036+00:00','2026-12-03T10:08:38.268036+00:00');
 INSERT INTO "topics" VALUES(172,1492,41,'Why the Prehistoric Nanosaurus Had Cartilaginous Rib Plates','why the prehistoric nanosaurus had cartilaginous rib plates','reserved',0,0,'47109720008','2026-12-03T12:52:07.776310+00:00','2026-12-03T12:52:07.776310+00:00');
+INSERT INTO "topics" VALUES(173,1035,42,'How Alpine Marmots Pack Fat for Winter Hibernation','how alpine marmots pack fat for winter hibernation','reserved',0,0,'47264161864','2026-12-04T04:08:01.158374+00:00','2026-12-04T04:08:01.158374+00:00');
 INSERT INTO "topics" VALUES(18,NULL,NULL,'The fish that survives crushing deep-sea pressure','the fish that survives crushing deep sea pressure','published',0,1,NULL,'2026-09-22T16:34:45.830416+00:00','2026-09-22T16:34:45.830416+00:00');
 INSERT INTO "topics" VALUES(19,NULL,NULL,'The anglerfish that lures prey with its own light','the anglerfish that lures prey with its own light','published',0,1,NULL,'2026-09-22T21:02:01.525713+00:00','2026-09-22T21:02:01.525713+00:00');
 INSERT INTO "topics" VALUES(2,NULL,NULL,'How desert beetles harvest water from thin air','how desert beetles harvest water from thin air','published',0,1,NULL,'2026-09-19T10:32:49.577222+00:00','2026-09-19T10:32:49.577222+00:00');
@@ -33905,7 +33907,7 @@ INSERT INTO "topics" VALUES(96,NULL,NULL,'Glowing Dragonfish: How Its Light Lure
 INSERT INTO "topics" VALUES(97,NULL,NULL,'Mossy Frog''s Toxic Skin: Nature''s Deadliest Defense','mossy frog s toxic skin nature s deadliest defense','published',0,1,NULL,'2026-10-18T09:51:26.748306+00:00','2026-10-18T09:51:26.748306+00:00');
 INSERT INTO "topics" VALUES(98,NULL,NULL,'How Gharial''s Needle‑Sharp Snout Slices Fish Instantly','how gharial s needle sharp snout slices fish instantly','published',0,1,NULL,'2026-10-18T14:07:52.138398+00:00','2026-10-18T14:07:52.138398+00:00');
 INSERT INTO "topics" VALUES(99,NULL,NULL,'Cheetah''s Secret Sprint Boost: How It Hits 70 MPH','cheetah s secret sprint boost how it hits 70 mph','published',0,1,NULL,'2026-10-18T18:16:00.393218+00:00','2026-10-18T18:16:00.393218+00:00');
-INSERT INTO "sqlite_sequence" VALUES('facts',41);
+INSERT INTO "sqlite_sequence" VALUES('facts',42);
 INSERT INTO "sqlite_sequence" VALUES('groups',18);
 INSERT INTO "sqlite_sequence" VALUES('species',1620);
-INSERT INTO "sqlite_sequence" VALUES('topics',172);
+INSERT INTO "sqlite_sequence" VALUES('topics',173);
