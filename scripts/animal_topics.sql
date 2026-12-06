@@ -1391,7 +1391,7 @@ Hundreds of smaller or larger lakes were once found in the northern Moldavia, us
 Astacins are a family of digestive enzymes, discovered in the 1990s, which were first isolated from A. astacus. More than 20 enzymes of this group have since been discovered in animals from Hydra to humans.
 
 
-== References ==','["European crayfish", "freshwater crayfish", "crayfish in river"]',NULL,'done',1,'active',NULL,0,NULL,'2026-11-24T04:44:25.131747+00:00','wikidata_living');
+== References ==','["European crayfish", "freshwater crayfish", "crayfish in river"]',NULL,'done',1,'active',NULL,1,'2026-12-06T11:43:35.306733+00:00','2026-11-24T04:44:25.131747+00:00','wikidata_living');
 INSERT INTO "species" VALUES(1065,'Q213836','Dromas ardeola','Crab-plover','Crab-plover',0,53,1803,3.25623653320592287e+00,1.0,'The crab-plover or crab plover (Dromas ardeola) is a coastal wader (shorebird). It is the only member of the genus Dromas and the family Dromadidae. It is unique among waders in making use of ground warmth to aid the incubation of its eggs. The crab-plover is classified in the suborder Lari in a group together with the Glareolidae (pratincoles and coursers), and next most closely related to the Laridae (gulls and terns), rather than to most other waders such as plovers (suborder Charadrii) and sandpipers (suborder Scolopaci).
 
 
@@ -36307,6 +36307,7 @@ INSERT INTO "facts" VALUES(44,1082,'They have been known to feed on human corpse
 INSERT INTO "facts" VALUES(45,856,'Aedes aegypti eggs can remain viable for over a year in a dry state.','egg longevity dry','2026-12-05T11:46:33.284982+00:00');
 INSERT INTO "facts" VALUES(46,147,'The Asian elephant has a large and well‑developed neocortex, making it highly intelligent and self‑aware, capable of displaying grief, learning and greeting behaviors.','large neocortex intelligence','2026-12-05T14:39:48.327286+00:00');
 INSERT INTO "facts" VALUES(47,694,'American alligators engage in cooperative hunting, forming a semicircle to push fish toward the bank for easier capture.','cooperative hunting semicircle','2026-12-05T17:02:51.462242+00:00');
+INSERT INTO "facts" VALUES(48,1064,'As a keystone species, their foraging on aquatic plants boosts primary productivity in freshwater ecosystems.','keystone primary productivity','2026-12-06T11:43:35.306733+00:00');
 INSERT INTO "facts" VALUES(5,104,'A male nightingale’s song can include an average of 190 distinct song types, with a maximum of about 250.','average song types count','2026-11-11T18:02:02.418491+00:00');
 INSERT INTO "facts" VALUES(6,314,'Gharials swallow stones weighing up to 4.5 kg, likely to aid digestion or regulate buoyancy.','gastroliths for digestion buoyancy','2026-11-12T07:40:48.263826+00:00');
 INSERT INTO "facts" VALUES(7,460,'Aye-ayes tap on tree trunks up to eight times per second to locate insect larvae.','rapid tapping detection','2026-11-13T07:12:49.894904+00:00');
@@ -36400,6 +36401,7 @@ INSERT INTO "topics" VALUES(175,1082,44,'Why the Yellow-Throated Marten Is Said 
 INSERT INTO "topics" VALUES(176,856,45,'How the Dengue Fever Mosquito''s Eggs Survive Year-Long Droughts','how the dengue fever mosquito s eggs survive year long droughts','reserved',0,0,'47516135934','2026-12-05T11:46:33.284982+00:00','2026-12-05T11:46:33.284982+00:00');
 INSERT INTO "topics" VALUES(177,147,46,'Why the Asian Elephant Shows Grief and Greeting Behaviors','why the asian elephant shows grief and greeting behaviors','reserved',0,0,'47531738656','2026-12-05T14:39:48.327286+00:00','2026-12-05T14:39:48.327286+00:00');
 INSERT INTO "topics" VALUES(178,694,47,'How American Alligators Use Teamwork To Catch Fish','how american alligators use teamwork to catch fish','reserved',0,0,'47545462653','2026-12-05T17:02:51.462242+00:00','2026-12-05T17:02:51.462242+00:00');
+INSERT INTO "topics" VALUES(179,1064,48,'How the Broad-Clawed Crayfish Boosts Freshwater Productivity','how the broad clawed crayfish boosts freshwater productivity','reserved',0,0,'47645287354','2026-12-06T11:43:35.306733+00:00','2026-12-06T11:43:35.306733+00:00');
 INSERT INTO "topics" VALUES(18,NULL,NULL,'The fish that survives crushing deep-sea pressure','the fish that survives crushing deep sea pressure','published',0,1,NULL,'2026-09-22T16:34:45.830416+00:00','2026-09-22T16:34:45.830416+00:00');
 INSERT INTO "topics" VALUES(19,NULL,NULL,'The anglerfish that lures prey with its own light','the anglerfish that lures prey with its own light','published',0,1,NULL,'2026-09-22T21:02:01.525713+00:00','2026-09-22T21:02:01.525713+00:00');
 INSERT INTO "topics" VALUES(2,NULL,NULL,'How desert beetles harvest water from thin air','how desert beetles harvest water from thin air','published',0,1,NULL,'2026-09-19T10:32:49.577222+00:00','2026-09-19T10:32:49.577222+00:00');
@@ -36490,7 +36492,7 @@ INSERT INTO "topics" VALUES(96,NULL,NULL,'Glowing Dragonfish: How Its Light Lure
 INSERT INTO "topics" VALUES(97,NULL,NULL,'Mossy Frog''s Toxic Skin: Nature''s Deadliest Defense','mossy frog s toxic skin nature s deadliest defense','published',0,1,NULL,'2026-10-18T09:51:26.748306+00:00','2026-10-18T09:51:26.748306+00:00');
 INSERT INTO "topics" VALUES(98,NULL,NULL,'How Gharial''s Needle‑Sharp Snout Slices Fish Instantly','how gharial s needle sharp snout slices fish instantly','published',0,1,NULL,'2026-10-18T14:07:52.138398+00:00','2026-10-18T14:07:52.138398+00:00');
 INSERT INTO "topics" VALUES(99,NULL,NULL,'Cheetah''s Secret Sprint Boost: How It Hits 70 MPH','cheetah s secret sprint boost how it hits 70 mph','published',0,1,NULL,'2026-10-18T18:16:00.393218+00:00','2026-10-18T18:16:00.393218+00:00');
-INSERT INTO "sqlite_sequence" VALUES('facts',47);
+INSERT INTO "sqlite_sequence" VALUES('facts',48);
 INSERT INTO "sqlite_sequence" VALUES('groups',18);
 INSERT INTO "sqlite_sequence" VALUES('species',1740);
-INSERT INTO "sqlite_sequence" VALUES('topics',178);
+INSERT INTO "sqlite_sequence" VALUES('topics',179);
