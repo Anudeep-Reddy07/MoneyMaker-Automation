@@ -8391,7 +8391,7 @@ In captivity, inland taipans generally live for around 10–15 years, although l
 
 == Feeding ==
 In the wild, the inland taipan is a dietary specialist that feeds almost exclusively on small to medium‑sized mammals, particularly rodents such as the long-haired rat (Rattus villosissimus), plains rat (Pseudomys australis),  introduced house mouse (Mus musculus), and various dasyurid marsupials. In captivity, the species also takes day‑old chicks.
-Unlike many other highly venomous snakes, which often strike once and then retreat while the prey succumbs, the inland taipan typically employs a rapid, close‑quarters attack. It may deliver up to eight envenoming bites in a single attack, frequently snapping its jaws several times to inflict multiple puncture wounds. During this attack, the snake commonly maintains physical contact with the prey, using its body to restrain the animal while repeatedly biting. This strategy injects large quantities of extremely toxic venom deeply into the tiss','["inland taipan", "venomous snake", "Australian snake"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-01T09:22:45.888432+00:00','wikidata_living');
+Unlike many other highly venomous snakes, which often strike once and then retreat while the prey succumbs, the inland taipan typically employs a rapid, close‑quarters attack. It may deliver up to eight envenoming bites in a single attack, frequently snapping its jaws several times to inflict multiple puncture wounds. During this attack, the snake commonly maintains physical contact with the prey, using its body to restrain the animal while repeatedly biting. This strategy injects large quantities of extremely toxic venom deeply into the tiss','["inland taipan", "venomous snake", "Australian snake"]',NULL,'done',1,'active',NULL,1,'2026-12-07T17:28:28.332238+00:00','2026-12-01T09:22:45.888432+00:00','wikidata_living');
 INSERT INTO "species" VALUES(1443,'Q735190','Pelecanus erythrorhynchos','American white pelican','American white pelican',0,48,11582,4.06382105634371182e+00,1.0,'The American white pelican (Pelecanus erythrorhynchos) is a large aquatic soaring bird from the order Pelecaniformes. It breeds in interior North America, moving south and to the coasts, as far as Costa Rica, in winter.
 
 == Description ==
@@ -37610,6 +37610,7 @@ INSERT INTO "facts" VALUES(49,563,'Barnacle goose goslings leap off cliffs at bi
 INSERT INTO "facts" VALUES(5,104,'A male nightingale’s song can include an average of 190 distinct song types, with a maximum of about 250.','average song types count','2026-11-11T18:02:02.418491+00:00');
 INSERT INTO "facts" VALUES(50,1306,'Their diet is dominated by insects such as termites, dung beetles, and grasshoppers.','insect dominated diet','2026-12-06T16:59:09.093680+00:00');
 INSERT INTO "facts" VALUES(51,1516,'Male European rock pipits sometimes enter a neighboring male''s territory to help repel an intruder, a cooperative behavior otherwise only known in African fiddler crabs.','male territorial cooperation','2026-12-07T13:06:36.292577+00:00');
+INSERT INTO "facts" VALUES(52,1442,'The inland taipan’s venom is considered the most toxic of any snake in the world, far more lethal drop‑for‑drop than any tested sea snake.','most toxic venom','2026-12-07T17:28:28.332238+00:00');
 INSERT INTO "facts" VALUES(6,314,'Gharials swallow stones weighing up to 4.5 kg, likely to aid digestion or regulate buoyancy.','gastroliths for digestion buoyancy','2026-11-12T07:40:48.263826+00:00');
 INSERT INTO "facts" VALUES(7,460,'Aye-ayes tap on tree trunks up to eight times per second to locate insect larvae.','rapid tapping detection','2026-11-13T07:12:49.894904+00:00');
 INSERT INTO "facts" VALUES(8,288,'Elk can produce a high‑pitched bugle that reaches frequencies of up to 4000 Hz.','high frequency bugling','2026-11-13T18:01:02.536757+00:00');
@@ -37707,6 +37708,7 @@ INSERT INTO "topics" VALUES(18,NULL,NULL,'The fish that survives crushing deep-s
 INSERT INTO "topics" VALUES(180,563,49,'How the Barnacle Goose Goslings Survive a Cliff Jump','how the barnacle goose goslings survive a cliff jump','reserved',0,0,'47662108806','2026-12-06T14:39:38.734644+00:00','2026-12-06T14:39:38.734644+00:00');
 INSERT INTO "topics" VALUES(181,1306,50,'The Hoary Fox That Lives On Bugs','the hoary fox that lives on bugs','reserved',0,0,'47676248590','2026-12-06T16:59:09.093680+00:00','2026-12-06T16:59:09.093680+00:00');
 INSERT INTO "topics" VALUES(182,1516,51,'Why the European Rock Pipit Helps Its Neighbor Defend Territory','why the european rock pipit helps its neighbor defend territory','reserved',0,0,'47826835025','2026-12-07T13:06:36.292577+00:00','2026-12-07T13:06:36.292577+00:00');
+INSERT INTO "topics" VALUES(183,1442,52,'Why the Inland Taipan Has the Deadliest Venom','why the inland taipan has the deadliest venom','reserved',0,0,'47879022425','2026-12-07T17:28:28.332238+00:00','2026-12-07T17:28:28.332238+00:00');
 INSERT INTO "topics" VALUES(19,NULL,NULL,'The anglerfish that lures prey with its own light','the anglerfish that lures prey with its own light','published',0,1,NULL,'2026-09-22T21:02:01.525713+00:00','2026-09-22T21:02:01.525713+00:00');
 INSERT INTO "topics" VALUES(2,NULL,NULL,'How desert beetles harvest water from thin air','how desert beetles harvest water from thin air','published',0,1,NULL,'2026-09-19T10:32:49.577222+00:00','2026-09-19T10:32:49.577222+00:00');
 INSERT INTO "topics" VALUES(20,NULL,NULL,'Why dogs get jealous just like humans do','why dogs get jealous just like humans do','published',0,1,NULL,'2026-09-23T03:57:57.253491+00:00','2026-09-23T03:57:57.253491+00:00');
@@ -37796,7 +37798,7 @@ INSERT INTO "topics" VALUES(96,NULL,NULL,'Glowing Dragonfish: How Its Light Lure
 INSERT INTO "topics" VALUES(97,NULL,NULL,'Mossy Frog''s Toxic Skin: Nature''s Deadliest Defense','mossy frog s toxic skin nature s deadliest defense','published',0,1,NULL,'2026-10-18T09:51:26.748306+00:00','2026-10-18T09:51:26.748306+00:00');
 INSERT INTO "topics" VALUES(98,NULL,NULL,'How Gharial''s Needle‑Sharp Snout Slices Fish Instantly','how gharial s needle sharp snout slices fish instantly','published',0,1,NULL,'2026-10-18T14:07:52.138398+00:00','2026-10-18T14:07:52.138398+00:00');
 INSERT INTO "topics" VALUES(99,NULL,NULL,'Cheetah''s Secret Sprint Boost: How It Hits 70 MPH','cheetah s secret sprint boost how it hits 70 mph','published',0,1,NULL,'2026-10-18T18:16:00.393218+00:00','2026-10-18T18:16:00.393218+00:00');
-INSERT INTO "sqlite_sequence" VALUES('facts',51);
+INSERT INTO "sqlite_sequence" VALUES('facts',52);
 INSERT INTO "sqlite_sequence" VALUES('groups',18);
 INSERT INTO "sqlite_sequence" VALUES('species',1800);
-INSERT INTO "sqlite_sequence" VALUES('topics',182);
+INSERT INTO "sqlite_sequence" VALUES('topics',183);
