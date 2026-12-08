@@ -7325,7 +7325,7 @@ Cochineal insects are soft-bodied, flat, oval-shaped scale insects. The females,
 The cochineal disperses in the first nymph stage, called the "crawler" stage. The juveniles move to a feeding spot and produce long wax fil
 
 === Predation ===
-Several natural enemies can reduce the population of the insects on hosts. Of all the predators, insects seem to be the most important group. Insects and their larvae such as pyralid moths (order Lepidoptera), which destroy the cactus, and predators such as lady bugs (Coleoptera), various Diptera (such as Syrphidae and Chamaemyiidae), lacewings (Neuroptera), and ants (Hymenoptera) have been identified, as well as numerous parasitic wasps. Many birds, human-commensal rodents (especially rats), and reptiles, also prey on cochineal insects.','["cochineal insect", "prickly pear cactus"]',NULL,'done',1,'active',NULL,0,NULL,'2026-11-30T01:55:17.053398+00:00','wikidata_living');
+Several natural enemies can reduce the population of the insects on hosts. Of all the predators, insects seem to be the most important group. Insects and their larvae such as pyralid moths (order Lepidoptera), which destroy the cactus, and predators such as lady bugs (Coleoptera), various Diptera (such as Syrphidae and Chamaemyiidae), lacewings (Neuroptera), and ants (Hymenoptera) have been identified, as well as numerous parasitic wasps. Many birds, human-commensal rodents (especially rats), and reptiles, also prey on cochineal insects.','["cochineal insect", "prickly pear cactus"]',NULL,'done',1,'active',NULL,1,'2026-12-08T00:00:27.428909+00:00','2026-11-30T01:55:17.053398+00:00','wikidata_living');
 INSERT INTO "species" VALUES(1388,'Q244349','Osteolaemus tetraspis','Dwarf crocodile','Dwarf crocodile',0,48,14541,4.16262414030784633e+00,1.0,'The dwarf crocodile (Osteolaemus tetraspis), also known as the African dwarf crocodile, West African dwarf crocodile, broad-snouted crocodile (a name more often used for the Asian mugger crocodile) or bony crocodile, is an African osteolaemine crocodile that is also the smallest extant living species of crocodile.
 
 == Description ==
@@ -37611,6 +37611,7 @@ INSERT INTO "facts" VALUES(5,104,'A male nightingale’s song can include an ave
 INSERT INTO "facts" VALUES(50,1306,'Their diet is dominated by insects such as termites, dung beetles, and grasshoppers.','insect dominated diet','2026-12-06T16:59:09.093680+00:00');
 INSERT INTO "facts" VALUES(51,1516,'Male European rock pipits sometimes enter a neighboring male''s territory to help repel an intruder, a cooperative behavior otherwise only known in African fiddler crabs.','male territorial cooperation','2026-12-07T13:06:36.292577+00:00');
 INSERT INTO "facts" VALUES(52,1442,'The inland taipan’s venom is considered the most toxic of any snake in the world, far more lethal drop‑for‑drop than any tested sea snake.','most toxic venom','2026-12-07T17:28:28.332238+00:00');
+INSERT INTO "facts" VALUES(53,1387,'The cochineal insect produces carminic acid, which makes up 17–24% of its dried weight and deters predation by other insects.','carminic acid deterrent','2026-12-08T00:00:27.428909+00:00');
 INSERT INTO "facts" VALUES(6,314,'Gharials swallow stones weighing up to 4.5 kg, likely to aid digestion or regulate buoyancy.','gastroliths for digestion buoyancy','2026-11-12T07:40:48.263826+00:00');
 INSERT INTO "facts" VALUES(7,460,'Aye-ayes tap on tree trunks up to eight times per second to locate insect larvae.','rapid tapping detection','2026-11-13T07:12:49.894904+00:00');
 INSERT INTO "facts" VALUES(8,288,'Elk can produce a high‑pitched bugle that reaches frequencies of up to 4000 Hz.','high frequency bugling','2026-11-13T18:01:02.536757+00:00');
@@ -37709,6 +37710,7 @@ INSERT INTO "topics" VALUES(180,563,49,'How the Barnacle Goose Goslings Survive 
 INSERT INTO "topics" VALUES(181,1306,50,'The Hoary Fox That Lives On Bugs','the hoary fox that lives on bugs','reserved',0,0,'47676248590','2026-12-06T16:59:09.093680+00:00','2026-12-06T16:59:09.093680+00:00');
 INSERT INTO "topics" VALUES(182,1516,51,'Why the European Rock Pipit Helps Its Neighbor Defend Territory','why the european rock pipit helps its neighbor defend territory','reserved',0,0,'47826835025','2026-12-07T13:06:36.292577+00:00','2026-12-07T13:06:36.292577+00:00');
 INSERT INTO "topics" VALUES(183,1442,52,'Why the Inland Taipan Has the Deadliest Venom','why the inland taipan has the deadliest venom','reserved',0,0,'47879022425','2026-12-07T17:28:28.332238+00:00','2026-12-07T17:28:28.332238+00:00');
+INSERT INTO "topics" VALUES(184,1387,53,'Why the Cochineal Uses Toxic Acid To Ward Off Attackers','why the cochineal uses toxic acid to ward off attackers','reserved',0,0,'47949624558','2026-12-08T00:00:27.428909+00:00','2026-12-08T00:00:27.428909+00:00');
 INSERT INTO "topics" VALUES(19,NULL,NULL,'The anglerfish that lures prey with its own light','the anglerfish that lures prey with its own light','published',0,1,NULL,'2026-09-22T21:02:01.525713+00:00','2026-09-22T21:02:01.525713+00:00');
 INSERT INTO "topics" VALUES(2,NULL,NULL,'How desert beetles harvest water from thin air','how desert beetles harvest water from thin air','published',0,1,NULL,'2026-09-19T10:32:49.577222+00:00','2026-09-19T10:32:49.577222+00:00');
 INSERT INTO "topics" VALUES(20,NULL,NULL,'Why dogs get jealous just like humans do','why dogs get jealous just like humans do','published',0,1,NULL,'2026-09-23T03:57:57.253491+00:00','2026-09-23T03:57:57.253491+00:00');
@@ -37798,7 +37800,7 @@ INSERT INTO "topics" VALUES(96,NULL,NULL,'Glowing Dragonfish: How Its Light Lure
 INSERT INTO "topics" VALUES(97,NULL,NULL,'Mossy Frog''s Toxic Skin: Nature''s Deadliest Defense','mossy frog s toxic skin nature s deadliest defense','published',0,1,NULL,'2026-10-18T09:51:26.748306+00:00','2026-10-18T09:51:26.748306+00:00');
 INSERT INTO "topics" VALUES(98,NULL,NULL,'How Gharial''s Needle‑Sharp Snout Slices Fish Instantly','how gharial s needle sharp snout slices fish instantly','published',0,1,NULL,'2026-10-18T14:07:52.138398+00:00','2026-10-18T14:07:52.138398+00:00');
 INSERT INTO "topics" VALUES(99,NULL,NULL,'Cheetah''s Secret Sprint Boost: How It Hits 70 MPH','cheetah s secret sprint boost how it hits 70 mph','published',0,1,NULL,'2026-10-18T18:16:00.393218+00:00','2026-10-18T18:16:00.393218+00:00');
-INSERT INTO "sqlite_sequence" VALUES('facts',52);
+INSERT INTO "sqlite_sequence" VALUES('facts',53);
 INSERT INTO "sqlite_sequence" VALUES('groups',18);
 INSERT INTO "sqlite_sequence" VALUES('species',1800);
-INSERT INTO "sqlite_sequence" VALUES('topics',183);
+INSERT INTO "sqlite_sequence" VALUES('topics',184);
