@@ -14,6 +14,7 @@ INSERT INTO "meta" VALUES('legacy_migrated','1');
 INSERT INTO "meta" VALUES('living_min_sitelinks','20');
 INSERT INTO "meta" VALUES('living_offset','2400');
 INSERT INTO "meta" VALUES('name_fix_v1','1');
+INSERT INTO "meta" VALUES('publish_slots_taken','');
 INSERT INTO "meta" VALUES('text_refresh_v1','1');
 INSERT INTO "meta" VALUES('wishlist_unresolved','[]');
 INSERT INTO "groups" VALUES(1,'Mammal','class');
@@ -137,7 +138,7 @@ It is a very rare vagrant north of its breeding range. There is just a single re
 It nests in crevices in rocks or walls, laying four to five eggs. Rock sparrows exhibit a variety of mating patterns, most notably monogamy and sequential and simultaneous polyandry; however, social monogamy is the most abundant mating pattern. The frequencies of these various mating patterns most likely vary with numerous ecological and social factors. Many studies have shown that both males and females prefer a mate with a larger yellow patch. It has also been shown that male brood defence behaviour increases with greater female ornamentation. Males also differentially allocate parental investment according to female ornamentation; this behaviour is not observed in females. In alpine colonies of Petronia petronia, females perform most of the provisioning. In Asian colonies, both males and females contribute equally to the care of the young. Males of larger sizes feed their young at hig
 
 === Food and feeding ===
-The rock sparrow mainly forages on the ground. It eats seeds throughout the year and berries in autumn. In the spring its diet includes invertebrates, particularly caterpillars and grasshoppers. These are also fed to the young.','["rock sparrow", "passeridae sparrow"]',NULL,'done',1,'active',NULL,0,NULL,'2026-11-23T00:49:15.888532+00:00','wikidata_living');
+The rock sparrow mainly forages on the ground. It eats seeds throughout the year and berries in autumn. In the spring its diet includes invertebrates, particularly caterpillars and grasshoppers. These are also fed to the young.','["rock sparrow", "passeridae sparrow"]',NULL,'done',1,'active',NULL,1,'2026-12-08T14:24:27.852578+00:00','2026-11-23T00:49:15.888532+00:00','wikidata_living');
 INSERT INTO "species" VALUES(1003,'Q752398','Vanellus indicus','Red-wattled lapwing','Red-wattled lapwing',0,55,5999,3.77815125038364385e+00,1.0,'The red-wattled lapwing (Vanellus indicus) is an Asian lapwing or large plover, a wader in the family Charadriidae. Like other lapwings they are ground birds that are incapable of perching. Their characteristic loud alarm calls are indicators of human or animal movements and the sounds have been variously rendered as did he do it or pity to do it leading to the colloquial name of did-he-do-it bird. Usually seen in pairs or small groups not far from water, they sometimes form large aggregations in the non-breeding season (winter). They nest in a ground scrape laying three to four camouflaged eggs. Adults near the nest fly around, diving at potential predators while calling noisily. The cryptically patterned chicks hatch and immediately follow their parents to feed, hiding by lying low on the ground or in the grass when threatened.
 
 == Description ==
@@ -38793,6 +38794,7 @@ INSERT INTO "facts" VALUES(50,1306,'Their diet is dominated by insects such as t
 INSERT INTO "facts" VALUES(51,1516,'Male European rock pipits sometimes enter a neighboring male''s territory to help repel an intruder, a cooperative behavior otherwise only known in African fiddler crabs.','male territorial cooperation','2026-12-07T13:06:36.292577+00:00');
 INSERT INTO "facts" VALUES(52,1442,'The inland taipan’s venom is considered the most toxic of any snake in the world, far more lethal drop‑for‑drop than any tested sea snake.','most toxic venom','2026-12-07T17:28:28.332238+00:00');
 INSERT INTO "facts" VALUES(53,1387,'The cochineal insect produces carminic acid, which makes up 17–24% of its dried weight and deters predation by other insects.','carminic acid deterrent','2026-12-08T00:00:27.428909+00:00');
+INSERT INTO "facts" VALUES(54,1002,'Both male and female rock sparrows display a bright yellow throat spot that signals attractiveness and social status during breeding.','yellow throat spot signaling','2026-12-08T14:24:27.852578+00:00');
 INSERT INTO "facts" VALUES(6,314,'Gharials swallow stones weighing up to 4.5 kg, likely to aid digestion or regulate buoyancy.','gastroliths for digestion buoyancy','2026-11-12T07:40:48.263826+00:00');
 INSERT INTO "facts" VALUES(7,460,'Aye-ayes tap on tree trunks up to eight times per second to locate insect larvae.','rapid tapping detection','2026-11-13T07:12:49.894904+00:00');
 INSERT INTO "facts" VALUES(8,288,'Elk can produce a high‑pitched bugle that reaches frequencies of up to 4000 Hz.','high frequency bugling','2026-11-13T18:01:02.536757+00:00');
@@ -38892,6 +38894,7 @@ INSERT INTO "topics" VALUES(181,1306,50,'The Hoary Fox That Lives On Bugs','the 
 INSERT INTO "topics" VALUES(182,1516,51,'Why the European Rock Pipit Helps Its Neighbor Defend Territory','why the european rock pipit helps its neighbor defend territory','reserved',0,0,'47826835025','2026-12-07T13:06:36.292577+00:00','2026-12-07T13:06:36.292577+00:00');
 INSERT INTO "topics" VALUES(183,1442,52,'Why the Inland Taipan Has the Deadliest Venom','why the inland taipan has the deadliest venom','reserved',0,0,'47879022425','2026-12-07T17:28:28.332238+00:00','2026-12-07T17:28:28.332238+00:00');
 INSERT INTO "topics" VALUES(184,1387,53,'Why the Cochineal Uses Toxic Acid To Ward Off Attackers','why the cochineal uses toxic acid to ward off attackers','reserved',0,0,'47949624558','2026-12-08T00:00:27.428909+00:00','2026-12-08T00:00:27.428909+00:00');
+INSERT INTO "topics" VALUES(185,1002,54,'How the Rock Sparrow''s yellow throat spot attracts mates','how the rock sparrow s yellow throat spot attracts mates','reserved',0,0,'48078854488','2026-12-08T14:24:27.852578+00:00','2026-12-08T14:24:27.852578+00:00');
 INSERT INTO "topics" VALUES(19,NULL,NULL,'The anglerfish that lures prey with its own light','the anglerfish that lures prey with its own light','published',0,1,NULL,'2026-09-22T21:02:01.525713+00:00','2026-09-22T21:02:01.525713+00:00');
 INSERT INTO "topics" VALUES(2,NULL,NULL,'How desert beetles harvest water from thin air','how desert beetles harvest water from thin air','published',0,1,NULL,'2026-09-19T10:32:49.577222+00:00','2026-09-19T10:32:49.577222+00:00');
 INSERT INTO "topics" VALUES(20,NULL,NULL,'Why dogs get jealous just like humans do','why dogs get jealous just like humans do','published',0,1,NULL,'2026-09-23T03:57:57.253491+00:00','2026-09-23T03:57:57.253491+00:00');
@@ -38981,7 +38984,7 @@ INSERT INTO "topics" VALUES(96,NULL,NULL,'Glowing Dragonfish: How Its Light Lure
 INSERT INTO "topics" VALUES(97,NULL,NULL,'Mossy Frog''s Toxic Skin: Nature''s Deadliest Defense','mossy frog s toxic skin nature s deadliest defense','published',0,1,NULL,'2026-10-18T09:51:26.748306+00:00','2026-10-18T09:51:26.748306+00:00');
 INSERT INTO "topics" VALUES(98,NULL,NULL,'How Gharial''s Needle‑Sharp Snout Slices Fish Instantly','how gharial s needle sharp snout slices fish instantly','published',0,1,NULL,'2026-10-18T14:07:52.138398+00:00','2026-10-18T14:07:52.138398+00:00');
 INSERT INTO "topics" VALUES(99,NULL,NULL,'Cheetah''s Secret Sprint Boost: How It Hits 70 MPH','cheetah s secret sprint boost how it hits 70 mph','published',0,1,NULL,'2026-10-18T18:16:00.393218+00:00','2026-10-18T18:16:00.393218+00:00');
-INSERT INTO "sqlite_sequence" VALUES('facts',53);
+INSERT INTO "sqlite_sequence" VALUES('facts',54);
 INSERT INTO "sqlite_sequence" VALUES('groups',18);
 INSERT INTO "sqlite_sequence" VALUES('species',1860);
-INSERT INTO "sqlite_sequence" VALUES('topics',184);
+INSERT INTO "sqlite_sequence" VALUES('topics',185);
