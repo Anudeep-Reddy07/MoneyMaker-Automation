@@ -2,6 +2,7 @@ import os
 import subprocess
 import sys
 import unittest
+import tempfile
 from pathlib import Path
 
 
@@ -11,6 +12,7 @@ SCRIPT = Path(__file__).resolve().parents[1] / "scripts" / "next_publish_slot.py
 class TestNextPublishSlot(unittest.TestCase):
     def run_script(self, now, slots=None, lead=None):
         env = os.environ.copy()
+        env["ANIMAL_DB_PATH"] = str(Path(tempfile.gettempdir()) / "missing-publish-slot-test" / "db.sqlite")
         env.pop("PUBLISH_SLOTS_IST", None)
         env.pop("PUBLISH_MIN_LEAD_MINUTES", None)
         if slots is not None:

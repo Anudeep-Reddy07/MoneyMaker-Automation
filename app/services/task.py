@@ -550,7 +550,8 @@ def generate_subtitle(task_id, params, video_script, sub_maker, audio_file):
         return ""
 
     if getattr(sub_maker, "kokoro", False):
-        if not voice.create_subtitle_fallback(
+        if not voice.create_kokoro_subtitle(
+            sub_maker=sub_maker,
             text=video_script,
             audio_file=audio_file,
             subtitle_file=subtitle_path,

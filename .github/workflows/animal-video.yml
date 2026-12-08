@@ -55,27 +55,6 @@ jobs:
           persist-credentials: true
           token: ${{ secrets.GITHUB_TOKEN }}
 
-      # ── Time-window gate ──────────────────────────────────────────────
-      # Skip the entire pipeline (no topic picked, no generation, no history
-      # written) when the run lands in the 12 AM–4 AM IST restricted window.
-      # Applies only to scheduled triggers; workflow_dispatch always proceeds.
-      - name: Check IST time window
-        id: time_check
-        run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            echo "skip_run=false" >> "$GITHUB_OUTPUT"
-            echo "Manual dispatch — time gate bypassed."
-            exit 0
-          fi
-          CURRENT_HOUR=$(TZ=Asia/Kolkata date +%H)
-          if [ "$CURRENT_HOUR" -ge 0 ] && [ "$CURRENT_HOUR" -lt 4 ]; then
-            echo "skip_run=true" >> "$GITHUB_OUTPUT"
-            echo "⏸️ Skipping run: restricted hours (12 AM–4 AM IST, current IST hour: $CURRENT_HOUR)"
-          else
-            echo "skip_run=false" >> "$GITHUB_OUTPUT"
-            echo "✓ Time gate passed (IST hour: $CURRENT_HOUR)"
-          fi
-
       - name: Set up Python 3.11
         uses: actions/setup-python@v5
         with:
@@ -126,8 +105,24 @@ jobs:
 
       - name: Restore animal DB
         id: restore_db
-        if: steps.time_check.outputs.skip_run != 'true'
         run: PYTHONPATH=scripts uv run python -m animal_topics.cli restore
+
+      - name: Check scheduled backlog
+        id: time_check
+        run: |
+          echo "skip_run=false" >> "$GITHUB_OUTPUT"
+          if [ "${{ github.event_name }}" != "schedule" ]; then
+            echo "Manual dispatch — backlog gate bypassed."
+            exit 0
+          fi
+          status=0
+          python scripts/next_publish_slot.py --check-backlog 30 || status=$?
+          if [ "$status" -eq 3 ]; then
+            echo "skip_run=true" >> "$GITHUB_OUTPUT"
+            echo "Skipping run: scheduled queue is full"
+          elif [ "$status" -ne 0 ]; then
+            exit "$status"
+          fi
 
       # ── Pick a topic ──────────────────────────────────────────────────
       - name: Pick video topic
@@ -183,7 +178,7 @@ jobs:
             --video-language en-US \
             --voice-name "kokoro:am_michael" \
             --video-aspect 9:16 \
-            --paragraph-number 3 \
+            --paragraph-number 2 \
             --video-count 1 \
             --bgm-type random \
             --bgm-volume 0.15 \
@@ -226,7 +221,7 @@ jobs:
         run: PYTHONPATH=scripts uv run python -m animal_topics.cli mark-generated --topic-id "$(cat $RUNNER_TEMP/animal_topic_id.txt)" --task-id "${{ steps.generate.outputs.task_id }}" --video-file "${{ steps.generate.outputs.video_file }}"
 
       - name: Set scheduled publish time
-        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.publish_timing == 'scheduled')
+        if: steps.time_check.outputs.skip_run != 'true' && steps.generate.outcome == 'success' && (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.publish_timing == 'scheduled'))
         run: |
           PUBLISH_AT_FILE="$RUNNER_TEMP/publish_at.txt"
           uv run python scripts/next_publish_slot.py > "$PUBLISH_AT_FILE"
@@ -275,6 +270,10 @@ jobs:
           echo "youtube_video_id=$YOUTUBE_VIDEO_ID" >> "$GITHUB_OUTPUT"
 
           echo "### 📤 Uploaded to YouTube" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Reserve scheduled publish slot
+        if: steps.upload.outcome == 'success' && env.YOUTUBE_PUBLISH_AT != ''
+        run: python scripts/next_publish_slot.py --reserve "$YOUTUBE_PUBLISH_AT"
 
       - name: Mark published
         if: steps.time_check.outputs.skip_run != 'true' && steps.generate.outputs.video_file != '' && hashFiles(format('{0}/animal_topic_id.txt', runner.temp)) != '' && steps.upload.outcome == 'success'

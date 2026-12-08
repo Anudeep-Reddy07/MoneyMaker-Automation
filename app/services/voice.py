@@ -438,6 +438,7 @@ def kokoro_tts(
 
             kokoro = Kokoro(model_path, voices_path)
             sentence_samples = []
+            sentence_texts = []
             sample_rate = None
             normalized_text = normalize_script_for_tts_and_subtitles(text)
             for sentence in split_kokoro_sentences(normalized_text):
@@ -449,6 +450,9 @@ def kokoro_tts(
                 )
                 samples = np.asarray(samples, dtype=np.float32).reshape(-1)
                 if samples.size:
+                    if sample_rate and sample_rate != current_sample_rate:
+                        raise RuntimeError("Kokoro sample rate changed between sentences")
+                    sentence_texts.append(sentence)
                     sentence_samples.append(samples)
                     sample_rate = current_sample_rate
 
@@ -459,9 +463,15 @@ def kokoro_tts(
                 max(int(sample_rate * 0.15), 1), dtype=sentence_samples[0].dtype
             )
             joined = []
+            sentence_timings = []
+            cursor = 0
             for index, samples in enumerate(sentence_samples):
                 if index:
                     joined.append(silence)
+                    cursor += len(silence)
+                start = cursor / sample_rate
+                cursor += len(samples)
+                sentence_timings.append((sentence_texts[index], start, cursor / sample_rate))
                 joined.append(samples)
             audio_samples = np.concatenate(joined)
 
@@ -496,6 +506,7 @@ def kokoro_tts(
                 sub_maker, normalized_text, duration
             )
             sub_maker.kokoro = True
+            sub_maker.sentence_timings = sentence_timings
             elapsed = time.monotonic() - started_at
             print("tts provider used: kokoro", file=sys.stderr)
             print(f"kokoro synthesis time: {elapsed:.2f}s", file=sys.stderr)
@@ -2008,6 +2019,40 @@ def normalize_script_for_tts_and_subtitles(text: str) -> str:
         if normalized[index + 1] != " ":
             chars.append(" ")
     return re.sub(r"\s+", " ", "".join(chars)).strip()
+
+
+def create_kokoro_subtitle(sub_maker, text, audio_file, subtitle_file) -> bool:
+    """Use measured sentence boundaries; interpolate only within each sentence."""
+    timings = getattr(sub_maker, "sentence_timings", None)
+    if not timings:
+        return create_subtitle_fallback(text, audio_file, subtitle_file)
+    formatter = _build_subtitle_formatter()
+    items = []
+    previous_end = 0
+    for sentence, start, end in timings:
+        words = sentence.split()
+        chunks = []
+        while words:
+            count = min(8, len(words))
+            commas = [i + 1 for i, word in enumerate(words[:count]) if word.endswith(",")]
+            if commas:
+                count = commas[-1]
+            chunks.append(" ".join(words[:count]))
+            words = words[count:]
+        total = sum(map(len, chunks))
+        start_ms, end_ms = round(start * 1000), round(end * 1000)
+        if not total or start_ms < previous_end or end_ms - start_ms < len(chunks):
+            raise ValueError("Invalid Kokoro sentence timing")
+        elapsed_chars = 0
+        cursor_ms = start_ms
+        for index, chunk in enumerate(chunks):
+            elapsed_chars += len(chunk)
+            boundary = round(start_ms + (end_ms - start_ms) * elapsed_chars / total)
+            boundary = min(end_ms - (len(chunks) - index - 1), max(cursor_ms + 1, boundary))
+            items.append(formatter(len(items) + 1, cursor_ms * 10000, boundary * 10000, chunk))
+            cursor_ms = boundary
+        previous_end = end_ms
+    return _write_subtitle_items(items, subtitle_file)
 
 
 def create_subtitle_fallback(
