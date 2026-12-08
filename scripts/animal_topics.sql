@@ -5192,7 +5192,7 @@ Sandhill cranes are mainly herbivorous, but eat various types of food, depending
 
 === Breeding ===
 Sandhill cranes raise one brood per year. In nonmigratory populations, laying begins between December and August. In migratory populations, laying usually begins in April or May. Both members of a breeding pair build the nest using plant material from the surrounding area. Nest sites are usually marshes, bogs, or swales, though occasionally on dry land. Females lay one to three (usually two) oval, dull brown eggs with reddish markings. Both parents incubate the eggs, for about 30 days. The chicks are precocial; they hatch covered in down, with their eyes open, and able to leave the nest within a day. The parents brood the chicks for up to three weeks after hatching, feeding them intensively for the first few weeks, then gradually less frequently until they reach independence at 9 to 10 months old.
-The chicks remain with their parents until one to two months before the parents lay the nex','["sandhill crane", "Great Plains", "migration"]',NULL,'done',1,'active',NULL,0,NULL,'2026-11-28T02:39:50.094720+00:00','wikidata_living');
+The chicks remain with their parents until one to two months before the parents lay the nex','["sandhill crane", "Great Plains", "migration"]',NULL,'done',1,'active',NULL,1,'2026-12-08T22:04:04.996993+00:00','2026-11-28T02:39:50.094720+00:00','wikidata_living');
 INSERT INTO "species" VALUES(1277,'Q503989','Nymphalis antiopa','camberwell beauty','Nymphalis antiopa',0,50,7940,3.89987519602101073e+00,1.0,'Nymphalis antiopa, known as the mourning cloak in North America and the Camberwell beauty in Britain, is a large butterfly native to Eurasia and North America. The immature form of this species is sometimes known as the spiny elm caterpillar. Other older names for this species include grand surprise and white petticoat. A powerful flier, this species is sometimes found in areas far from its usual range during migration.
 These butterflies have a lifespan of 11 to 12 months, one of the longest lifespans for any butterfly. It is the state insect of the U.S. state of Montana, adopted in 2001.
 
@@ -38797,6 +38797,7 @@ INSERT INTO "facts" VALUES(53,1387,'The cochineal insect produces carminic acid,
 INSERT INTO "facts" VALUES(54,1002,'Both male and female rock sparrows display a bright yellow throat spot that signals attractiveness and social status during breeding.','yellow throat spot signaling','2026-12-08T14:24:27.852578+00:00');
 INSERT INTO "facts" VALUES(55,1128,'Red-footed boobies may travel hundreds of kilometers from land on multi‑day foraging trips.','long foraging trips','2026-12-08T17:04:39.933265+00:00');
 INSERT INTO "facts" VALUES(56,1623,'Danish houting are anadromous, living most of their adult life in coastal waters before migrating into rivers to breed.','danish houting anadromous life','2026-12-08T20:15:57.968081+00:00');
+INSERT INTO "facts" VALUES(57,1276,'Sandhill crane chicks are precocial, hatching covered in down with eyes open and can leave the nest within a day.','precocial chicks leave nest','2026-12-08T22:04:04.996993+00:00');
 INSERT INTO "facts" VALUES(6,314,'Gharials swallow stones weighing up to 4.5 kg, likely to aid digestion or regulate buoyancy.','gastroliths for digestion buoyancy','2026-11-12T07:40:48.263826+00:00');
 INSERT INTO "facts" VALUES(7,460,'Aye-ayes tap on tree trunks up to eight times per second to locate insect larvae.','rapid tapping detection','2026-11-13T07:12:49.894904+00:00');
 INSERT INTO "facts" VALUES(8,288,'Elk can produce a high‑pitched bugle that reaches frequencies of up to 4000 Hz.','high frequency bugling','2026-11-13T18:01:02.536757+00:00');
@@ -38899,6 +38900,7 @@ INSERT INTO "topics" VALUES(184,1387,53,'Why the Cochineal Uses Toxic Acid To Wa
 INSERT INTO "topics" VALUES(185,1002,54,'How the Rock Sparrow''s yellow throat spot attracts mates','how the rock sparrow s yellow throat spot attracts mates','reserved',0,0,'48078854488','2026-12-08T14:24:27.852578+00:00','2026-12-08T14:24:27.852578+00:00');
 INSERT INTO "topics" VALUES(186,1128,55,'The Red-Footed Booby That Journeys Hundreds of Kilometers','the red footed booby that journeys hundreds of kilometers','reserved',0,0,'48113707252','2026-12-08T17:04:39.933265+00:00','2026-12-08T17:04:39.933265+00:00');
 INSERT INTO "topics" VALUES(187,1623,56,'Why the Lavaret''s Danish Houting Is Anadromous','why the lavaret s danish houting is anadromous','reserved',0,0,'48151611853','2026-12-08T20:15:57.968081+00:00','2026-12-08T20:15:57.968081+00:00');
+INSERT INTO "topics" VALUES(188,1276,57,'The Amazing Precocial Nature Of Sandhill Crane Chicks','the amazing precocial nature of sandhill crane chicks','reserved',0,0,'48172120211','2026-12-08T22:04:04.996993+00:00','2026-12-08T22:04:04.996993+00:00');
 INSERT INTO "topics" VALUES(19,NULL,NULL,'The anglerfish that lures prey with its own light','the anglerfish that lures prey with its own light','published',0,1,NULL,'2026-09-22T21:02:01.525713+00:00','2026-09-22T21:02:01.525713+00:00');
 INSERT INTO "topics" VALUES(2,NULL,NULL,'How desert beetles harvest water from thin air','how desert beetles harvest water from thin air','published',0,1,NULL,'2026-09-19T10:32:49.577222+00:00','2026-09-19T10:32:49.577222+00:00');
 INSERT INTO "topics" VALUES(20,NULL,NULL,'Why dogs get jealous just like humans do','why dogs get jealous just like humans do','published',0,1,NULL,'2026-09-23T03:57:57.253491+00:00','2026-09-23T03:57:57.253491+00:00');
@@ -38988,7 +38990,7 @@ INSERT INTO "topics" VALUES(96,NULL,NULL,'Glowing Dragonfish: How Its Light Lure
 INSERT INTO "topics" VALUES(97,NULL,NULL,'Mossy Frog''s Toxic Skin: Nature''s Deadliest Defense','mossy frog s toxic skin nature s deadliest defense','published',0,1,NULL,'2026-10-18T09:51:26.748306+00:00','2026-10-18T09:51:26.748306+00:00');
 INSERT INTO "topics" VALUES(98,NULL,NULL,'How Gharial''s Needle‑Sharp Snout Slices Fish Instantly','how gharial s needle sharp snout slices fish instantly','published',0,1,NULL,'2026-10-18T14:07:52.138398+00:00','2026-10-18T14:07:52.138398+00:00');
 INSERT INTO "topics" VALUES(99,NULL,NULL,'Cheetah''s Secret Sprint Boost: How It Hits 70 MPH','cheetah s secret sprint boost how it hits 70 mph','published',0,1,NULL,'2026-10-18T18:16:00.393218+00:00','2026-10-18T18:16:00.393218+00:00');
-INSERT INTO "sqlite_sequence" VALUES('facts',56);
+INSERT INTO "sqlite_sequence" VALUES('facts',57);
 INSERT INTO "sqlite_sequence" VALUES('groups',18);
 INSERT INTO "sqlite_sequence" VALUES('species',1860);
-INSERT INTO "sqlite_sequence" VALUES('topics',187);
+INSERT INTO "sqlite_sequence" VALUES('topics',188);
