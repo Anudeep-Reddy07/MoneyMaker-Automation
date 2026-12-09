@@ -14,7 +14,7 @@ INSERT INTO "meta" VALUES('legacy_migrated','1');
 INSERT INTO "meta" VALUES('living_min_sitelinks','20');
 INSERT INTO "meta" VALUES('living_offset','2466');
 INSERT INTO "meta" VALUES('name_fix_v1','1');
-INSERT INTO "meta" VALUES('publish_slots_taken','2026-12-09T05:00:00Z,2026-12-09T07:30:00Z,2026-12-09T10:00:00Z,2026-12-09T12:30:00Z');
+INSERT INTO "meta" VALUES('publish_slots_taken','');
 INSERT INTO "meta" VALUES('text_refresh_v1','1');
 INSERT INTO "meta" VALUES('wishlist_unresolved','[]');
 INSERT INTO "groups" VALUES(1,'Mammal','class');
@@ -13193,7 +13193,7 @@ INSERT INTO "species" VALUES(1692,'Q531601','Corallium rubrum','Precious coral',
 Red corals grow on rocky sea bottom with low sedimentation, typically in dark environments—either in the depths or in dark caverns or crevices.  The first species to be described, C. rubrum (formerly Gorgonia nobilis), is found mainly in the Mediterranean Sea.  It grows at depths from 10 to 300 meters below sea level, although the shallower of these habitats have been largely depleted by harvesting.  In the underwater caves of Alghero, Sardinia (the "Coral Riviera"), it grows at depth from 4 to 35 meters.  The same species is also found at Atlantic sites near the Strait of Gibraltar, at the Cape Verde Islands and off the coast of southern Portugal. Other Corallium species are native to the western Pacific, notably around Japan and Taiwan; these occur at depths of 350 to 1500 meters below sea level in areas with strong currents.
 
 == Anatomy ==
-In common with other Octocorallia, red corals have the shape of small leafless bushes and grow up to a meter in height. Their valuable skeleton is composed of intermeshed spicules of hard calcium carbonate, colored in shades of red by carotenoid pigments.  In living specimens, the skeletal branches are overlaid with soft bright red integument, from which numerous retractable white polyps protrude.  The polyps exhibit octameric radial symmetry.','["precious coral", "red coral jewelry", "marine reef"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-06T01:40:25.563265+00:00','wikidata_living');
+In common with other Octocorallia, red corals have the shape of small leafless bushes and grow up to a meter in height. Their valuable skeleton is composed of intermeshed spicules of hard calcium carbonate, colored in shades of red by carotenoid pigments.  In living specimens, the skeletal branches are overlaid with soft bright red integument, from which numerous retractable white polyps protrude.  The polyps exhibit octameric radial symmetry.','["precious coral", "red coral jewelry", "marine reef"]',NULL,'done',1,'active',NULL,1,'2026-12-09T16:26:29.139099+00:00','2026-12-06T01:40:25.563265+00:00','wikidata_living');
 INSERT INTO "species" VALUES(1693,'Q568512','Terpsiphone paradisi','Indian paradise flycatcher','Indian paradise flycatcher',0,45,5086,3.70646173763135466e+00,1.0,'The Indian paradise flycatcher (Terpsiphone paradisi) is a medium-sized passerine bird in the monarch flycatcher family, Monarchidae. As the global population is considered stable, it has been listed as Least Concern on the IUCN Red List since 2004. It is native to the Indian subcontinent, with resident and breeding populations in most of Bangladesh, India and Sri Lanka, as well as parts of Afghanistan, Bhutan, China, Myanmar, Nepal, Pakistan, Tajikistan and Turkmenistan.
 The Indian paradise flycatcher has a length of 20–50 cm (7.9–19.7 in) from beak to tail. Males have elongated central tail feathers, and a black and rufous plumage in some populations, while others have white plumage. Females are short-tailed with rufous wings and a black head. Indian paradise flycatchers feed on insects, including grasshoppers, butterflies and praying mantises, as well as flies. The Indian paradise fly
 
@@ -39945,6 +39945,7 @@ INSERT INTO "facts" VALUES(54,1002,'Both male and female rock sparrows display a
 INSERT INTO "facts" VALUES(55,1128,'Red-footed boobies may travel hundreds of kilometers from land on multi‑day foraging trips.','long foraging trips','2026-12-08T17:04:39.933265+00:00');
 INSERT INTO "facts" VALUES(56,1623,'Danish houting are anadromous, living most of their adult life in coastal waters before migrating into rivers to breed.','danish houting anadromous life','2026-12-08T20:15:57.968081+00:00');
 INSERT INTO "facts" VALUES(57,1276,'Sandhill crane chicks are precocial, hatching covered in down with eyes open and can leave the nest within a day.','precocial chicks leave nest','2026-12-08T22:04:04.996993+00:00');
+INSERT INTO "facts" VALUES(58,1692,'Precious coral polyps can retract into their skeletons when threatened.','retractable polyps','2026-12-09T16:26:29.139099+00:00');
 INSERT INTO "facts" VALUES(6,314,'Gharials swallow stones weighing up to 4.5 kg, likely to aid digestion or regulate buoyancy.','gastroliths for digestion buoyancy','2026-11-12T07:40:48.263826+00:00');
 INSERT INTO "facts" VALUES(7,460,'Aye-ayes tap on tree trunks up to eight times per second to locate insect larvae.','rapid tapping detection','2026-11-13T07:12:49.894904+00:00');
 INSERT INTO "facts" VALUES(8,288,'Elk can produce a high‑pitched bugle that reaches frequencies of up to 4000 Hz.','high frequency bugling','2026-11-13T18:01:02.536757+00:00');
@@ -40048,6 +40049,7 @@ INSERT INTO "topics" VALUES(185,1002,54,'How the Rock Sparrow''s yellow throat s
 INSERT INTO "topics" VALUES(186,1128,55,'The Red-Footed Booby That Journeys Hundreds of Kilometers','the red footed booby that journeys hundreds of kilometers','reserved',0,0,'48113707252','2026-12-08T17:04:39.933265+00:00','2026-12-08T17:04:39.933265+00:00');
 INSERT INTO "topics" VALUES(187,1623,56,'Why the Lavaret''s Danish Houting Is Anadromous','why the lavaret s danish houting is anadromous','reserved',0,0,'48151611853','2026-12-08T20:15:57.968081+00:00','2026-12-08T20:15:57.968081+00:00');
 INSERT INTO "topics" VALUES(188,1276,57,'The Amazing Precocial Nature Of Sandhill Crane Chicks','the amazing precocial nature of sandhill crane chicks','reserved',0,0,'48172120211','2026-12-08T22:04:04.996993+00:00','2026-12-08T22:04:04.996993+00:00');
+INSERT INTO "topics" VALUES(189,1692,58,'Why Precious Coral Polyps Retract Instantly for Protection','why precious coral polyps retract instantly for protection','reserved',0,0,'48348870615','2026-12-09T16:26:29.139099+00:00','2026-12-09T16:26:29.139099+00:00');
 INSERT INTO "topics" VALUES(19,NULL,NULL,'The anglerfish that lures prey with its own light','the anglerfish that lures prey with its own light','published',0,1,NULL,'2026-09-22T21:02:01.525713+00:00','2026-09-22T21:02:01.525713+00:00');
 INSERT INTO "topics" VALUES(2,NULL,NULL,'How desert beetles harvest water from thin air','how desert beetles harvest water from thin air','published',0,1,NULL,'2026-09-19T10:32:49.577222+00:00','2026-09-19T10:32:49.577222+00:00');
 INSERT INTO "topics" VALUES(20,NULL,NULL,'Why dogs get jealous just like humans do','why dogs get jealous just like humans do','published',0,1,NULL,'2026-09-23T03:57:57.253491+00:00','2026-09-23T03:57:57.253491+00:00');
@@ -40137,7 +40139,7 @@ INSERT INTO "topics" VALUES(96,NULL,NULL,'Glowing Dragonfish: How Its Light Lure
 INSERT INTO "topics" VALUES(97,NULL,NULL,'Mossy Frog''s Toxic Skin: Nature''s Deadliest Defense','mossy frog s toxic skin nature s deadliest defense','published',0,1,NULL,'2026-10-18T09:51:26.748306+00:00','2026-10-18T09:51:26.748306+00:00');
 INSERT INTO "topics" VALUES(98,NULL,NULL,'How Gharial''s Needle‑Sharp Snout Slices Fish Instantly','how gharial s needle sharp snout slices fish instantly','published',0,1,NULL,'2026-10-18T14:07:52.138398+00:00','2026-10-18T14:07:52.138398+00:00');
 INSERT INTO "topics" VALUES(99,NULL,NULL,'Cheetah''s Secret Sprint Boost: How It Hits 70 MPH','cheetah s secret sprint boost how it hits 70 mph','published',0,1,NULL,'2026-10-18T18:16:00.393218+00:00','2026-10-18T18:16:00.393218+00:00');
-INSERT INTO "sqlite_sequence" VALUES('facts',57);
+INSERT INTO "sqlite_sequence" VALUES('facts',58);
 INSERT INTO "sqlite_sequence" VALUES('groups',18);
 INSERT INTO "sqlite_sequence" VALUES('species',1920);
-INSERT INTO "sqlite_sequence" VALUES('topics',188);
+INSERT INTO "sqlite_sequence" VALUES('topics',189);
