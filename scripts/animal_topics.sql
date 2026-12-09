@@ -4778,7 +4778,7 @@ Antunes, Miguel Telles; Mateus, Octávio (2003). "Dinosaurs of Portugal". Compte
 
 
 == External links ==
-Dinosaurs of Lourinhã, Portugal','["museum dinosaur skeleton", "Late Jurassic theropod"]',NULL,'done',1,'active',NULL,0,NULL,'2026-11-27T02:50:24.086611+00:00','wikidata_extinct');
+Dinosaurs of Lourinhã, Portugal','["museum dinosaur skeleton", "Late Jurassic theropod"]',NULL,'done',1,'active',NULL,1,'2026-12-09T23:21:53.324708+00:00','2026-11-27T02:50:24.086611+00:00','wikidata_extinct');
 INSERT INTO "species" VALUES(1252,'Q1737353','Hoplodactylus delcourti','Gigarcanum','Gigarcanum',1,20,8619,3.93550726582471277e+00,1.0,'Gigarcanum delcourti, formerly Hoplodactylus delcourti, is an extinct species of gecko in the family Diplodactylidae. It is the largest known of all geckos, with a snout-to-vent length (SVL) of 37 cm (14.6 in) and an overall length (including tail) of at least 60 cm (23.6 in). It is only known from a single taxidermied specimen collected in the 19th century that was rediscovered unlabelled in a museum in France. The origin of the specimen was undocumented. While originally suggested to have been from New Zealand and the kawekaweau of Māori oral tradition, DNA evidence from the specimen suggests that it originates from New Caledonia.
 
 == Description ==
@@ -39948,6 +39948,7 @@ INSERT INTO "facts" VALUES(57,1276,'Sandhill crane chicks are precocial, hatchin
 INSERT INTO "facts" VALUES(58,1692,'Precious coral polyps can retract into their skeletons when threatened.','retractable polyps','2026-12-09T16:26:29.139099+00:00');
 INSERT INTO "facts" VALUES(59,632,'The American flamingo’s specialized beak has hooked shape and lamellae that filter tiny crustaceans, molluscs, worms and insects from the water.','specialized filter beak','2026-12-09T19:20:06.722670+00:00');
 INSERT INTO "facts" VALUES(6,314,'Gharials swallow stones weighing up to 4.5 kg, likely to aid digestion or regulate buoyancy.','gastroliths for digestion buoyancy','2026-11-12T07:40:48.263826+00:00');
+INSERT INTO "facts" VALUES(60,1251,'Lourinhanosaurus was the first theropod dinosaur proven to have swallowed gastroliths, using stones to aid digestion.','first theropod gastroliths','2026-12-09T23:21:53.324708+00:00');
 INSERT INTO "facts" VALUES(7,460,'Aye-ayes tap on tree trunks up to eight times per second to locate insect larvae.','rapid tapping detection','2026-11-13T07:12:49.894904+00:00');
 INSERT INTO "facts" VALUES(8,288,'Elk can produce a high‑pitched bugle that reaches frequencies of up to 4000 Hz.','high frequency bugling','2026-11-13T18:01:02.536757+00:00');
 INSERT INTO "facts" VALUES(9,414,'Bagaceratops retained a fairly primitive overall anatomy despite appearing late in the dinosaur era.','primitive anatomy late','2026-11-14T06:59:04.688754+00:00');
@@ -40053,6 +40054,7 @@ INSERT INTO "topics" VALUES(188,1276,57,'The Amazing Precocial Nature Of Sandhil
 INSERT INTO "topics" VALUES(189,1692,58,'Why Precious Coral Polyps Retract Instantly for Protection','why precious coral polyps retract instantly for protection','reserved',0,0,'48348870615','2026-12-09T16:26:29.139099+00:00','2026-12-09T16:26:29.139099+00:00');
 INSERT INTO "topics" VALUES(19,NULL,NULL,'The anglerfish that lures prey with its own light','the anglerfish that lures prey with its own light','published',0,1,NULL,'2026-09-22T21:02:01.525713+00:00','2026-09-22T21:02:01.525713+00:00');
 INSERT INTO "topics" VALUES(190,632,59,'How the American Flamingo''s Beak Filters Tiny Aquatic Creatures','how the american flamingo s beak filters tiny aquatic creatures','reserved',0,0,'48384517831','2026-12-09T19:20:06.722670+00:00','2026-12-09T19:20:06.722670+00:00');
+INSERT INTO "topics" VALUES(191,1251,60,'Why the Prehistoric Lourinhanosaurus Swallowed Stones','why the prehistoric lourinhanosaurus swallowed stones','reserved',0,0,'48429631250','2026-12-09T23:21:53.324708+00:00','2026-12-09T23:21:53.324708+00:00');
 INSERT INTO "topics" VALUES(2,NULL,NULL,'How desert beetles harvest water from thin air','how desert beetles harvest water from thin air','published',0,1,NULL,'2026-09-19T10:32:49.577222+00:00','2026-09-19T10:32:49.577222+00:00');
 INSERT INTO "topics" VALUES(20,NULL,NULL,'Why dogs get jealous just like humans do','why dogs get jealous just like humans do','published',0,1,NULL,'2026-09-23T03:57:57.253491+00:00','2026-09-23T03:57:57.253491+00:00');
 INSERT INTO "topics" VALUES(21,NULL,NULL,'How Arctic foxes survive minus 50 degrees','how arctic foxes survive minus 50 degrees','published',0,1,NULL,'2026-09-23T04:55:39.894103+00:00','2026-09-23T04:55:39.894103+00:00');
@@ -40141,7 +40143,7 @@ INSERT INTO "topics" VALUES(96,NULL,NULL,'Glowing Dragonfish: How Its Light Lure
 INSERT INTO "topics" VALUES(97,NULL,NULL,'Mossy Frog''s Toxic Skin: Nature''s Deadliest Defense','mossy frog s toxic skin nature s deadliest defense','published',0,1,NULL,'2026-10-18T09:51:26.748306+00:00','2026-10-18T09:51:26.748306+00:00');
 INSERT INTO "topics" VALUES(98,NULL,NULL,'How Gharial''s Needle‑Sharp Snout Slices Fish Instantly','how gharial s needle sharp snout slices fish instantly','published',0,1,NULL,'2026-10-18T14:07:52.138398+00:00','2026-10-18T14:07:52.138398+00:00');
 INSERT INTO "topics" VALUES(99,NULL,NULL,'Cheetah''s Secret Sprint Boost: How It Hits 70 MPH','cheetah s secret sprint boost how it hits 70 mph','published',0,1,NULL,'2026-10-18T18:16:00.393218+00:00','2026-10-18T18:16:00.393218+00:00');
-INSERT INTO "sqlite_sequence" VALUES('facts',59);
+INSERT INTO "sqlite_sequence" VALUES('facts',60);
 INSERT INTO "sqlite_sequence" VALUES('groups',18);
 INSERT INTO "sqlite_sequence" VALUES('species',1920);
-INSERT INTO "sqlite_sequence" VALUES('topics',190);
+INSERT INTO "sqlite_sequence" VALUES('topics',191);
