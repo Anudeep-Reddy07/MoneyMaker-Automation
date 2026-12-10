@@ -14,7 +14,7 @@ INSERT INTO "meta" VALUES('legacy_migrated','1');
 INSERT INTO "meta" VALUES('living_min_sitelinks','20');
 INSERT INTO "meta" VALUES('living_offset','2524');
 INSERT INTO "meta" VALUES('name_fix_v1','1');
-INSERT INTO "meta" VALUES('publish_slots_taken','2026-12-10T05:00:00Z,2026-12-10T07:30:00Z,2026-12-10T10:00:00Z,2026-12-10T12:30:00Z');
+INSERT INTO "meta" VALUES('publish_slots_taken','');
 INSERT INTO "meta" VALUES('text_refresh_v1','1');
 INSERT INTO "meta" VALUES('wishlist_unresolved','[]');
 INSERT INTO "groups" VALUES(1,'Mammal','class');
@@ -32110,7 +32110,7 @@ The maximum lifespan of the capybara is 8 to 10 years. In the wild, however, cap
 
 == Social organization ==
 Capybaras are gregarious. While they sometimes live solitarily, they are more commonly found in groups of around 10–20 individuals, with two to four adult males, four to seven adult females, and the remainder juveniles. Capybara groups can consist of as many as 50 or 100 individuals during the dry season when the animals gather around available water sources. Males establish social bonds, dominance, or general group consensus. They can make dog-like barks when threatened or when females are herding young.
-Capybaras have two types of scent glands: a morrillo, located on the snout, and anal glands. Both sexes have these glands, but males have much larger morrillos and use their anal glands more frequently. The anal glands of males are also lined with detachable hairs. A crystalline form of scent secretion is coated on these hairs and is released when in contact with objects such as plants.','["capybara", "guinea pig", "nutria"]',NULL,'done',1,'active',NULL,0,NULL,'2026-11-01T17:18:51.118831+00:00','wikidata_living');
+Capybaras have two types of scent glands: a morrillo, located on the snout, and anal glands. Both sexes have these glands, but males have much larger morrillos and use their anal glands more frequently. The anal glands of males are also lined with detachable hairs. A crystalline form of scent secretion is coated on these hairs and is released when in contact with objects such as plants.','["capybara", "guinea pig", "nutria"]',NULL,'done',1,'active',NULL,1,'2026-12-10T18:00:11.996156+00:00','2026-11-01T17:18:51.118831+00:00','wikidata_living');
 INSERT INTO "species" VALUES(870,'Q214281','Perisoreus infaustus','Siberian jay','Siberian jay',0,57,6321,3.80085449150356069e+00,1.0,'The Siberian jay (Perisoreus infaustus) is a small jay with a widespread distribution within the coniferous forests in North Eurasia. It has grey-brown plumage with a darker brown crown and a paler throat. It is rusty-red in a panel near the wing-bend, on the undertail coverts and on the sides of the tail. The sexes are similar. Although its habitat is being fragmented, it is a common bird with a very wide range so the International Union for Conservation of Nature has assessed its conservation status as being of "least concern".
 
 == Description ==
@@ -41075,6 +41075,7 @@ INSERT INTO "facts" VALUES(59,632,'The American flamingo’s specialized beak ha
 INSERT INTO "facts" VALUES(6,314,'Gharials swallow stones weighing up to 4.5 kg, likely to aid digestion or regulate buoyancy.','gastroliths for digestion buoyancy','2026-11-12T07:40:48.263826+00:00');
 INSERT INTO "facts" VALUES(60,1251,'Lourinhanosaurus was the first theropod dinosaur proven to have swallowed gastroliths, using stones to aid digestion.','first theropod gastroliths','2026-12-09T23:21:53.324708+00:00');
 INSERT INTO "facts" VALUES(61,676,'The margay can rotate its ankles up to 180 degrees, allowing it to grasp branches with both its fore and hind paws.','ankle rotation ability','2026-12-10T01:05:43.302667+00:00');
+INSERT INTO "facts" VALUES(62,87,'Capybaras practice autocoprophagy, eating their own feces to acquire gut bacteria for digesting cellulose.','autocoprophagy for digestion','2026-12-10T18:00:11.996156+00:00');
 INSERT INTO "facts" VALUES(7,460,'Aye-ayes tap on tree trunks up to eight times per second to locate insect larvae.','rapid tapping detection','2026-11-13T07:12:49.894904+00:00');
 INSERT INTO "facts" VALUES(8,288,'Elk can produce a high‑pitched bugle that reaches frequencies of up to 4000 Hz.','high frequency bugling','2026-11-13T18:01:02.536757+00:00');
 INSERT INTO "facts" VALUES(9,414,'Bagaceratops retained a fairly primitive overall anatomy despite appearing late in the dinosaur era.','primitive anatomy late','2026-11-14T06:59:04.688754+00:00');
@@ -41182,6 +41183,7 @@ INSERT INTO "topics" VALUES(19,NULL,NULL,'The anglerfish that lures prey with it
 INSERT INTO "topics" VALUES(190,632,59,'How the American Flamingo''s Beak Filters Tiny Aquatic Creatures','how the american flamingo s beak filters tiny aquatic creatures','reserved',0,0,'48384517831','2026-12-09T19:20:06.722670+00:00','2026-12-09T19:20:06.722670+00:00');
 INSERT INTO "topics" VALUES(191,1251,60,'Why the Prehistoric Lourinhanosaurus Swallowed Stones','why the prehistoric lourinhanosaurus swallowed stones','reserved',0,0,'48429631250','2026-12-09T23:21:53.324708+00:00','2026-12-09T23:21:53.324708+00:00');
 INSERT INTO "topics" VALUES(192,676,61,'Why the Margay Can Grip Branches With Its Feet','why the margay can grip branches with its feet','reserved',0,0,'48445349172','2026-12-10T01:05:43.302667+00:00','2026-12-10T01:05:43.302667+00:00');
+INSERT INTO "topics" VALUES(193,87,62,'How the Capybara Eats Its Own Poop','how the capybara eats its own poop','reserved',0,0,'48610466049','2026-12-10T18:00:11.996156+00:00','2026-12-10T18:00:11.996156+00:00');
 INSERT INTO "topics" VALUES(2,NULL,NULL,'How desert beetles harvest water from thin air','how desert beetles harvest water from thin air','published',0,1,NULL,'2026-09-19T10:32:49.577222+00:00','2026-09-19T10:32:49.577222+00:00');
 INSERT INTO "topics" VALUES(20,NULL,NULL,'Why dogs get jealous just like humans do','why dogs get jealous just like humans do','published',0,1,NULL,'2026-09-23T03:57:57.253491+00:00','2026-09-23T03:57:57.253491+00:00');
 INSERT INTO "topics" VALUES(21,NULL,NULL,'How Arctic foxes survive minus 50 degrees','how arctic foxes survive minus 50 degrees','published',0,1,NULL,'2026-09-23T04:55:39.894103+00:00','2026-09-23T04:55:39.894103+00:00');
@@ -41270,7 +41272,7 @@ INSERT INTO "topics" VALUES(96,NULL,NULL,'Glowing Dragonfish: How Its Light Lure
 INSERT INTO "topics" VALUES(97,NULL,NULL,'Mossy Frog''s Toxic Skin: Nature''s Deadliest Defense','mossy frog s toxic skin nature s deadliest defense','published',0,1,NULL,'2026-10-18T09:51:26.748306+00:00','2026-10-18T09:51:26.748306+00:00');
 INSERT INTO "topics" VALUES(98,NULL,NULL,'How Gharial''s Needle‑Sharp Snout Slices Fish Instantly','how gharial s needle sharp snout slices fish instantly','published',0,1,NULL,'2026-10-18T14:07:52.138398+00:00','2026-10-18T14:07:52.138398+00:00');
 INSERT INTO "topics" VALUES(99,NULL,NULL,'Cheetah''s Secret Sprint Boost: How It Hits 70 MPH','cheetah s secret sprint boost how it hits 70 mph','published',0,1,NULL,'2026-10-18T18:16:00.393218+00:00','2026-10-18T18:16:00.393218+00:00');
-INSERT INTO "sqlite_sequence" VALUES('facts',61);
+INSERT INTO "sqlite_sequence" VALUES('facts',62);
 INSERT INTO "sqlite_sequence" VALUES('groups',18);
 INSERT INTO "sqlite_sequence" VALUES('species',1980);
-INSERT INTO "sqlite_sequence" VALUES('topics',192);
+INSERT INTO "sqlite_sequence" VALUES('topics',193);
