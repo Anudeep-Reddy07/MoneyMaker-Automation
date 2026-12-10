@@ -27243,7 +27243,7 @@ Dietary studies (based on stomach-content and fecal analyses) have shown that th
 
 === Reproduction and lifecycle ===
 Female margays are in estrus for four to ten days over a cycle of 32 to 36 days, during which they attract males with a long, moaning call. The male responds by yelping or making trilling sounds, and also by rapidly shaking his head from side to side, a behavior not seen in any other cat species. Copulation lasts up to sixty seconds and is similar to that of domestic cats; it takes place primarily in the trees and occurs several times while the female is in heat. Unlike other felids, margays are not induced ovulators.
-Gestation lasts about 80 days and generally results in the birth of a single kitten (very rarely, there are two), usually between March and June. Kittens weigh 85 to 170 g (3.0 to 6.0 oz) at birth. This is relatively large for a small cat and is probably related to the long gestation period. The kittens open their eyes at around two weeks of age and begin to eat solid food','["margay", "forest cat", "leopard"]',NULL,'done',1,'active',NULL,0,NULL,'2026-11-18T02:24:54.911987+00:00','wikidata_living');
+Gestation lasts about 80 days and generally results in the birth of a single kitten (very rarely, there are two), usually between March and June. Kittens weigh 85 to 170 g (3.0 to 6.0 oz) at birth. This is relatively large for a small cat and is probably related to the long gestation period. The kittens open their eyes at around two weeks of age and begin to eat solid food','["margay", "forest cat", "leopard"]',NULL,'done',1,'active',NULL,1,'2026-12-10T01:05:43.302667+00:00','2026-11-18T02:24:54.911987+00:00','wikidata_living');
 INSERT INTO "species" VALUES(677,'Q193469','Budorcas taxicolor','Takin','Takin',0,63,26450,4.42244209551193723e+00,1.0,'The takin (Budorcas taxicolor);  is a large species of ungulate of the subfamily Caprinae found in the eastern Himalayas. It includes three subspecies, the Mishmi takin (B. t. taxicolor), the golden takin (B. t. bedfordi), and the Bhutan takin (B. t. whitei), and is closely related to the Tibetan (or Sichuan) takin (B. tibetana).
 Whilst the takin has in the past been placed together with the muskox in the tribe Ovibovini, more recent mitochondrial research shows a closer relationship to Ovis (sheep). Its physical similarity to the muskox is therefore an example of convergent evolution. 
 The takin is the national animal of Bhutan.
@@ -39949,6 +39949,7 @@ INSERT INTO "facts" VALUES(58,1692,'Precious coral polyps can retract into their
 INSERT INTO "facts" VALUES(59,632,'The American flamingo’s specialized beak has hooked shape and lamellae that filter tiny crustaceans, molluscs, worms and insects from the water.','specialized filter beak','2026-12-09T19:20:06.722670+00:00');
 INSERT INTO "facts" VALUES(6,314,'Gharials swallow stones weighing up to 4.5 kg, likely to aid digestion or regulate buoyancy.','gastroliths for digestion buoyancy','2026-11-12T07:40:48.263826+00:00');
 INSERT INTO "facts" VALUES(60,1251,'Lourinhanosaurus was the first theropod dinosaur proven to have swallowed gastroliths, using stones to aid digestion.','first theropod gastroliths','2026-12-09T23:21:53.324708+00:00');
+INSERT INTO "facts" VALUES(61,676,'The margay can rotate its ankles up to 180 degrees, allowing it to grasp branches with both its fore and hind paws.','ankle rotation ability','2026-12-10T01:05:43.302667+00:00');
 INSERT INTO "facts" VALUES(7,460,'Aye-ayes tap on tree trunks up to eight times per second to locate insect larvae.','rapid tapping detection','2026-11-13T07:12:49.894904+00:00');
 INSERT INTO "facts" VALUES(8,288,'Elk can produce a high‑pitched bugle that reaches frequencies of up to 4000 Hz.','high frequency bugling','2026-11-13T18:01:02.536757+00:00');
 INSERT INTO "facts" VALUES(9,414,'Bagaceratops retained a fairly primitive overall anatomy despite appearing late in the dinosaur era.','primitive anatomy late','2026-11-14T06:59:04.688754+00:00');
@@ -40055,6 +40056,7 @@ INSERT INTO "topics" VALUES(189,1692,58,'Why Precious Coral Polyps Retract Insta
 INSERT INTO "topics" VALUES(19,NULL,NULL,'The anglerfish that lures prey with its own light','the anglerfish that lures prey with its own light','published',0,1,NULL,'2026-09-22T21:02:01.525713+00:00','2026-09-22T21:02:01.525713+00:00');
 INSERT INTO "topics" VALUES(190,632,59,'How the American Flamingo''s Beak Filters Tiny Aquatic Creatures','how the american flamingo s beak filters tiny aquatic creatures','reserved',0,0,'48384517831','2026-12-09T19:20:06.722670+00:00','2026-12-09T19:20:06.722670+00:00');
 INSERT INTO "topics" VALUES(191,1251,60,'Why the Prehistoric Lourinhanosaurus Swallowed Stones','why the prehistoric lourinhanosaurus swallowed stones','reserved',0,0,'48429631250','2026-12-09T23:21:53.324708+00:00','2026-12-09T23:21:53.324708+00:00');
+INSERT INTO "topics" VALUES(192,676,61,'Why the Margay Can Grip Branches With Its Feet','why the margay can grip branches with its feet','reserved',0,0,'48445349172','2026-12-10T01:05:43.302667+00:00','2026-12-10T01:05:43.302667+00:00');
 INSERT INTO "topics" VALUES(2,NULL,NULL,'How desert beetles harvest water from thin air','how desert beetles harvest water from thin air','published',0,1,NULL,'2026-09-19T10:32:49.577222+00:00','2026-09-19T10:32:49.577222+00:00');
 INSERT INTO "topics" VALUES(20,NULL,NULL,'Why dogs get jealous just like humans do','why dogs get jealous just like humans do','published',0,1,NULL,'2026-09-23T03:57:57.253491+00:00','2026-09-23T03:57:57.253491+00:00');
 INSERT INTO "topics" VALUES(21,NULL,NULL,'How Arctic foxes survive minus 50 degrees','how arctic foxes survive minus 50 degrees','published',0,1,NULL,'2026-09-23T04:55:39.894103+00:00','2026-09-23T04:55:39.894103+00:00');
@@ -40143,7 +40145,7 @@ INSERT INTO "topics" VALUES(96,NULL,NULL,'Glowing Dragonfish: How Its Light Lure
 INSERT INTO "topics" VALUES(97,NULL,NULL,'Mossy Frog''s Toxic Skin: Nature''s Deadliest Defense','mossy frog s toxic skin nature s deadliest defense','published',0,1,NULL,'2026-10-18T09:51:26.748306+00:00','2026-10-18T09:51:26.748306+00:00');
 INSERT INTO "topics" VALUES(98,NULL,NULL,'How Gharial''s Needle‑Sharp Snout Slices Fish Instantly','how gharial s needle sharp snout slices fish instantly','published',0,1,NULL,'2026-10-18T14:07:52.138398+00:00','2026-10-18T14:07:52.138398+00:00');
 INSERT INTO "topics" VALUES(99,NULL,NULL,'Cheetah''s Secret Sprint Boost: How It Hits 70 MPH','cheetah s secret sprint boost how it hits 70 mph','published',0,1,NULL,'2026-10-18T18:16:00.393218+00:00','2026-10-18T18:16:00.393218+00:00');
-INSERT INTO "sqlite_sequence" VALUES('facts',60);
+INSERT INTO "sqlite_sequence" VALUES('facts',61);
 INSERT INTO "sqlite_sequence" VALUES('groups',18);
 INSERT INTO "sqlite_sequence" VALUES('species',1920);
-INSERT INTO "sqlite_sequence" VALUES('topics',191);
+INSERT INTO "sqlite_sequence" VALUES('topics',192);
