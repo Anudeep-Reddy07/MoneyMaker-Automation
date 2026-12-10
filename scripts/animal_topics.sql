@@ -14,7 +14,7 @@ INSERT INTO "meta" VALUES('legacy_migrated','1');
 INSERT INTO "meta" VALUES('living_min_sitelinks','20');
 INSERT INTO "meta" VALUES('living_offset','2466');
 INSERT INTO "meta" VALUES('name_fix_v1','1');
-INSERT INTO "meta" VALUES('publish_slots_taken','2026-12-10T05:00:00Z,2026-12-10T07:30:00Z,2026-12-10T10:00:00Z');
+INSERT INTO "meta" VALUES('publish_slots_taken','2026-12-10T05:00:00Z,2026-12-10T07:30:00Z,2026-12-10T10:00:00Z,2026-12-10T12:30:00Z');
 INSERT INTO "meta" VALUES('text_refresh_v1','1');
 INSERT INTO "meta" VALUES('wishlist_unresolved','[]');
 INSERT INTO "groups" VALUES(1,'Mammal','class');
