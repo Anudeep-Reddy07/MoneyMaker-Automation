@@ -27169,7 +27169,7 @@ Adult grass carps feed primarily on aquatic plants, both higher aquatic plants a
 According to one study, grass carp live 5–9 years, with the oldest surviving 11 years. In Silver Lake, Washi
 
 === Breeding ===
-Grass carp have long maturation periods of 5 years that limit breeding efficiency. Researchers from the Institute of Hydrobiology, Chinese Academy of Sciences, developed a ultra-fast breeding strategy by transplanting the female germline stem cells from grass carp into sterile zebrafish. The host zebrafish produced all-X sperm and all-female grass carp within just three months, dramatically shortening the breeding cycle .','["grass carp", "freshwater fish", "weed control"]',NULL,'done',1,'active',NULL,0,NULL,'2026-11-17T02:54:31.516629+00:00','wikidata_living');
+Grass carp have long maturation periods of 5 years that limit breeding efficiency. Researchers from the Institute of Hydrobiology, Chinese Academy of Sciences, developed a ultra-fast breeding strategy by transplanting the female germline stem cells from grass carp into sterile zebrafish. The host zebrafish produced all-X sperm and all-female grass carp within just three months, dramatically shortening the breeding cycle .','["grass carp", "freshwater fish", "weed control"]',NULL,'done',1,'active',NULL,1,'2026-12-11T03:49:01.370580+00:00','2026-11-17T02:54:31.516629+00:00','wikidata_living');
 INSERT INTO "species" VALUES(625,'Q80191','Pardofelis marmorata','Marbled cat','Marbled cat',0,66,11758,4.07037039036700321e+00,1.0,'The marbled cat (Pardofelis marmorata) is a small wild cat native from the eastern Himalayas to Southeast Asia, where it inhabits forests up to an elevation of 2,500 m (8,200 ft). As it is present in a large range, it has been listed as Near Threatened on the IUCN Red List since 2015.
 The marbled cat is closely related to the Asian golden cat (Catopuma temminckii) and the bay cat (C. badia), all of which diverged from other felids about 9.4 million years ago.
 
@@ -41078,6 +41078,7 @@ INSERT INTO "facts" VALUES(61,676,'The margay can rotate its ankles up to 180 de
 INSERT INTO "facts" VALUES(62,87,'Capybaras practice autocoprophagy, eating their own feces to acquire gut bacteria for digesting cellulose.','autocoprophagy for digestion','2026-12-10T18:00:11.996156+00:00');
 INSERT INTO "facts" VALUES(63,1567,'Despite its fearsome appearance, the Japanese giant spider crab is reported to have a gentle disposition.','gentle disposition','2026-12-10T21:15:47.926060+00:00');
 INSERT INTO "facts" VALUES(64,96,'Both the nest and the young of northern lapwings are fiercely defended against all intruders, including horses and cattle.','fierce nest defense','2026-12-11T01:26:21.137826+00:00');
+INSERT INTO "facts" VALUES(65,624,'Researchers created all‑female grass carp in just three months by transplanting female germline stem cells into sterile zebrafish.','ultra‑fast breeding via zebrafish','2026-12-11T03:49:01.370580+00:00');
 INSERT INTO "facts" VALUES(7,460,'Aye-ayes tap on tree trunks up to eight times per second to locate insect larvae.','rapid tapping detection','2026-11-13T07:12:49.894904+00:00');
 INSERT INTO "facts" VALUES(8,288,'Elk can produce a high‑pitched bugle that reaches frequencies of up to 4000 Hz.','high frequency bugling','2026-11-13T18:01:02.536757+00:00');
 INSERT INTO "facts" VALUES(9,414,'Bagaceratops retained a fairly primitive overall anatomy despite appearing late in the dinosaur era.','primitive anatomy late','2026-11-14T06:59:04.688754+00:00');
@@ -41188,6 +41189,7 @@ INSERT INTO "topics" VALUES(192,676,61,'Why the Margay Can Grip Branches With It
 INSERT INTO "topics" VALUES(193,87,62,'How the Capybara Eats Its Own Poop','how the capybara eats its own poop','reserved',0,0,'48610466049','2026-12-10T18:00:11.996156+00:00','2026-12-10T18:00:11.996156+00:00');
 INSERT INTO "topics" VALUES(194,1567,63,'Why the Japanese Giant Spider Crab Is Surprisingly Gentle','why the japanese giant spider crab is surprisingly gentle','reserved',0,0,'48649173213','2026-12-10T21:15:47.926060+00:00','2026-12-10T21:15:47.926060+00:00');
 INSERT INTO "topics" VALUES(195,96,64,'How the Northern Lapwing Defends Its Nest From Anything','how the northern lapwing defends its nest from anything','reserved',0,0,'48690043620','2026-12-11T01:26:21.137826+00:00','2026-12-11T01:26:21.137826+00:00');
+INSERT INTO "topics" VALUES(196,624,65,'How Scientists Made All-Female Grass Carp in Three Months','how scientists made all female grass carp in three months','reserved',0,0,'48708528240','2026-12-11T03:49:01.370580+00:00','2026-12-11T03:49:01.370580+00:00');
 INSERT INTO "topics" VALUES(2,NULL,NULL,'How desert beetles harvest water from thin air','how desert beetles harvest water from thin air','published',0,1,NULL,'2026-09-19T10:32:49.577222+00:00','2026-09-19T10:32:49.577222+00:00');
 INSERT INTO "topics" VALUES(20,NULL,NULL,'Why dogs get jealous just like humans do','why dogs get jealous just like humans do','published',0,1,NULL,'2026-09-23T03:57:57.253491+00:00','2026-09-23T03:57:57.253491+00:00');
 INSERT INTO "topics" VALUES(21,NULL,NULL,'How Arctic foxes survive minus 50 degrees','how arctic foxes survive minus 50 degrees','published',0,1,NULL,'2026-09-23T04:55:39.894103+00:00','2026-09-23T04:55:39.894103+00:00');
@@ -41276,7 +41278,7 @@ INSERT INTO "topics" VALUES(96,NULL,NULL,'Glowing Dragonfish: How Its Light Lure
 INSERT INTO "topics" VALUES(97,NULL,NULL,'Mossy Frog''s Toxic Skin: Nature''s Deadliest Defense','mossy frog s toxic skin nature s deadliest defense','published',0,1,NULL,'2026-10-18T09:51:26.748306+00:00','2026-10-18T09:51:26.748306+00:00');
 INSERT INTO "topics" VALUES(98,NULL,NULL,'How Gharial''s Needle‑Sharp Snout Slices Fish Instantly','how gharial s needle sharp snout slices fish instantly','published',0,1,NULL,'2026-10-18T14:07:52.138398+00:00','2026-10-18T14:07:52.138398+00:00');
 INSERT INTO "topics" VALUES(99,NULL,NULL,'Cheetah''s Secret Sprint Boost: How It Hits 70 MPH','cheetah s secret sprint boost how it hits 70 mph','published',0,1,NULL,'2026-10-18T18:16:00.393218+00:00','2026-10-18T18:16:00.393218+00:00');
-INSERT INTO "sqlite_sequence" VALUES('facts',64);
+INSERT INTO "sqlite_sequence" VALUES('facts',65);
 INSERT INTO "sqlite_sequence" VALUES('groups',18);
 INSERT INTO "sqlite_sequence" VALUES('species',1980);
-INSERT INTO "sqlite_sequence" VALUES('topics',195);
+INSERT INTO "sqlite_sequence" VALUES('topics',196);
