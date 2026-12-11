@@ -33819,7 +33819,7 @@ This is a vocal bird during the breeding season, with constant calling while the
 It is highly migratory over most of its extensive range, wintering as far south as North Africa, northern India, Nepal, Bhutan and parts of China. It migrates mainly by day, often in large flocks. Lowland breeders in most westerly parts of Europe are resident. Occasionally, it is a vagrant to North America, especially after storms, as evidenced by sightings in Canada in December 1927 and in January 1966.
 It is a wader that breeds in cultivated areas and other habitats with short vegetation. Three to four eggs are laid in a  scrape in the ground. Both the nest and the young are fiercely defended against all intruders, including horses and cattle.
 In winter, it forms huge flocks on open land, particularly arable land and mud-flats.
-Its diet consists mainly of insects and other small invertebrates. This species often feeds in mixed flocks with golden plovers and black-headed gulls. The latt','["northern lapwing", "lapwing", "European wader"]',NULL,'done',1,'active',NULL,0,NULL,'2026-11-01T17:18:53.844692+00:00','wikidata_living');
+Its diet consists mainly of insects and other small invertebrates. This species often feeds in mixed flocks with golden plovers and black-headed gulls. The latt','["northern lapwing", "lapwing", "European wader"]',NULL,'done',1,'active',NULL,1,'2026-12-11T01:26:21.137826+00:00','2026-11-01T17:18:53.844692+00:00','wikidata_living');
 INSERT INTO "species" VALUES(960,'Q1100504','Gazella bilkis','Queen of Sheba''s gazelle','Queen of Sheba''s gazelle',1,22,1763,3.24649858079580111e+00,1.0,'The Queen of Sheba''s gazelle or Yemen gazelle (Gazella bilkis) is an extinct species of gazelle. It was sometimes regarded as a subspecies of the Arabian gazelle, which is no longer a valid species. It was found on the mountains and hillsides in Yemen, but none have been sighted since 1951, when five specimens were collected in mountains near Ta''izz, where it was reportedly common at the time.
 Surveys in the area of their former occurrence have failed to find any sign of its presence. In 1985, a photograph of gazelles was taken in a private collection, Al Wabra Wildlife Farm, in Qatar. Zoologist Colin Groves claimed these could possibly be surviving Queen of Sheba''s gazelles. It is not confirmed whether these animals truly belong to this species.
 The cause of extinction is still uncertain.
@@ -41077,6 +41077,7 @@ INSERT INTO "facts" VALUES(60,1251,'Lourinhanosaurus was the first theropod dino
 INSERT INTO "facts" VALUES(61,676,'The margay can rotate its ankles up to 180 degrees, allowing it to grasp branches with both its fore and hind paws.','ankle rotation ability','2026-12-10T01:05:43.302667+00:00');
 INSERT INTO "facts" VALUES(62,87,'Capybaras practice autocoprophagy, eating their own feces to acquire gut bacteria for digesting cellulose.','autocoprophagy for digestion','2026-12-10T18:00:11.996156+00:00');
 INSERT INTO "facts" VALUES(63,1567,'Despite its fearsome appearance, the Japanese giant spider crab is reported to have a gentle disposition.','gentle disposition','2026-12-10T21:15:47.926060+00:00');
+INSERT INTO "facts" VALUES(64,96,'Both the nest and the young of northern lapwings are fiercely defended against all intruders, including horses and cattle.','fierce nest defense','2026-12-11T01:26:21.137826+00:00');
 INSERT INTO "facts" VALUES(7,460,'Aye-ayes tap on tree trunks up to eight times per second to locate insect larvae.','rapid tapping detection','2026-11-13T07:12:49.894904+00:00');
 INSERT INTO "facts" VALUES(8,288,'Elk can produce a high‑pitched bugle that reaches frequencies of up to 4000 Hz.','high frequency bugling','2026-11-13T18:01:02.536757+00:00');
 INSERT INTO "facts" VALUES(9,414,'Bagaceratops retained a fairly primitive overall anatomy despite appearing late in the dinosaur era.','primitive anatomy late','2026-11-14T06:59:04.688754+00:00');
@@ -41186,6 +41187,7 @@ INSERT INTO "topics" VALUES(191,1251,60,'Why the Prehistoric Lourinhanosaurus Sw
 INSERT INTO "topics" VALUES(192,676,61,'Why the Margay Can Grip Branches With Its Feet','why the margay can grip branches with its feet','reserved',0,0,'48445349172','2026-12-10T01:05:43.302667+00:00','2026-12-10T01:05:43.302667+00:00');
 INSERT INTO "topics" VALUES(193,87,62,'How the Capybara Eats Its Own Poop','how the capybara eats its own poop','reserved',0,0,'48610466049','2026-12-10T18:00:11.996156+00:00','2026-12-10T18:00:11.996156+00:00');
 INSERT INTO "topics" VALUES(194,1567,63,'Why the Japanese Giant Spider Crab Is Surprisingly Gentle','why the japanese giant spider crab is surprisingly gentle','reserved',0,0,'48649173213','2026-12-10T21:15:47.926060+00:00','2026-12-10T21:15:47.926060+00:00');
+INSERT INTO "topics" VALUES(195,96,64,'How the Northern Lapwing Defends Its Nest From Anything','how the northern lapwing defends its nest from anything','reserved',0,0,'48690043620','2026-12-11T01:26:21.137826+00:00','2026-12-11T01:26:21.137826+00:00');
 INSERT INTO "topics" VALUES(2,NULL,NULL,'How desert beetles harvest water from thin air','how desert beetles harvest water from thin air','published',0,1,NULL,'2026-09-19T10:32:49.577222+00:00','2026-09-19T10:32:49.577222+00:00');
 INSERT INTO "topics" VALUES(20,NULL,NULL,'Why dogs get jealous just like humans do','why dogs get jealous just like humans do','published',0,1,NULL,'2026-09-23T03:57:57.253491+00:00','2026-09-23T03:57:57.253491+00:00');
 INSERT INTO "topics" VALUES(21,NULL,NULL,'How Arctic foxes survive minus 50 degrees','how arctic foxes survive minus 50 degrees','published',0,1,NULL,'2026-09-23T04:55:39.894103+00:00','2026-09-23T04:55:39.894103+00:00');
@@ -41274,7 +41276,7 @@ INSERT INTO "topics" VALUES(96,NULL,NULL,'Glowing Dragonfish: How Its Light Lure
 INSERT INTO "topics" VALUES(97,NULL,NULL,'Mossy Frog''s Toxic Skin: Nature''s Deadliest Defense','mossy frog s toxic skin nature s deadliest defense','published',0,1,NULL,'2026-10-18T09:51:26.748306+00:00','2026-10-18T09:51:26.748306+00:00');
 INSERT INTO "topics" VALUES(98,NULL,NULL,'How Gharial''s Needle‑Sharp Snout Slices Fish Instantly','how gharial s needle sharp snout slices fish instantly','published',0,1,NULL,'2026-10-18T14:07:52.138398+00:00','2026-10-18T14:07:52.138398+00:00');
 INSERT INTO "topics" VALUES(99,NULL,NULL,'Cheetah''s Secret Sprint Boost: How It Hits 70 MPH','cheetah s secret sprint boost how it hits 70 mph','published',0,1,NULL,'2026-10-18T18:16:00.393218+00:00','2026-10-18T18:16:00.393218+00:00');
-INSERT INTO "sqlite_sequence" VALUES('facts',63);
+INSERT INTO "sqlite_sequence" VALUES('facts',64);
 INSERT INTO "sqlite_sequence" VALUES('groups',18);
 INSERT INTO "sqlite_sequence" VALUES('species',1980);
-INSERT INTO "sqlite_sequence" VALUES('topics',194);
+INSERT INTO "sqlite_sequence" VALUES('topics',195);
