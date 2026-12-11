@@ -14,7 +14,7 @@ INSERT INTO "meta" VALUES('legacy_migrated','1');
 INSERT INTO "meta" VALUES('living_min_sitelinks','20');
 INSERT INTO "meta" VALUES('living_offset','2621');
 INSERT INTO "meta" VALUES('name_fix_v1','1');
-INSERT INTO "meta" VALUES('publish_slots_taken','2026-12-11T05:00:00Z,2026-12-11T07:30:00Z,2026-12-11T10:00:00Z,2026-12-11T12:30:00Z');
+INSERT INTO "meta" VALUES('publish_slots_taken','');
 INSERT INTO "meta" VALUES('text_refresh_v1','1');
 INSERT INTO "meta" VALUES('wishlist_unresolved','[]');
 INSERT INTO "groups" VALUES(1,'Mammal','class');
@@ -11419,7 +11419,7 @@ P. napi is found in damp, grassy places with some shade, forest edges, hedgerows
 === Senses ===
 Recent research has shown that when males mate with a female, they inject methyl salicylate along with their sperm. The smell of this compound repels other males, thus ensuring the first male''s paternity of the eggs—a form of chemical mate guarding.
 After a female mates, she will display a mate refusal posture that releases methyl salicylate during a subsequent courtship. The release of this anti-aphrodisiac will quickly terminate the courtship. Males are very sensitive to differences in methyl salicylate levels, and will use this sense to influence their mating behaviour. However, a virgin female displaying a very similar posture will release a different chemical that will prolong the courtship ritual. Males are sensitive to these chemical and postural differences, and can discriminate between a receptive virgin female and an unreceptive mated female.
-The adult male of this species has','["green-veined white butterfly", "garden butterfly"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-03T20:32:59.300495+00:00','wikidata_living');
+The adult male of this species has','["green-veined white butterfly", "garden butterfly"]',NULL,'done',1,'active',NULL,1,'2026-12-11T19:21:38.285182+00:00','2026-12-03T20:32:59.300495+00:00','wikidata_living');
 INSERT INTO "species" VALUES(1605,'Q687695','Branta sandvicensis','Nene','Nene (bird)',0,46,21156,4.32545408605625514e+00,1.0,'The nene (Branta sandvicensis), also known as the nēnē or the Hawaiian goose, is a species of bird endemic to the Hawaiian Islands. The nene is exclusively found in the wild on the islands of Maui, Kauaʻi, Molokaʻi, and Hawaiʻi. In 1957, it was designated as the official state bird of the state of Hawaiʻi.
 The Hawaiian name nēnē comes from its soft call. The specific name sandvicensis refers to the Sandwich Islands, a former name for the Hawaiian Islands.
 
@@ -42269,6 +42269,7 @@ INSERT INTO "facts" VALUES(62,87,'Capybaras practice autocoprophagy, eating thei
 INSERT INTO "facts" VALUES(63,1567,'Despite its fearsome appearance, the Japanese giant spider crab is reported to have a gentle disposition.','gentle disposition','2026-12-10T21:15:47.926060+00:00');
 INSERT INTO "facts" VALUES(64,96,'Both the nest and the young of northern lapwings are fiercely defended against all intruders, including horses and cattle.','fierce nest defense','2026-12-11T01:26:21.137826+00:00');
 INSERT INTO "facts" VALUES(65,624,'Researchers created all‑female grass carp in just three months by transplanting female germline stem cells into sterile zebrafish.','ultra‑fast breeding via zebrafish','2026-12-11T03:49:01.370580+00:00');
+INSERT INTO "facts" VALUES(66,1604,'When a male green‑veined white mates, he transfers methyl salicylate with his sperm, a chemical that repels rival males.','male chemical guard','2026-12-11T19:21:38.285182+00:00');
 INSERT INTO "facts" VALUES(7,460,'Aye-ayes tap on tree trunks up to eight times per second to locate insect larvae.','rapid tapping detection','2026-11-13T07:12:49.894904+00:00');
 INSERT INTO "facts" VALUES(8,288,'Elk can produce a high‑pitched bugle that reaches frequencies of up to 4000 Hz.','high frequency bugling','2026-11-13T18:01:02.536757+00:00');
 INSERT INTO "facts" VALUES(9,414,'Bagaceratops retained a fairly primitive overall anatomy despite appearing late in the dinosaur era.','primitive anatomy late','2026-11-14T06:59:04.688754+00:00');
@@ -42380,6 +42381,7 @@ INSERT INTO "topics" VALUES(193,87,62,'How the Capybara Eats Its Own Poop','how 
 INSERT INTO "topics" VALUES(194,1567,63,'Why the Japanese Giant Spider Crab Is Surprisingly Gentle','why the japanese giant spider crab is surprisingly gentle','reserved',0,0,'48649173213','2026-12-10T21:15:47.926060+00:00','2026-12-10T21:15:47.926060+00:00');
 INSERT INTO "topics" VALUES(195,96,64,'How the Northern Lapwing Defends Its Nest From Anything','how the northern lapwing defends its nest from anything','reserved',0,0,'48690043620','2026-12-11T01:26:21.137826+00:00','2026-12-11T01:26:21.137826+00:00');
 INSERT INTO "topics" VALUES(196,624,65,'How Scientists Made All-Female Grass Carp in Three Months','how scientists made all female grass carp in three months','reserved',0,0,'48708528240','2026-12-11T03:49:01.370580+00:00','2026-12-11T03:49:01.370580+00:00');
+INSERT INTO "topics" VALUES(197,1604,66,'The Green-Veined White''s Chemical Guard Against Rival Males','the green veined white s chemical guard against rival males','reserved',0,0,'48857220032','2026-12-11T19:21:38.285182+00:00','2026-12-11T19:21:38.285182+00:00');
 INSERT INTO "topics" VALUES(2,NULL,NULL,'How desert beetles harvest water from thin air','how desert beetles harvest water from thin air','published',0,1,NULL,'2026-09-19T10:32:49.577222+00:00','2026-09-19T10:32:49.577222+00:00');
 INSERT INTO "topics" VALUES(20,NULL,NULL,'Why dogs get jealous just like humans do','why dogs get jealous just like humans do','published',0,1,NULL,'2026-09-23T03:57:57.253491+00:00','2026-09-23T03:57:57.253491+00:00');
 INSERT INTO "topics" VALUES(21,NULL,NULL,'How Arctic foxes survive minus 50 degrees','how arctic foxes survive minus 50 degrees','published',0,1,NULL,'2026-09-23T04:55:39.894103+00:00','2026-09-23T04:55:39.894103+00:00');
@@ -42468,7 +42470,7 @@ INSERT INTO "topics" VALUES(96,NULL,NULL,'Glowing Dragonfish: How Its Light Lure
 INSERT INTO "topics" VALUES(97,NULL,NULL,'Mossy Frog''s Toxic Skin: Nature''s Deadliest Defense','mossy frog s toxic skin nature s deadliest defense','published',0,1,NULL,'2026-10-18T09:51:26.748306+00:00','2026-10-18T09:51:26.748306+00:00');
 INSERT INTO "topics" VALUES(98,NULL,NULL,'How Gharial''s Needle‑Sharp Snout Slices Fish Instantly','how gharial s needle sharp snout slices fish instantly','published',0,1,NULL,'2026-10-18T14:07:52.138398+00:00','2026-10-18T14:07:52.138398+00:00');
 INSERT INTO "topics" VALUES(99,NULL,NULL,'Cheetah''s Secret Sprint Boost: How It Hits 70 MPH','cheetah s secret sprint boost how it hits 70 mph','published',0,1,NULL,'2026-10-18T18:16:00.393218+00:00','2026-10-18T18:16:00.393218+00:00');
-INSERT INTO "sqlite_sequence" VALUES('facts',65);
+INSERT INTO "sqlite_sequence" VALUES('facts',66);
 INSERT INTO "sqlite_sequence" VALUES('groups',18);
 INSERT INTO "sqlite_sequence" VALUES('species',2040);
-INSERT INTO "sqlite_sequence" VALUES('topics',196);
+INSERT INTO "sqlite_sequence" VALUES('topics',197);
