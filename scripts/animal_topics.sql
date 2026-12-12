@@ -12088,7 +12088,7 @@ Historical accounts describe the same behavior. Dr. John Latham, drawing partly 
 
 == Description to Western Science ==
 The bird entered Western scientific classification in 1790, when English naturalist John Latham described it as Columba phaenicoptera in his Index Ornithologicus. Latham listed the type locality simply as ''India''. Later, scientists moved the species into the genus Treron, giving it the name Treron phoenicopterus.
-Latham did not base his description on a bird that Europeans had encountered for the first time. Instead, he worked with the large collection of specimens, paintings, and observations that British India supplied to European naturalists. Lady Mary Impey played an important role in this exchange. While living in Calcutta, she maintained a large menagerie and commissioned Indian artists to create detailed paintings of local plants and animals. From 1777 to 1782, Mughal-trained artists such as Shaikh Zain ud-Din, Bhawani Das, and Ram Das produced hundreds of natural-history painting','["yellow-footed green pigeon", "green pigeon"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-05T02:25:24.757759+00:00','wikidata_living');
+Latham did not base his description on a bird that Europeans had encountered for the first time. Instead, he worked with the large collection of specimens, paintings, and observations that British India supplied to European naturalists. Lady Mary Impey played an important role in this exchange. While living in Calcutta, she maintained a large menagerie and commissioned Indian artists to create detailed paintings of local plants and animals. From 1777 to 1782, Mughal-trained artists such as Shaikh Zain ud-Din, Bhawani Das, and Ram Das produced hundreds of natural-history painting','["yellow-footed green pigeon", "green pigeon"]',NULL,'done',1,'active',NULL,1,'2026-12-12T20:59:28.163872+00:00','2026-12-05T02:25:24.757759+00:00','wikidata_living');
 INSERT INTO "species" VALUES(1639,'Q1122241','Thunnus obesus','Bigeye tuna','Bigeye tuna',0,45,7304,3.86362022027031537e+00,1.0,'The bigeye tuna (Thunnus obesus) is a species of true tuna of the genus Thunnus, belonging to the wider mackerel family Scombridae. Bigeye tuna are found in the open waters of all tropical and temperate oceans, but not in the Mediterranean Sea.
 
 == Description ==
@@ -42275,6 +42275,7 @@ INSERT INTO "facts" VALUES(68,1534,'The oldest known ring-billed gull was observ
 INSERT INTO "facts" VALUES(69,321,'The crested lark sings its liquid, warbling song while soaring 30 to 60 meters above the ground.','song while soaring','2026-12-12T03:41:57.771308+00:00');
 INSERT INTO "facts" VALUES(7,460,'Aye-ayes tap on tree trunks up to eight times per second to locate insect larvae.','rapid tapping detection','2026-11-13T07:12:49.894904+00:00');
 INSERT INTO "facts" VALUES(70,1388,'Cave‑dwelling individuals in Gabon develop orange patches on their skin from alkaline bat guano that erodes the skin.','orange patches from guano','2026-12-12T17:59:21.454577+00:00');
+INSERT INTO "facts" VALUES(71,1638,'The yellow-footed green pigeon mainly eats fruit, especially figs, making it an arboreal frugivore.','fruit diet fig preference','2026-12-12T20:59:28.163872+00:00');
 INSERT INTO "facts" VALUES(8,288,'Elk can produce a high‑pitched bugle that reaches frequencies of up to 4000 Hz.','high frequency bugling','2026-11-13T18:01:02.536757+00:00');
 INSERT INTO "facts" VALUES(9,414,'Bagaceratops retained a fairly primitive overall anatomy despite appearing late in the dinosaur era.','primitive anatomy late','2026-11-14T06:59:04.688754+00:00');
 INSERT INTO "topics" VALUES(1,NULL,NULL,'What actually lives at the bottom of the Mariana Trench','what actually lives at the bottom of the mariana trench','published',0,1,NULL,'2026-09-19T07:22:04.178581+00:00','2026-09-19T07:22:04.178581+00:00');
@@ -42392,6 +42393,7 @@ INSERT INTO "topics" VALUES(2,NULL,NULL,'How desert beetles harvest water from t
 INSERT INTO "topics" VALUES(20,NULL,NULL,'Why dogs get jealous just like humans do','why dogs get jealous just like humans do','published',0,1,NULL,'2026-09-23T03:57:57.253491+00:00','2026-09-23T03:57:57.253491+00:00');
 INSERT INTO "topics" VALUES(200,321,69,'Why the Crested Lark Sings High In The Sky','why the crested lark sings high in the sky','reserved',0,0,'48926489179','2026-12-12T03:41:57.771308+00:00','2026-12-12T03:41:57.771308+00:00');
 INSERT INTO "topics" VALUES(201,1388,70,'How the Dwarf Crocodile Gets Orange Skin In Caves','how the dwarf crocodile gets orange skin in caves','reserved',0,0,'49007047845','2026-12-12T17:59:21.454577+00:00','2026-12-12T17:59:21.454577+00:00');
+INSERT INTO "topics" VALUES(202,1638,71,'Why the Yellow-Footed Green Pigeon Loves Fig Trees','why the yellow footed green pigeon loves fig trees','reserved',0,0,'49025502289','2026-12-12T20:59:28.163872+00:00','2026-12-12T20:59:28.163872+00:00');
 INSERT INTO "topics" VALUES(21,NULL,NULL,'How Arctic foxes survive minus 50 degrees','how arctic foxes survive minus 50 degrees','published',0,1,NULL,'2026-09-23T04:55:39.894103+00:00','2026-09-23T04:55:39.894103+00:00');
 INSERT INTO "topics" VALUES(22,NULL,NULL,'Why sloths only poop once a week','why sloths only poop once a week','published',0,1,NULL,'2026-09-23T11:03:50.803326+00:00','2026-09-23T11:03:50.803326+00:00');
 INSERT INTO "topics" VALUES(23,NULL,NULL,'Why octopuses have nine brains, not one','why octopuses have nine brains not one','published',0,1,NULL,'2026-09-23T11:42:29.582050+00:00','2026-09-23T11:42:29.582050+00:00');
@@ -42478,7 +42480,7 @@ INSERT INTO "topics" VALUES(96,NULL,NULL,'Glowing Dragonfish: How Its Light Lure
 INSERT INTO "topics" VALUES(97,NULL,NULL,'Mossy Frog''s Toxic Skin: Nature''s Deadliest Defense','mossy frog s toxic skin nature s deadliest defense','published',0,1,NULL,'2026-10-18T09:51:26.748306+00:00','2026-10-18T09:51:26.748306+00:00');
 INSERT INTO "topics" VALUES(98,NULL,NULL,'How Gharial''s Needle‑Sharp Snout Slices Fish Instantly','how gharial s needle sharp snout slices fish instantly','published',0,1,NULL,'2026-10-18T14:07:52.138398+00:00','2026-10-18T14:07:52.138398+00:00');
 INSERT INTO "topics" VALUES(99,NULL,NULL,'Cheetah''s Secret Sprint Boost: How It Hits 70 MPH','cheetah s secret sprint boost how it hits 70 mph','published',0,1,NULL,'2026-10-18T18:16:00.393218+00:00','2026-10-18T18:16:00.393218+00:00');
-INSERT INTO "sqlite_sequence" VALUES('facts',70);
+INSERT INTO "sqlite_sequence" VALUES('facts',71);
 INSERT INTO "sqlite_sequence" VALUES('groups',18);
 INSERT INTO "sqlite_sequence" VALUES('species',2040);
-INSERT INTO "sqlite_sequence" VALUES('topics',201);
+INSERT INTO "sqlite_sequence" VALUES('topics',202);
