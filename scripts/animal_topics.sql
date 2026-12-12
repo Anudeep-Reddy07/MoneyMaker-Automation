@@ -22029,7 +22029,7 @@ The crested lark is a songbird, and has a liquid, warbling song described onomat
 It nests in small depressions in the ground, often in wastelands and on the outskirts of towns. The nests are untidy structures composed primarily of dead grasses and roots. Three to five brown, finely speckled eggs, similar to those of the Eurasian skylark, are laid at a time and will hatch after 11–12 days.  As with most larks, the chicks leave the nest early, after about eight days, and take flight after reaching 15–16 days old. Two broods will usually be raised each year.
 
 === Food and feeding ===
-Largely vegetarian birds, crested larks primarily feed on grains and seeds, such as oats, wheat and barley, but will also eat insects, particularly beetles, with food either being scavenged from the ground or dug up. Juvenile birds are fed by both parents, and generally leave the nest before they are able to fly to start foraging for food themselves.','["crested lark", "Eurasian skylark", "lark"]',NULL,'done',1,'active',NULL,0,NULL,'2026-11-11T00:39:12.738980+00:00','wikidata_living');
+Largely vegetarian birds, crested larks primarily feed on grains and seeds, such as oats, wheat and barley, but will also eat insects, particularly beetles, with food either being scavenged from the ground or dug up. Juvenile birds are fed by both parents, and generally leave the nest before they are able to fly to start foraging for food themselves.','["crested lark", "Eurasian skylark", "lark"]',NULL,'done',1,'active',NULL,1,'2026-12-12T03:41:57.771308+00:00','2026-11-11T00:39:12.738980+00:00','wikidata_living');
 INSERT INTO "species" VALUES(322,'Q2857311','Salmo trutta','Brown trout','Brown trout',0,79,39135,4.59257643535619131e+00,1.0,'The brown trout (Salmo trutta) is a species of carnivorous ray-finned fish and the most widely distributed species of the salmonid genus Salmo, endemic to most of Europe, West Asia and parts of North Africa, and has been widely introduced globally as a game fish, even becoming one of the world''s worst invasive species outside of its native range.
 Brown trout are highly adaptable and have evolved numerous ecotypes/subspecies. These include three main ecotypes: a riverine ecotype S. trutta morpha fario, commonly called river trout; a lacustrine ecotype S. trutta morpha lacustris, also called the lake trout (not to be confused with the lake trout in North America, which is a species of char); and an euryhaline ecotype S. trutta morpha trutta, also known as the sea trout. Sea trout in Ireland and Great Britain have many regional names: sewin in Wales, finnock in Scotland, peal in the West Co
 
@@ -42272,6 +42272,7 @@ INSERT INTO "facts" VALUES(65,624,'Researchers created all‑female grass carp i
 INSERT INTO "facts" VALUES(66,1604,'When a male green‑veined white mates, he transfers methyl salicylate with his sperm, a chemical that repels rival males.','male chemical guard','2026-12-11T19:21:38.285182+00:00');
 INSERT INTO "facts" VALUES(67,943,'Marsh frogs can sense the Earth’s magnetic field to locate breeding sites and arrive at the same time as the opposite sex.','magnetic navigation breeding','2026-12-11T22:19:20.528804+00:00');
 INSERT INTO "facts" VALUES(68,1534,'The oldest known ring-billed gull was observed alive at 28 years old in Cleveland in 2021.','oldest recorded age','2026-12-12T01:25:07.139885+00:00');
+INSERT INTO "facts" VALUES(69,321,'The crested lark sings its liquid, warbling song while soaring 30 to 60 meters above the ground.','song while soaring','2026-12-12T03:41:57.771308+00:00');
 INSERT INTO "facts" VALUES(7,460,'Aye-ayes tap on tree trunks up to eight times per second to locate insect larvae.','rapid tapping detection','2026-11-13T07:12:49.894904+00:00');
 INSERT INTO "facts" VALUES(8,288,'Elk can produce a high‑pitched bugle that reaches frequencies of up to 4000 Hz.','high frequency bugling','2026-11-13T18:01:02.536757+00:00');
 INSERT INTO "facts" VALUES(9,414,'Bagaceratops retained a fairly primitive overall anatomy despite appearing late in the dinosaur era.','primitive anatomy late','2026-11-14T06:59:04.688754+00:00');
@@ -42388,6 +42389,7 @@ INSERT INTO "topics" VALUES(198,943,67,'How the Marsh Frog Uses Magnetism to Fin
 INSERT INTO "topics" VALUES(199,1534,68,'How the Ring-Billed Gull Lived To An Amazing 28 Years','how the ring billed gull lived to an amazing 28 years','reserved',0,0,'48912581614','2026-12-12T01:25:07.139885+00:00','2026-12-12T01:25:07.139885+00:00');
 INSERT INTO "topics" VALUES(2,NULL,NULL,'How desert beetles harvest water from thin air','how desert beetles harvest water from thin air','published',0,1,NULL,'2026-09-19T10:32:49.577222+00:00','2026-09-19T10:32:49.577222+00:00');
 INSERT INTO "topics" VALUES(20,NULL,NULL,'Why dogs get jealous just like humans do','why dogs get jealous just like humans do','published',0,1,NULL,'2026-09-23T03:57:57.253491+00:00','2026-09-23T03:57:57.253491+00:00');
+INSERT INTO "topics" VALUES(200,321,69,'Why the Crested Lark Sings High In The Sky','why the crested lark sings high in the sky','reserved',0,0,'48926489179','2026-12-12T03:41:57.771308+00:00','2026-12-12T03:41:57.771308+00:00');
 INSERT INTO "topics" VALUES(21,NULL,NULL,'How Arctic foxes survive minus 50 degrees','how arctic foxes survive minus 50 degrees','published',0,1,NULL,'2026-09-23T04:55:39.894103+00:00','2026-09-23T04:55:39.894103+00:00');
 INSERT INTO "topics" VALUES(22,NULL,NULL,'Why sloths only poop once a week','why sloths only poop once a week','published',0,1,NULL,'2026-09-23T11:03:50.803326+00:00','2026-09-23T11:03:50.803326+00:00');
 INSERT INTO "topics" VALUES(23,NULL,NULL,'Why octopuses have nine brains, not one','why octopuses have nine brains not one','published',0,1,NULL,'2026-09-23T11:42:29.582050+00:00','2026-09-23T11:42:29.582050+00:00');
@@ -42474,7 +42476,7 @@ INSERT INTO "topics" VALUES(96,NULL,NULL,'Glowing Dragonfish: How Its Light Lure
 INSERT INTO "topics" VALUES(97,NULL,NULL,'Mossy Frog''s Toxic Skin: Nature''s Deadliest Defense','mossy frog s toxic skin nature s deadliest defense','published',0,1,NULL,'2026-10-18T09:51:26.748306+00:00','2026-10-18T09:51:26.748306+00:00');
 INSERT INTO "topics" VALUES(98,NULL,NULL,'How Gharial''s Needle‑Sharp Snout Slices Fish Instantly','how gharial s needle sharp snout slices fish instantly','published',0,1,NULL,'2026-10-18T14:07:52.138398+00:00','2026-10-18T14:07:52.138398+00:00');
 INSERT INTO "topics" VALUES(99,NULL,NULL,'Cheetah''s Secret Sprint Boost: How It Hits 70 MPH','cheetah s secret sprint boost how it hits 70 mph','published',0,1,NULL,'2026-10-18T18:16:00.393218+00:00','2026-10-18T18:16:00.393218+00:00');
-INSERT INTO "sqlite_sequence" VALUES('facts',68);
+INSERT INTO "sqlite_sequence" VALUES('facts',69);
 INSERT INTO "sqlite_sequence" VALUES('groups',18);
 INSERT INTO "sqlite_sequence" VALUES('species',2040);
-INSERT INTO "sqlite_sequence" VALUES('topics',199);
+INSERT INTO "sqlite_sequence" VALUES('topics',200);
