@@ -10109,7 +10109,7 @@ They are migratory and most move south to the Gulf of Mexico and the Atlantic an
 
 == Diet ==
 Ring-billed gulls forage in flight or pick up objects while swimming, walking or wading. They also steal food from other birds and frequently scavenge. They are omnivorous; their diet may include insects, fish, grain, eggs, earthworms and rodents. These birds are opportunistic and have adapted well to taking food when discarded or even left unattended by people. It is regarded as a pest by many beach-goers because of its willingness to steal unguarded food on crowded beaches. The birds congregate at beaches, marinas, docks and parks where people will hand feed them.
-The gull''s natural predators are rats, foxes, dogs, cats, raccoons, coyotes, eagles, hawks (although they have been seen in pairs chasing hawks), and owls.','["ring-billed gull", "gull", "seabird"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-02T16:05:46.921525+00:00','wikidata_living');
+The gull''s natural predators are rats, foxes, dogs, cats, raccoons, coyotes, eagles, hawks (although they have been seen in pairs chasing hawks), and owls.','["ring-billed gull", "gull", "seabird"]',NULL,'done',1,'active',NULL,1,'2026-12-12T01:25:07.139885+00:00','2026-12-02T16:05:46.921525+00:00','wikidata_living');
 INSERT INTO "species" VALUES(1535,'Q754992','Nasua narica','White-nosed coati','White-nosed coati',0,47,17236,4.2364616816268148e+00,1.0,'The white-nosed coati (Nasua narica), also known as the coatimundi (), is a species of coati and a member of the family Procyonidae (raccoons and their relatives). Local Spanish names for the species include antoon, gato solo, pizote, and tejón, depending upon the region. It weighs about 4–6 kg (8.8–13.2 lb), and the nose-to-tail length of the species is about 110 cm (3.6 ft) with about half of that being the tail length. However, small females can weigh as little as 3.1 kg (6.8 lb), while large males can weigh as much as 9 kg (20 lb).
 
 == Distribution and habitat ==
@@ -42271,6 +42271,7 @@ INSERT INTO "facts" VALUES(64,96,'Both the nest and the young of northern lapwin
 INSERT INTO "facts" VALUES(65,624,'Researchers created all‑female grass carp in just three months by transplanting female germline stem cells into sterile zebrafish.','ultra‑fast breeding via zebrafish','2026-12-11T03:49:01.370580+00:00');
 INSERT INTO "facts" VALUES(66,1604,'When a male green‑veined white mates, he transfers methyl salicylate with his sperm, a chemical that repels rival males.','male chemical guard','2026-12-11T19:21:38.285182+00:00');
 INSERT INTO "facts" VALUES(67,943,'Marsh frogs can sense the Earth’s magnetic field to locate breeding sites and arrive at the same time as the opposite sex.','magnetic navigation breeding','2026-12-11T22:19:20.528804+00:00');
+INSERT INTO "facts" VALUES(68,1534,'The oldest known ring-billed gull was observed alive at 28 years old in Cleveland in 2021.','oldest recorded age','2026-12-12T01:25:07.139885+00:00');
 INSERT INTO "facts" VALUES(7,460,'Aye-ayes tap on tree trunks up to eight times per second to locate insect larvae.','rapid tapping detection','2026-11-13T07:12:49.894904+00:00');
 INSERT INTO "facts" VALUES(8,288,'Elk can produce a high‑pitched bugle that reaches frequencies of up to 4000 Hz.','high frequency bugling','2026-11-13T18:01:02.536757+00:00');
 INSERT INTO "facts" VALUES(9,414,'Bagaceratops retained a fairly primitive overall anatomy despite appearing late in the dinosaur era.','primitive anatomy late','2026-11-14T06:59:04.688754+00:00');
@@ -42384,6 +42385,7 @@ INSERT INTO "topics" VALUES(195,96,64,'How the Northern Lapwing Defends Its Nest
 INSERT INTO "topics" VALUES(196,624,65,'How Scientists Made All-Female Grass Carp in Three Months','how scientists made all female grass carp in three months','reserved',0,0,'48708528240','2026-12-11T03:49:01.370580+00:00','2026-12-11T03:49:01.370580+00:00');
 INSERT INTO "topics" VALUES(197,1604,66,'The Green-Veined White''s Chemical Guard Against Rival Males','the green veined white s chemical guard against rival males','reserved',0,0,'48857220032','2026-12-11T19:21:38.285182+00:00','2026-12-11T19:21:38.285182+00:00');
 INSERT INTO "topics" VALUES(198,943,67,'How the Marsh Frog Uses Magnetism to Find Mates','how the marsh frog uses magnetism to find mates','reserved',0,0,'48887750265','2026-12-11T22:19:20.528804+00:00','2026-12-11T22:19:20.528804+00:00');
+INSERT INTO "topics" VALUES(199,1534,68,'How the Ring-Billed Gull Lived To An Amazing 28 Years','how the ring billed gull lived to an amazing 28 years','reserved',0,0,'48912581614','2026-12-12T01:25:07.139885+00:00','2026-12-12T01:25:07.139885+00:00');
 INSERT INTO "topics" VALUES(2,NULL,NULL,'How desert beetles harvest water from thin air','how desert beetles harvest water from thin air','published',0,1,NULL,'2026-09-19T10:32:49.577222+00:00','2026-09-19T10:32:49.577222+00:00');
 INSERT INTO "topics" VALUES(20,NULL,NULL,'Why dogs get jealous just like humans do','why dogs get jealous just like humans do','published',0,1,NULL,'2026-09-23T03:57:57.253491+00:00','2026-09-23T03:57:57.253491+00:00');
 INSERT INTO "topics" VALUES(21,NULL,NULL,'How Arctic foxes survive minus 50 degrees','how arctic foxes survive minus 50 degrees','published',0,1,NULL,'2026-09-23T04:55:39.894103+00:00','2026-09-23T04:55:39.894103+00:00');
@@ -42472,7 +42474,7 @@ INSERT INTO "topics" VALUES(96,NULL,NULL,'Glowing Dragonfish: How Its Light Lure
 INSERT INTO "topics" VALUES(97,NULL,NULL,'Mossy Frog''s Toxic Skin: Nature''s Deadliest Defense','mossy frog s toxic skin nature s deadliest defense','published',0,1,NULL,'2026-10-18T09:51:26.748306+00:00','2026-10-18T09:51:26.748306+00:00');
 INSERT INTO "topics" VALUES(98,NULL,NULL,'How Gharial''s Needle‑Sharp Snout Slices Fish Instantly','how gharial s needle sharp snout slices fish instantly','published',0,1,NULL,'2026-10-18T14:07:52.138398+00:00','2026-10-18T14:07:52.138398+00:00');
 INSERT INTO "topics" VALUES(99,NULL,NULL,'Cheetah''s Secret Sprint Boost: How It Hits 70 MPH','cheetah s secret sprint boost how it hits 70 mph','published',0,1,NULL,'2026-10-18T18:16:00.393218+00:00','2026-10-18T18:16:00.393218+00:00');
-INSERT INTO "sqlite_sequence" VALUES('facts',67);
+INSERT INTO "sqlite_sequence" VALUES('facts',68);
 INSERT INTO "sqlite_sequence" VALUES('groups',18);
 INSERT INTO "sqlite_sequence" VALUES('species',2040);
-INSERT INTO "sqlite_sequence" VALUES('topics',198);
+INSERT INTO "sqlite_sequence" VALUES('topics',199);
