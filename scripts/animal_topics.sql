@@ -14,7 +14,7 @@ INSERT INTO "meta" VALUES('legacy_migrated','1');
 INSERT INTO "meta" VALUES('living_min_sitelinks','20');
 INSERT INTO "meta" VALUES('living_offset','2621');
 INSERT INTO "meta" VALUES('name_fix_v1','1');
-INSERT INTO "meta" VALUES('publish_slots_taken','2026-12-13T05:00:00Z,2026-12-13T07:30:00Z,2026-12-13T10:00:00Z,2026-12-13T12:30:00Z');
+INSERT INTO "meta" VALUES('publish_slots_taken','');
 INSERT INTO "meta" VALUES('text_refresh_v1','1');
 INSERT INTO "meta" VALUES('wishlist_unresolved','[]');
 INSERT INTO "groups" VALUES(1,'Mammal','class');
@@ -19105,7 +19105,7 @@ The grivet''s facial skin, hands, and feet are black. The face has a white line 
 The main habitat of the grivet is savanna woodlands. Its range is Sudan east of the White Nile, Eritrea, and Ethiopia east to the Rift Valley. It is also found in Djibouti. The grivet needs to live around a source of water, especially during the dry season. It is able to adapt to many environments.
 
 == Behavior ==
-The grivet is most active in the morning and early evening. It stays on the ground most of the day to eat, and at night it sleeps in trees. The grivet spends a lot of time grooming, playing, climbing, and play fighting; all of these things help to ensure its survival. Its eating habits consist of eating mostly fruits, vegetables, and sometimes small mammals, insects, and birds, making it an omnivore. It also scavenges for human food. It must drink water daily, especially in the dry seasons. It is one of few species that has multiple-male groups that are of moderate size. In the hierarchy of males, an individual shows his dominance by putting his tail in a stiff, upright position and strolling past lower-ranked males.  They travel in packs, and usually move on all fours or quadrupedally, except when using both hands for carrying, when they manage to walk and run quite comfortably on two l','["grivet", "vervet monkey"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-11T10:11:38.652968+00:00','wikidata_living');
+The grivet is most active in the morning and early evening. It stays on the ground most of the day to eat, and at night it sleeps in trees. The grivet spends a lot of time grooming, playing, climbing, and play fighting; all of these things help to ensure its survival. Its eating habits consist of eating mostly fruits, vegetables, and sometimes small mammals, insects, and birds, making it an omnivore. It also scavenges for human food. It must drink water daily, especially in the dry seasons. It is one of few species that has multiple-male groups that are of moderate size. In the hierarchy of males, an individual shows his dominance by putting his tail in a stiff, upright position and strolling past lower-ranked males.  They travel in packs, and usually move on all fours or quadrupedally, except when using both hands for carrying, when they manage to walk and run quite comfortably on two l','["grivet", "vervet monkey"]',NULL,'done',1,'active',NULL,1,'2026-12-13T17:27:23.999884+00:00','2026-12-11T10:11:38.652968+00:00','wikidata_living');
 INSERT INTO "species" VALUES(2009,'Q257670','Papio ursinus','Chacma baboon','Chacma baboon',0,42,16824,4.22595507289601446e+00,1.0,'The chacma baboon (Papio ursinus), also known as the Cape baboon, is, like all other baboons, from the Old World monkey family. It is one of the largest of all monkeys. Located primarily in southern Africa, the chacma baboon has a wide variety of social behaviours, including a dominance hierarchy, collective foraging, adoption of young by females, and friendship pairings. These behaviors form parts of a complex evolutionary ecology. In general, the species is not threatened, but human population pressure has increased contact between humans and baboons. Hunting, trapping, and accidents kill or remove many baboons from the wild, thereby reducing baboon numbers and disrupting their social structure.
 
 == Physical description ==
@@ -42278,6 +42278,7 @@ INSERT INTO "facts" VALUES(70,1388,'Cave‑dwelling individuals in Gabon develop
 INSERT INTO "facts" VALUES(71,1638,'The yellow-footed green pigeon mainly eats fruit, especially figs, making it an arboreal frugivore.','fruit diet fig preference','2026-12-12T20:59:28.163872+00:00');
 INSERT INTO "facts" VALUES(72,6,'Polar bears can dive for as long as three minutes.','polar bear dive duration','2026-12-12T23:58:28.683793+00:00');
 INSERT INTO "facts" VALUES(73,263,'Eurasian beavers create wetlands that boost populations of water voles, otters, and shrews.','wetland creation benefits','2026-12-13T02:16:12.432485+00:00');
+INSERT INTO "facts" VALUES(74,2008,'Grivets are omnivores that eat fruits, vegetables, small mammals, insects, birds and even scavenge human food.','omnivorous diet variety','2026-12-13T17:27:23.999884+00:00');
 INSERT INTO "facts" VALUES(8,288,'Elk can produce a high‑pitched bugle that reaches frequencies of up to 4000 Hz.','high frequency bugling','2026-11-13T18:01:02.536757+00:00');
 INSERT INTO "facts" VALUES(9,414,'Bagaceratops retained a fairly primitive overall anatomy despite appearing late in the dinosaur era.','primitive anatomy late','2026-11-14T06:59:04.688754+00:00');
 INSERT INTO "topics" VALUES(1,NULL,NULL,'What actually lives at the bottom of the Mariana Trench','what actually lives at the bottom of the mariana trench','published',0,1,NULL,'2026-09-19T07:22:04.178581+00:00','2026-09-19T07:22:04.178581+00:00');
@@ -42398,6 +42399,7 @@ INSERT INTO "topics" VALUES(201,1388,70,'How the Dwarf Crocodile Gets Orange Ski
 INSERT INTO "topics" VALUES(202,1638,71,'Why the Yellow-Footed Green Pigeon Loves Fig Trees','why the yellow footed green pigeon loves fig trees','reserved',0,0,'49025502289','2026-12-12T20:59:28.163872+00:00','2026-12-12T20:59:28.163872+00:00');
 INSERT INTO "topics" VALUES(203,6,72,'The Polar Bear That Can Hold Its Breath Three Minutes','the polar bear that can hold its breath three minutes','reserved',0,0,'49043006899','2026-12-12T23:58:28.683793+00:00','2026-12-12T23:58:28.683793+00:00');
 INSERT INTO "topics" VALUES(204,263,73,'The Eurasian Beaver''s Wetlands Help Other Species Thrive','the eurasian beaver s wetlands help other species thrive','reserved',0,0,'49055401533','2026-12-13T02:16:12.432485+00:00','2026-12-13T02:16:12.432485+00:00');
+INSERT INTO "topics" VALUES(205,2008,74,'Why the Grivet Eats Anything From Fruit to Small Mammals','why the grivet eats anything from fruit to small mammals','reserved',0,0,'49140464075','2026-12-13T17:27:23.999884+00:00','2026-12-13T17:27:23.999884+00:00');
 INSERT INTO "topics" VALUES(21,NULL,NULL,'How Arctic foxes survive minus 50 degrees','how arctic foxes survive minus 50 degrees','published',0,1,NULL,'2026-09-23T04:55:39.894103+00:00','2026-09-23T04:55:39.894103+00:00');
 INSERT INTO "topics" VALUES(22,NULL,NULL,'Why sloths only poop once a week','why sloths only poop once a week','published',0,1,NULL,'2026-09-23T11:03:50.803326+00:00','2026-09-23T11:03:50.803326+00:00');
 INSERT INTO "topics" VALUES(23,NULL,NULL,'Why octopuses have nine brains, not one','why octopuses have nine brains not one','published',0,1,NULL,'2026-09-23T11:42:29.582050+00:00','2026-09-23T11:42:29.582050+00:00');
@@ -42484,7 +42486,7 @@ INSERT INTO "topics" VALUES(96,NULL,NULL,'Glowing Dragonfish: How Its Light Lure
 INSERT INTO "topics" VALUES(97,NULL,NULL,'Mossy Frog''s Toxic Skin: Nature''s Deadliest Defense','mossy frog s toxic skin nature s deadliest defense','published',0,1,NULL,'2026-10-18T09:51:26.748306+00:00','2026-10-18T09:51:26.748306+00:00');
 INSERT INTO "topics" VALUES(98,NULL,NULL,'How Gharial''s Needle‑Sharp Snout Slices Fish Instantly','how gharial s needle sharp snout slices fish instantly','published',0,1,NULL,'2026-10-18T14:07:52.138398+00:00','2026-10-18T14:07:52.138398+00:00');
 INSERT INTO "topics" VALUES(99,NULL,NULL,'Cheetah''s Secret Sprint Boost: How It Hits 70 MPH','cheetah s secret sprint boost how it hits 70 mph','published',0,1,NULL,'2026-10-18T18:16:00.393218+00:00','2026-10-18T18:16:00.393218+00:00');
-INSERT INTO "sqlite_sequence" VALUES('facts',73);
+INSERT INTO "sqlite_sequence" VALUES('facts',74);
 INSERT INTO "sqlite_sequence" VALUES('groups',18);
 INSERT INTO "sqlite_sequence" VALUES('species',2040);
-INSERT INTO "sqlite_sequence" VALUES('topics',204);
+INSERT INTO "sqlite_sequence" VALUES('topics',205);
