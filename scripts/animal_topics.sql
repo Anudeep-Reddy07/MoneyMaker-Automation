@@ -15171,7 +15171,7 @@ The last deepwater cisco specimens were recorded in Lake Michigan in 1951 and La
 Smith S.H. 1964. Status of the Deepwater Cisco Population of Lake Michigan. Transactions of the American Fisheries Society 93:155–163. Available from Deepwater Cisco (accessed April 19, 2018).
 Parker B.J. 1989. Status of the Deepwater Cisco, Coregonus johannae, in Canada. Canadian Field-Naturalist 103:168–170. Available from Deepwater Cisco (accessed February 15, 2018).
 World Conservation Monitoring Centre (1996). "Coregonus johannae". The IUCN Red List of Threatened Species. 1996: e.T5367A11123849. doi:10.2305/IUCN.UK.1996.RLTS.T5367A11123849.en. Retrieved 24 December 2017.
-Froese, Rainer; Pauly, Daniel (eds.). "Coregonus johannae". FishBase. February 2008 version.','["cisco fish", "Great Lakes fish"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-07T01:51:45.691811+00:00','wikidata_extinct');
+Froese, Rainer; Pauly, Daniel (eds.). "Coregonus johannae". FishBase. February 2008 version.','["cisco fish", "Great Lakes fish"]',NULL,'done',1,'active',NULL,1,'2026-12-14T02:11:05.271099+00:00','2026-12-07T01:51:45.691811+00:00','wikidata_extinct');
 INSERT INTO "species" VALUES(1792,'Q1418323','Chenonetta finschi','Finsch''s duck','Finsch''s duck',1,16,1921,3.28375338333252653e+00,1.0,'Finsch''s duck (Chenonetta finschi) (Māori: Manutahora) is an extinct species of large terrestrial duck that was endemic to New Zealand. The species was possibly once the most common duck in New Zealand, a supposition based on the frequency of its fossils in bone deposits.
 
 
@@ -42281,6 +42281,7 @@ INSERT INTO "facts" VALUES(73,263,'Eurasian beavers create wetlands that boost p
 INSERT INTO "facts" VALUES(74,2008,'Grivets are omnivores that eat fruits, vegetables, small mammals, insects, birds and even scavenge human food.','omnivorous diet variety','2026-12-13T17:27:23.999884+00:00');
 INSERT INTO "facts" VALUES(75,999,'Adult tamaraws are solitary and rarely form herds, unlike most bovines.','adult solitary behavior','2026-12-13T20:16:16.530034+00:00');
 INSERT INTO "facts" VALUES(76,1554,'The species was officially declared extinct in 2020.','declared extinct 2020','2026-12-13T23:42:38.678901+00:00');
+INSERT INTO "facts" VALUES(77,1791,'The deepwater cisco may have been the same species as the still‑living shortjaw cisco.','possible living relative','2026-12-14T02:11:05.271099+00:00');
 INSERT INTO "facts" VALUES(8,288,'Elk can produce a high‑pitched bugle that reaches frequencies of up to 4000 Hz.','high frequency bugling','2026-11-13T18:01:02.536757+00:00');
 INSERT INTO "facts" VALUES(9,414,'Bagaceratops retained a fairly primitive overall anatomy despite appearing late in the dinosaur era.','primitive anatomy late','2026-11-14T06:59:04.688754+00:00');
 INSERT INTO "topics" VALUES(1,NULL,NULL,'What actually lives at the bottom of the Mariana Trench','what actually lives at the bottom of the mariana trench','published',0,1,NULL,'2026-09-19T07:22:04.178581+00:00','2026-09-19T07:22:04.178581+00:00');
@@ -42404,6 +42405,7 @@ INSERT INTO "topics" VALUES(204,263,73,'The Eurasian Beaver''s Wetlands Help Oth
 INSERT INTO "topics" VALUES(205,2008,74,'Why the Grivet Eats Anything From Fruit to Small Mammals','why the grivet eats anything from fruit to small mammals','reserved',0,0,'49140464075','2026-12-13T17:27:23.999884+00:00','2026-12-13T17:27:23.999884+00:00');
 INSERT INTO "topics" VALUES(206,999,75,'Why the Tamaraw Lives Alone Like a Lone Wolf','why the tamaraw lives alone like a lone wolf','reserved',0,0,'49158410160','2026-12-13T20:16:16.530034+00:00','2026-12-13T20:16:16.530034+00:00');
 INSERT INTO "topics" VALUES(207,1554,76,'The Lost Giant Featherback Declared Extinct in 2020','the lost giant featherback declared extinct in 2020','reserved',0,0,'49180311376','2026-12-13T23:42:38.678901+00:00','2026-12-13T23:42:38.678901+00:00');
+INSERT INTO "topics" VALUES(208,1791,77,'The Lost Deepwater Cisco and Its Living Shortjaw Cousin','the lost deepwater cisco and its living shortjaw cousin','reserved',0,0,'49196579768','2026-12-14T02:11:05.271099+00:00','2026-12-14T02:11:05.271099+00:00');
 INSERT INTO "topics" VALUES(21,NULL,NULL,'How Arctic foxes survive minus 50 degrees','how arctic foxes survive minus 50 degrees','published',0,1,NULL,'2026-09-23T04:55:39.894103+00:00','2026-09-23T04:55:39.894103+00:00');
 INSERT INTO "topics" VALUES(22,NULL,NULL,'Why sloths only poop once a week','why sloths only poop once a week','published',0,1,NULL,'2026-09-23T11:03:50.803326+00:00','2026-09-23T11:03:50.803326+00:00');
 INSERT INTO "topics" VALUES(23,NULL,NULL,'Why octopuses have nine brains, not one','why octopuses have nine brains not one','published',0,1,NULL,'2026-09-23T11:42:29.582050+00:00','2026-09-23T11:42:29.582050+00:00');
@@ -42490,7 +42492,7 @@ INSERT INTO "topics" VALUES(96,NULL,NULL,'Glowing Dragonfish: How Its Light Lure
 INSERT INTO "topics" VALUES(97,NULL,NULL,'Mossy Frog''s Toxic Skin: Nature''s Deadliest Defense','mossy frog s toxic skin nature s deadliest defense','published',0,1,NULL,'2026-10-18T09:51:26.748306+00:00','2026-10-18T09:51:26.748306+00:00');
 INSERT INTO "topics" VALUES(98,NULL,NULL,'How Gharial''s Needle‑Sharp Snout Slices Fish Instantly','how gharial s needle sharp snout slices fish instantly','published',0,1,NULL,'2026-10-18T14:07:52.138398+00:00','2026-10-18T14:07:52.138398+00:00');
 INSERT INTO "topics" VALUES(99,NULL,NULL,'Cheetah''s Secret Sprint Boost: How It Hits 70 MPH','cheetah s secret sprint boost how it hits 70 mph','published',0,1,NULL,'2026-10-18T18:16:00.393218+00:00','2026-10-18T18:16:00.393218+00:00');
-INSERT INTO "sqlite_sequence" VALUES('facts',76);
+INSERT INTO "sqlite_sequence" VALUES('facts',77);
 INSERT INTO "sqlite_sequence" VALUES('groups',18);
 INSERT INTO "sqlite_sequence" VALUES('species',2040);
-INSERT INTO "sqlite_sequence" VALUES('topics',207);
+INSERT INTO "sqlite_sequence" VALUES('topics',208);
