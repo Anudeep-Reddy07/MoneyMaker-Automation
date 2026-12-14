@@ -704,7 +704,7 @@ Lethargic and slow moving even in their native habitat, they exhibit timidity an
 Like all snakes, Indian pythons are strict carnivores and feed on mammals, birds, reptiles, and amphibians indiscriminately, but seem to prefer mammals. Roused to activity on sighting prey, the snake advances with a quivering tail and lunges with an open mouth. Live prey is constricted and killed. One or two coils are used to hold it in a tight grip. The prey, unable to breathe, succumbs and is subsequently swallowed head first. After a heavy meal, they are disinclined to move. If forced to, hard parts of the meal may tear through the body. Therefore, if disturbed, some specimens  disgorge their meal to escape from potential predators. After a heavy meal, an individual may fast for weeks, the longest recorded duration being 2 years. The python can swallow prey bigger than its diameter because its jaw bones are not connected. Moreover, prey cannot escape from its mouth because of the arra
 
 === Reproduction ===
-Oviparous, up to 100 eggs are laid by a female, which she protects and incubates. Towards this end, they are capable of raising their body temperature above the ambient level through muscular contractions. The hatchlings are 45–60 cm (18–24 in) in length and grow quickly. An artificial incubation method using climate-controlled environmental chambers was developed in India for successfully raising hatchlings from abandoned or unattended eggs.','["Indian python", "black-tailed python", "large snake"]',NULL,'done',1,'active',NULL,0,NULL,'2026-11-24T04:44:17.029197+00:00','wikidata_living');
+Oviparous, up to 100 eggs are laid by a female, which she protects and incubates. Towards this end, they are capable of raising their body temperature above the ambient level through muscular contractions. The hatchlings are 45–60 cm (18–24 in) in length and grow quickly. An artificial incubation method using climate-controlled environmental chambers was developed in India for successfully raising hatchlings from abandoned or unattended eggs.','["Indian python", "black-tailed python", "large snake"]',NULL,'done',1,'active',NULL,1,'2026-12-14T23:14:17.230204+00:00','2026-11-24T04:44:17.029197+00:00','wikidata_living');
 INSERT INTO "species" VALUES(1031,'Q27098','Pleuronectes platessa','European plaice','European plaice',0,54,8856,3.94728664467779832e+00,1.0,'The European plaice (Pleuronectes platessa), commonly referred to as simply plaice, or schol in Dutch, is a species of marine flatfish in the genus Pleuronectes of the family Pleuronectidae.
 
 == Description ==
@@ -42283,6 +42283,7 @@ INSERT INTO "facts" VALUES(75,999,'Adult tamaraws are solitary and rarely form h
 INSERT INTO "facts" VALUES(76,1554,'The species was officially declared extinct in 2020.','declared extinct 2020','2026-12-13T23:42:38.678901+00:00');
 INSERT INTO "facts" VALUES(77,1791,'The deepwater cisco may have been the same species as the still‑living shortjaw cisco.','possible living relative','2026-12-14T02:11:05.271099+00:00');
 INSERT INTO "facts" VALUES(78,402,'They can dive deeper than 1,000 meters while hunting for jellyfish.','deep diving hunting','2026-12-14T18:59:17.917437+00:00');
+INSERT INTO "facts" VALUES(79,1030,'After a heavy meal, an Indian python may fast for up to two years, the longest recorded duration.','long fasting period','2026-12-14T23:14:17.230204+00:00');
 INSERT INTO "facts" VALUES(8,288,'Elk can produce a high‑pitched bugle that reaches frequencies of up to 4000 Hz.','high frequency bugling','2026-11-13T18:01:02.536757+00:00');
 INSERT INTO "facts" VALUES(9,414,'Bagaceratops retained a fairly primitive overall anatomy despite appearing late in the dinosaur era.','primitive anatomy late','2026-11-14T06:59:04.688754+00:00');
 INSERT INTO "topics" VALUES(1,NULL,NULL,'What actually lives at the bottom of the Mariana Trench','what actually lives at the bottom of the mariana trench','published',0,1,NULL,'2026-09-19T07:22:04.178581+00:00','2026-09-19T07:22:04.178581+00:00');
@@ -42409,6 +42410,7 @@ INSERT INTO "topics" VALUES(207,1554,76,'The Lost Giant Featherback Declared Ext
 INSERT INTO "topics" VALUES(208,1791,77,'The Lost Deepwater Cisco and Its Living Shortjaw Cousin','the lost deepwater cisco and its living shortjaw cousin','reserved',0,0,'49196579768','2026-12-14T02:11:05.271099+00:00','2026-12-14T02:11:05.271099+00:00');
 INSERT INTO "topics" VALUES(209,402,78,'How the Leatherback Sea Turtle Hunts Below One Thousand Meters','how the leatherback sea turtle hunts below one thousand meters','reserved',0,0,'49366609137','2026-12-14T18:59:17.917437+00:00','2026-12-14T18:59:17.917437+00:00');
 INSERT INTO "topics" VALUES(21,NULL,NULL,'How Arctic foxes survive minus 50 degrees','how arctic foxes survive minus 50 degrees','published',0,1,NULL,'2026-09-23T04:55:39.894103+00:00','2026-09-23T04:55:39.894103+00:00');
+INSERT INTO "topics" VALUES(210,1030,79,'How the Indian Python Survives Two Years Without Eating','how the indian python survives two years without eating','reserved',0,0,'49417040269','2026-12-14T23:14:17.230204+00:00','2026-12-14T23:14:17.230204+00:00');
 INSERT INTO "topics" VALUES(22,NULL,NULL,'Why sloths only poop once a week','why sloths only poop once a week','published',0,1,NULL,'2026-09-23T11:03:50.803326+00:00','2026-09-23T11:03:50.803326+00:00');
 INSERT INTO "topics" VALUES(23,NULL,NULL,'Why octopuses have nine brains, not one','why octopuses have nine brains not one','published',0,1,NULL,'2026-09-23T11:42:29.582050+00:00','2026-09-23T11:42:29.582050+00:00');
 INSERT INTO "topics" VALUES(24,NULL,NULL,'Why crows can recognize human faces for years','why crows can recognize human faces for years','published',0,1,NULL,'2026-09-23T11:46:29.953361+00:00','2026-09-23T11:46:29.953361+00:00');
@@ -42494,7 +42496,7 @@ INSERT INTO "topics" VALUES(96,NULL,NULL,'Glowing Dragonfish: How Its Light Lure
 INSERT INTO "topics" VALUES(97,NULL,NULL,'Mossy Frog''s Toxic Skin: Nature''s Deadliest Defense','mossy frog s toxic skin nature s deadliest defense','published',0,1,NULL,'2026-10-18T09:51:26.748306+00:00','2026-10-18T09:51:26.748306+00:00');
 INSERT INTO "topics" VALUES(98,NULL,NULL,'How Gharial''s Needle‑Sharp Snout Slices Fish Instantly','how gharial s needle sharp snout slices fish instantly','published',0,1,NULL,'2026-10-18T14:07:52.138398+00:00','2026-10-18T14:07:52.138398+00:00');
 INSERT INTO "topics" VALUES(99,NULL,NULL,'Cheetah''s Secret Sprint Boost: How It Hits 70 MPH','cheetah s secret sprint boost how it hits 70 mph','published',0,1,NULL,'2026-10-18T18:16:00.393218+00:00','2026-10-18T18:16:00.393218+00:00');
-INSERT INTO "sqlite_sequence" VALUES('facts',78);
+INSERT INTO "sqlite_sequence" VALUES('facts',79);
 INSERT INTO "sqlite_sequence" VALUES('groups',18);
 INSERT INTO "sqlite_sequence" VALUES('species',2040);
-INSERT INTO "sqlite_sequence" VALUES('topics',209);
+INSERT INTO "sqlite_sequence" VALUES('topics',210);
