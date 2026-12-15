@@ -14,7 +14,7 @@ INSERT INTO "meta" VALUES('legacy_migrated','1');
 INSERT INTO "meta" VALUES('living_min_sitelinks','20');
 INSERT INTO "meta" VALUES('living_offset','2621');
 INSERT INTO "meta" VALUES('name_fix_v1','1');
-INSERT INTO "meta" VALUES('publish_slots_taken','2026-12-15T10:00:00Z,2026-12-15T12:30:00Z');
+INSERT INTO "meta" VALUES('publish_slots_taken','');
 INSERT INTO "meta" VALUES('text_refresh_v1','1');
 INSERT INTO "meta" VALUES('wishlist_unresolved','[]');
 INSERT INTO "groups" VALUES(1,'Mammal','class');
@@ -5948,7 +5948,7 @@ It was last observed in 1906 on Little Mangere Island. The population was likely
 
 
 == External links ==
-Chatham Island Bellbird / Komako. by Paul Martinson. Artwork produced for the book Extinct Birds of New Zealand, by Alan Tennyson, Te Papa Press, Wellington, 2006','["New Zealand bellbird", "New Zealand forest"]',NULL,'done',1,'active',NULL,0,NULL,'2026-11-28T02:40:06.351908+00:00','wikidata_extinct');
+Chatham Island Bellbird / Komako. by Paul Martinson. Artwork produced for the book Extinct Birds of New Zealand, by Alan Tennyson, Te Papa Press, Wellington, 2006','["New Zealand bellbird", "New Zealand forest"]',NULL,'done',1,'active',NULL,1,'2026-12-15T22:56:22.035341+00:00','2026-11-28T02:40:06.351908+00:00','wikidata_extinct');
 INSERT INTO "species" VALUES(1313,'Q674329','Gerygone insularis','Lord Howe gerygone','Lord Howe gerygone',1,20,480,2.68214507637383192e+00,1.0,'The Lord Howe gerygone or  Lord Howe gerygone flyeater (Gerygone insularis) is an extinct small bird in the family Acanthizidae, brown and greyish in color. Its head was brown apart from a pale grey eye-ring and a grey throat and chin, many parts of the animal varied to the colour of yellow, this being apparent in its bright yellow belly. It made its home in the canopies of the island''s forest until the early 20th century. The bird has had a variety of monikers: locally, it was known as the "rain-bird" due to its activity after the rains, or the "pop-goes-the-weasel", due to the similarity of its song to the well-known tune. The bird was endemic  to Lord Howe Island in the Tasman Sea (part of New South Wales, Australia). There have been no records of the species since 1928, and it is considered to be extinct.  Its extinction is almost certainly due to predation by black rats which were a
 
 == Physiology ==
@@ -42287,6 +42287,7 @@ INSERT INTO "facts" VALUES(79,1030,'After a heavy meal, an Indian python may fas
 INSERT INTO "facts" VALUES(8,288,'Elk can produce a high‑pitched bugle that reaches frequencies of up to 4000 Hz.','high frequency bugling','2026-11-13T18:01:02.536757+00:00');
 INSERT INTO "facts" VALUES(80,1830,'Adult anglewing butterflies fold their wings to look like dead leaves, a camouflage that helps them avoid predators.','adult leaf mimicry','2026-12-15T04:56:15.875304+00:00');
 INSERT INTO "facts" VALUES(81,1846,'Glaucus atlanticus preys on the dangerous Portuguese man‑o‑war and stores its venomous nematocysts for later use.','kleptocnidy venom storage','2026-12-15T07:56:07.977255+00:00');
+INSERT INTO "facts" VALUES(82,1312,'Its song was praised as "the sweetest‑throated of all the Antipodean songsters," a claim that sets it apart from the New Zealand bellbird’s call.','sweetest throated song','2026-12-15T22:56:22.035341+00:00');
 INSERT INTO "facts" VALUES(9,414,'Bagaceratops retained a fairly primitive overall anatomy despite appearing late in the dinosaur era.','primitive anatomy late','2026-11-14T06:59:04.688754+00:00');
 INSERT INTO "topics" VALUES(1,NULL,NULL,'What actually lives at the bottom of the Mariana Trench','what actually lives at the bottom of the mariana trench','published',0,1,NULL,'2026-09-19T07:22:04.178581+00:00','2026-09-19T07:22:04.178581+00:00');
 INSERT INTO "topics" VALUES(10,NULL,NULL,'Why most of the ocean floor remains unmapped','why most of the ocean floor remains unmapped','published',0,1,NULL,'2026-09-20T23:04:15.891208+00:00','2026-09-20T23:04:15.891208+00:00');
@@ -42415,6 +42416,7 @@ INSERT INTO "topics" VALUES(21,NULL,NULL,'How Arctic foxes survive minus 50 degr
 INSERT INTO "topics" VALUES(210,1030,79,'How the Indian Python Survives Two Years Without Eating','how the indian python survives two years without eating','reserved',0,0,'49417040269','2026-12-14T23:14:17.230204+00:00','2026-12-14T23:14:17.230204+00:00');
 INSERT INTO "topics" VALUES(211,1830,80,'How the Anglewing Butterfly Turns Into a Dead Leaf','how the anglewing butterfly turns into a dead leaf','reserved',0,0,'49466886235','2026-12-15T04:56:15.875304+00:00','2026-12-15T04:56:15.875304+00:00');
 INSERT INTO "topics" VALUES(212,1846,81,'The Blue Dragon That Steals Venom From Portuguese Man-o-War','the blue dragon that steals venom from portuguese man o war','reserved',0,0,'49492374181','2026-12-15T07:56:07.977255+00:00','2026-12-15T07:56:07.977255+00:00');
+INSERT INTO "topics" VALUES(213,1312,82,'Why the Lost Chatham Islands Bellbird Had the Sweetest Song in Antipodes','why the lost chatham islands bellbird had the sweetest song in antipodes','reserved',0,0,'49668374639','2026-12-15T22:56:22.035341+00:00','2026-12-15T22:56:22.035341+00:00');
 INSERT INTO "topics" VALUES(22,NULL,NULL,'Why sloths only poop once a week','why sloths only poop once a week','published',0,1,NULL,'2026-09-23T11:03:50.803326+00:00','2026-09-23T11:03:50.803326+00:00');
 INSERT INTO "topics" VALUES(23,NULL,NULL,'Why octopuses have nine brains, not one','why octopuses have nine brains not one','published',0,1,NULL,'2026-09-23T11:42:29.582050+00:00','2026-09-23T11:42:29.582050+00:00');
 INSERT INTO "topics" VALUES(24,NULL,NULL,'Why crows can recognize human faces for years','why crows can recognize human faces for years','published',0,1,NULL,'2026-09-23T11:46:29.953361+00:00','2026-09-23T11:46:29.953361+00:00');
@@ -42500,7 +42502,7 @@ INSERT INTO "topics" VALUES(96,NULL,NULL,'Glowing Dragonfish: How Its Light Lure
 INSERT INTO "topics" VALUES(97,NULL,NULL,'Mossy Frog''s Toxic Skin: Nature''s Deadliest Defense','mossy frog s toxic skin nature s deadliest defense','published',0,1,NULL,'2026-10-18T09:51:26.748306+00:00','2026-10-18T09:51:26.748306+00:00');
 INSERT INTO "topics" VALUES(98,NULL,NULL,'How Gharial''s Needle‑Sharp Snout Slices Fish Instantly','how gharial s needle sharp snout slices fish instantly','published',0,1,NULL,'2026-10-18T14:07:52.138398+00:00','2026-10-18T14:07:52.138398+00:00');
 INSERT INTO "topics" VALUES(99,NULL,NULL,'Cheetah''s Secret Sprint Boost: How It Hits 70 MPH','cheetah s secret sprint boost how it hits 70 mph','published',0,1,NULL,'2026-10-18T18:16:00.393218+00:00','2026-10-18T18:16:00.393218+00:00');
-INSERT INTO "sqlite_sequence" VALUES('facts',81);
+INSERT INTO "sqlite_sequence" VALUES('facts',82);
 INSERT INTO "sqlite_sequence" VALUES('groups',18);
 INSERT INTO "sqlite_sequence" VALUES('species',2040);
-INSERT INTO "sqlite_sequence" VALUES('topics',212);
+INSERT INTO "sqlite_sequence" VALUES('topics',213);
