@@ -14,7 +14,7 @@ INSERT INTO "meta" VALUES('legacy_migrated','1');
 INSERT INTO "meta" VALUES('living_min_sitelinks','20');
 INSERT INTO "meta" VALUES('living_offset','2621');
 INSERT INTO "meta" VALUES('name_fix_v1','1');
-INSERT INTO "meta" VALUES('publish_slots_taken','2026-12-15T07:30:00Z,2026-12-15T10:00:00Z');
+INSERT INTO "meta" VALUES('publish_slots_taken','2026-12-15T10:00:00Z');
 INSERT INTO "meta" VALUES('text_refresh_v1','1');
 INSERT INTO "meta" VALUES('wishlist_unresolved','[]');
 INSERT INTO "groups" VALUES(1,'Mammal','class');
@@ -16144,7 +16144,7 @@ This nudibranch is pelagic, and some evidence indicates that it occurs throughou
 
 == Life history and behaviour ==
 G. atlanticus preys on other larger pelagic organisms. The sea slugs can move toward prey or mates by using their cerata, the thin feather-like "fingers" on its body, to make slow swimming movements. They are known to prey on the dangerously venomous Portuguese man o'' war (Physalia physalis), the by-the-wind-sailor (Velella velella), the blue button (Porpita porpita), and the violet snail, Janthina janthina. Occasionally, individuals attack and eat other individuals in captivity.
-The species is able to feed on the Portuguese man o'' war due to its immunity to the venomous nematocysts. The slug consumes chunks of the organism and appears to select and store the most venomous nematocysts for its own use against future prey in a process called kleptocnidy. The nematocysts are collected in specialised sacs (cnidosacs) at the tip of the animal''s cerata. Because G. atlanticus concentrates the v','["blue dragon", "sea slug", "pelagic"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-08T06:45:05.815518+00:00','wikidata_living');
+The species is able to feed on the Portuguese man o'' war due to its immunity to the venomous nematocysts. The slug consumes chunks of the organism and appears to select and store the most venomous nematocysts for its own use against future prey in a process called kleptocnidy. The nematocysts are collected in specialised sacs (cnidosacs) at the tip of the animal''s cerata. Because G. atlanticus concentrates the v','["blue dragon", "sea slug", "pelagic"]',NULL,'done',1,'active',NULL,1,'2026-12-15T07:56:07.977255+00:00','2026-12-08T06:45:05.815518+00:00','wikidata_living');
 INSERT INTO "species" VALUES(1847,'Q1459','Hemiechinus auritus','Long-eared hedgehog','Long-eared hedgehog',0,43,5187,3.71499996741204263e+00,1.0,'The long-eared hedgehog (Hemiechinus auritus) is a species of hedgehog native to Central Asian countries and some countries of the Middle East. The long-eared hedgehog lives in burrows that it either makes or finds and is distinguished by its long ears. It is considered one of the smallest Middle Eastern hedgehogs. This hedgehog is insectivorous but may also feed on small vertebrates and plants. In captivity they can live for over 7 years. Wild hedgehogs have been found to carry Rhipicephalus sanguineus, the brown dog tick, which can transmit Boutonneuse fever.
 
 == Description ==
@@ -42286,6 +42286,7 @@ INSERT INTO "facts" VALUES(78,402,'They can dive deeper than 1,000 meters while 
 INSERT INTO "facts" VALUES(79,1030,'After a heavy meal, an Indian python may fast for up to two years, the longest recorded duration.','long fasting period','2026-12-14T23:14:17.230204+00:00');
 INSERT INTO "facts" VALUES(8,288,'Elk can produce a high‑pitched bugle that reaches frequencies of up to 4000 Hz.','high frequency bugling','2026-11-13T18:01:02.536757+00:00');
 INSERT INTO "facts" VALUES(80,1830,'Adult anglewing butterflies fold their wings to look like dead leaves, a camouflage that helps them avoid predators.','adult leaf mimicry','2026-12-15T04:56:15.875304+00:00');
+INSERT INTO "facts" VALUES(81,1846,'Glaucus atlanticus preys on the dangerous Portuguese man‑o‑war and stores its venomous nematocysts for later use.','kleptocnidy venom storage','2026-12-15T07:56:07.977255+00:00');
 INSERT INTO "facts" VALUES(9,414,'Bagaceratops retained a fairly primitive overall anatomy despite appearing late in the dinosaur era.','primitive anatomy late','2026-11-14T06:59:04.688754+00:00');
 INSERT INTO "topics" VALUES(1,NULL,NULL,'What actually lives at the bottom of the Mariana Trench','what actually lives at the bottom of the mariana trench','published',0,1,NULL,'2026-09-19T07:22:04.178581+00:00','2026-09-19T07:22:04.178581+00:00');
 INSERT INTO "topics" VALUES(10,NULL,NULL,'Why most of the ocean floor remains unmapped','why most of the ocean floor remains unmapped','published',0,1,NULL,'2026-09-20T23:04:15.891208+00:00','2026-09-20T23:04:15.891208+00:00');
@@ -42413,6 +42414,7 @@ INSERT INTO "topics" VALUES(209,402,78,'How the Leatherback Sea Turtle Hunts Bel
 INSERT INTO "topics" VALUES(21,NULL,NULL,'How Arctic foxes survive minus 50 degrees','how arctic foxes survive minus 50 degrees','published',0,1,NULL,'2026-09-23T04:55:39.894103+00:00','2026-09-23T04:55:39.894103+00:00');
 INSERT INTO "topics" VALUES(210,1030,79,'How the Indian Python Survives Two Years Without Eating','how the indian python survives two years without eating','reserved',0,0,'49417040269','2026-12-14T23:14:17.230204+00:00','2026-12-14T23:14:17.230204+00:00');
 INSERT INTO "topics" VALUES(211,1830,80,'How the Anglewing Butterfly Turns Into a Dead Leaf','how the anglewing butterfly turns into a dead leaf','reserved',0,0,'49466886235','2026-12-15T04:56:15.875304+00:00','2026-12-15T04:56:15.875304+00:00');
+INSERT INTO "topics" VALUES(212,1846,81,'The Blue Dragon That Steals Venom From Portuguese Man-o-War','the blue dragon that steals venom from portuguese man o war','reserved',0,0,'49492374181','2026-12-15T07:56:07.977255+00:00','2026-12-15T07:56:07.977255+00:00');
 INSERT INTO "topics" VALUES(22,NULL,NULL,'Why sloths only poop once a week','why sloths only poop once a week','published',0,1,NULL,'2026-09-23T11:03:50.803326+00:00','2026-09-23T11:03:50.803326+00:00');
 INSERT INTO "topics" VALUES(23,NULL,NULL,'Why octopuses have nine brains, not one','why octopuses have nine brains not one','published',0,1,NULL,'2026-09-23T11:42:29.582050+00:00','2026-09-23T11:42:29.582050+00:00');
 INSERT INTO "topics" VALUES(24,NULL,NULL,'Why crows can recognize human faces for years','why crows can recognize human faces for years','published',0,1,NULL,'2026-09-23T11:46:29.953361+00:00','2026-09-23T11:46:29.953361+00:00');
@@ -42498,7 +42500,7 @@ INSERT INTO "topics" VALUES(96,NULL,NULL,'Glowing Dragonfish: How Its Light Lure
 INSERT INTO "topics" VALUES(97,NULL,NULL,'Mossy Frog''s Toxic Skin: Nature''s Deadliest Defense','mossy frog s toxic skin nature s deadliest defense','published',0,1,NULL,'2026-10-18T09:51:26.748306+00:00','2026-10-18T09:51:26.748306+00:00');
 INSERT INTO "topics" VALUES(98,NULL,NULL,'How Gharial''s Needle‑Sharp Snout Slices Fish Instantly','how gharial s needle sharp snout slices fish instantly','published',0,1,NULL,'2026-10-18T14:07:52.138398+00:00','2026-10-18T14:07:52.138398+00:00');
 INSERT INTO "topics" VALUES(99,NULL,NULL,'Cheetah''s Secret Sprint Boost: How It Hits 70 MPH','cheetah s secret sprint boost how it hits 70 mph','published',0,1,NULL,'2026-10-18T18:16:00.393218+00:00','2026-10-18T18:16:00.393218+00:00');
-INSERT INTO "sqlite_sequence" VALUES('facts',80);
+INSERT INTO "sqlite_sequence" VALUES('facts',81);
 INSERT INTO "sqlite_sequence" VALUES('groups',18);
 INSERT INTO "sqlite_sequence" VALUES('species',2040);
-INSERT INTO "sqlite_sequence" VALUES('topics',211);
+INSERT INTO "sqlite_sequence" VALUES('topics',212);
