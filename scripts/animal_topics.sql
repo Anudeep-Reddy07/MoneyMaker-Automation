@@ -16437,7 +16437,7 @@ It breeds in a stick nest in trees (often palms) in much of Africa south of the 
 
 == Ecology ==
 Like other vultures hooded vultures are scavengers, feeding mostly from carcasses of dead animals and waste which they find by soaring over savanna and around human habitation, including waste tips and abattoirs. They do however also feed on insects, and conglomerate in large numbers during insect emergences, for example termite emergences where they associate with Steppe Eagles. They are non-specialised, highly versatile scavengers and are commensal with humans in West Africa. They often move in flocks (50-250 individuals) in West Africa, especially when foraging at abattoirs or elephant carcasses, while in southern Africa they are solitary and secretive, making them hard to spot when nesting. They are known to follow scavenging African wild dogs and hyaenas. 
-This vulture is typically unafraid of humans, and frequently gathers around habitation. It is sometimes referred to as the "garb','["hooded vulture", "African vulture"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-09T04:45:38.410288+00:00','wikidata_living');
+This vulture is typically unafraid of humans, and frequently gathers around habitation. It is sometimes referred to as the "garb','["hooded vulture", "African vulture"]',NULL,'done',1,'active',NULL,1,'2026-12-16T16:38:48.724159+00:00','2026-12-09T04:45:38.410288+00:00','wikidata_living');
 INSERT INTO "species" VALUES(1863,'Q194313','Dolichotis patagonum','Patagonian mara','Patagonian mara',0,43,26125,4.41707292251318772e+00,1.0,'The Patagonian mara (Dolichotis patagonum) is a rodent in the mara genus Dolichotis. It is also known as the Patagonian cavy or Patagonian hare. This herbivorous, somewhat rabbit-like animal is found in open and semi-open habitats in Argentina, including large parts of Patagonia. It is monogamous, but often breeds in warrens shared by several pairs.
 
 == Description ==
@@ -42292,6 +42292,7 @@ INSERT INTO "facts" VALUES(83,801,'Its life cycle includes a free‑swimming med
 INSERT INTO "facts" VALUES(84,699,'A mature rudd can consume up to 40% of its body weight in aquatic vegetation each day, turning about 80% of that into waste that enriches the water.','vegetation consumption waste','2026-12-16T03:39:10.525950+00:00');
 INSERT INTO "facts" VALUES(85,579,'Ants and their immatures make up the great bulk of its diet, comprising up to 90% of food in spring and summer.','ants dominate diet','2026-12-16T04:51:25.389079+00:00');
 INSERT INTO "facts" VALUES(86,176,'The Carolina parakeet ate cockleburs, a toxic plant containing glucosides, showing an unusual tolerance for poisonous food.','toxic plant consumption','2026-12-16T14:12:23.452404+00:00');
+INSERT INTO "facts" VALUES(87,1862,'During termite emergences, large numbers of hooded vultures congregate and associate with Steppe Eagles.','termite emergence gatherings','2026-12-16T16:38:48.724159+00:00');
 INSERT INTO "facts" VALUES(9,414,'Bagaceratops retained a fairly primitive overall anatomy despite appearing late in the dinosaur era.','primitive anatomy late','2026-11-14T06:59:04.688754+00:00');
 INSERT INTO "topics" VALUES(1,NULL,NULL,'What actually lives at the bottom of the Mariana Trench','what actually lives at the bottom of the mariana trench','published',0,1,NULL,'2026-09-19T07:22:04.178581+00:00','2026-09-19T07:22:04.178581+00:00');
 INSERT INTO "topics" VALUES(10,NULL,NULL,'Why most of the ocean floor remains unmapped','why most of the ocean floor remains unmapped','published',0,1,NULL,'2026-09-20T23:04:15.891208+00:00','2026-09-20T23:04:15.891208+00:00');
@@ -42425,6 +42426,7 @@ INSERT INTO "topics" VALUES(214,801,83,'The Dual Life Cycle of the Common Jellyf
 INSERT INTO "topics" VALUES(215,699,84,'How the Common Rudd Turns Plant Eating Into Nutrient-Rich Waste','how the common rudd turns plant eating into nutrient rich waste','reserved',0,0,'49711697162','2026-12-16T03:39:10.525950+00:00','2026-12-16T03:39:10.525950+00:00');
 INSERT INTO "topics" VALUES(216,579,85,'The Grey-Headed Woodpecker''s Surprising 90% Ant Diet','the grey headed woodpecker s surprising 90 ant diet','reserved',0,0,'49721504647','2026-12-16T04:51:25.389079+00:00','2026-12-16T04:51:25.389079+00:00');
 INSERT INTO "topics" VALUES(217,176,86,'The Extinct Carolina Parakeet''s Surprising Appetite for Toxic Cockleburs','the extinct carolina parakeet s surprising appetite for toxic cockleburs','reserved',0,0,'49816395428','2026-12-16T14:12:23.452404+00:00','2026-12-16T14:12:23.452404+00:00');
+INSERT INTO "topics" VALUES(218,1862,87,'Why Hooded Vultures Join Steppe Eagles at Termite Swarms','why hooded vultures join steppe eagles at termite swarms','reserved',0,0,'49843736620','2026-12-16T16:38:48.724159+00:00','2026-12-16T16:38:48.724159+00:00');
 INSERT INTO "topics" VALUES(22,NULL,NULL,'Why sloths only poop once a week','why sloths only poop once a week','published',0,1,NULL,'2026-09-23T11:03:50.803326+00:00','2026-09-23T11:03:50.803326+00:00');
 INSERT INTO "topics" VALUES(23,NULL,NULL,'Why octopuses have nine brains, not one','why octopuses have nine brains not one','published',0,1,NULL,'2026-09-23T11:42:29.582050+00:00','2026-09-23T11:42:29.582050+00:00');
 INSERT INTO "topics" VALUES(24,NULL,NULL,'Why crows can recognize human faces for years','why crows can recognize human faces for years','published',0,1,NULL,'2026-09-23T11:46:29.953361+00:00','2026-09-23T11:46:29.953361+00:00');
@@ -42510,7 +42512,7 @@ INSERT INTO "topics" VALUES(96,NULL,NULL,'Glowing Dragonfish: How Its Light Lure
 INSERT INTO "topics" VALUES(97,NULL,NULL,'Mossy Frog''s Toxic Skin: Nature''s Deadliest Defense','mossy frog s toxic skin nature s deadliest defense','published',0,1,NULL,'2026-10-18T09:51:26.748306+00:00','2026-10-18T09:51:26.748306+00:00');
 INSERT INTO "topics" VALUES(98,NULL,NULL,'How Gharial''s Needle‑Sharp Snout Slices Fish Instantly','how gharial s needle sharp snout slices fish instantly','published',0,1,NULL,'2026-10-18T14:07:52.138398+00:00','2026-10-18T14:07:52.138398+00:00');
 INSERT INTO "topics" VALUES(99,NULL,NULL,'Cheetah''s Secret Sprint Boost: How It Hits 70 MPH','cheetah s secret sprint boost how it hits 70 mph','published',0,1,NULL,'2026-10-18T18:16:00.393218+00:00','2026-10-18T18:16:00.393218+00:00');
-INSERT INTO "sqlite_sequence" VALUES('facts',86);
+INSERT INTO "sqlite_sequence" VALUES('facts',87);
 INSERT INTO "sqlite_sequence" VALUES('groups',18);
 INSERT INTO "sqlite_sequence" VALUES('species',2040);
-INSERT INTO "sqlite_sequence" VALUES('topics',217);
+INSERT INTO "sqlite_sequence" VALUES('topics',218);
