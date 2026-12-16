@@ -25922,7 +25922,7 @@ The animal''s population density appears to be low: in Kirindy Forest,
 === Diet ===
 The fossa is a carnivore that hunts small to medium-sized animals. One of eight carnivorous species endemic to Madagascar, the fossa is the island''s largest surviving endemic terrestrial mammal and the only predator capable of preying upon adults of all extant lemur species, the largest of which can weigh as much as 90 percent of the weight of the average fossa. Although it is the predominant predator of lemurs, reports of its dietary habits demonstrate a wide variety of prey selectivity and specialization depending on habitat and season; diet does not vary by sex. While the fossa is thought to be a lemur specialist in Ranomafana National Park, its diet is more variable in other rain forest habitats.
 
-The diet of the fossa in the wild has been studied by analyzing their distinctive scats, which resemble gray cylinders with twisted ends and measure 10–14 cm (3.9–5.5 in) long by 1.5–2.5 cm','["fossa", "Madagascar forest"]',NULL,'done',1,'active',NULL,0,NULL,'2026-11-14T23:53:41.798653+00:00','wikidata_living');
+The diet of the fossa in the wild has been studied by analyzing their distinctive scats, which resemble gray cylinders with twisted ends and measure 10–14 cm (3.9–5.5 in) long by 1.5–2.5 cm','["fossa", "Madagascar forest"]',NULL,'done',1,'active',NULL,1,'2026-12-16T18:52:19.388674+00:00','2026-11-14T23:53:41.798653+00:00','wikidata_living');
 INSERT INTO "species" VALUES(514,'Q187024','Vulpes corsac','Corsac fox','Corsac fox',0,69,16743,4.22385921533063,1.0,'The Corsac fox (Vulpes corsac), also known as a corsac, is a medium-sized fox found in steppes, semi-deserts and deserts in Central Asia, ranging into Mongolia and northern China. Since 2004, it has been classified as least concern by IUCN, but populations fluctuate significantly, and numbers can drop tenfold within a single year. It is also known as the steppe fox. The word "corsac" is derived from the Russian name for the animal, "korsák" (корса́к), derived ultimately from Turkic "karsak".
 
 == Description ==
@@ -42293,6 +42293,7 @@ INSERT INTO "facts" VALUES(84,699,'A mature rudd can consume up to 40% of its bo
 INSERT INTO "facts" VALUES(85,579,'Ants and their immatures make up the great bulk of its diet, comprising up to 90% of food in spring and summer.','ants dominate diet','2026-12-16T04:51:25.389079+00:00');
 INSERT INTO "facts" VALUES(86,176,'The Carolina parakeet ate cockleburs, a toxic plant containing glucosides, showing an unusual tolerance for poisonous food.','toxic plant consumption','2026-12-16T14:12:23.452404+00:00');
 INSERT INTO "facts" VALUES(87,1862,'During termite emergences, large numbers of hooded vultures congregate and associate with Steppe Eagles.','termite emergence gatherings','2026-12-16T16:38:48.724159+00:00');
+INSERT INTO "facts" VALUES(88,513,'The fossa is the only predator on Madagascar capable of killing adult lemurs, some weighing nearly as much as the fossa itself.','only adult lemur predator','2026-12-16T18:52:19.388674+00:00');
 INSERT INTO "facts" VALUES(9,414,'Bagaceratops retained a fairly primitive overall anatomy despite appearing late in the dinosaur era.','primitive anatomy late','2026-11-14T06:59:04.688754+00:00');
 INSERT INTO "topics" VALUES(1,NULL,NULL,'What actually lives at the bottom of the Mariana Trench','what actually lives at the bottom of the mariana trench','published',0,1,NULL,'2026-09-19T07:22:04.178581+00:00','2026-09-19T07:22:04.178581+00:00');
 INSERT INTO "topics" VALUES(10,NULL,NULL,'Why most of the ocean floor remains unmapped','why most of the ocean floor remains unmapped','published',0,1,NULL,'2026-09-20T23:04:15.891208+00:00','2026-09-20T23:04:15.891208+00:00');
@@ -42427,6 +42428,7 @@ INSERT INTO "topics" VALUES(215,699,84,'How the Common Rudd Turns Plant Eating I
 INSERT INTO "topics" VALUES(216,579,85,'The Grey-Headed Woodpecker''s Surprising 90% Ant Diet','the grey headed woodpecker s surprising 90 ant diet','reserved',0,0,'49721504647','2026-12-16T04:51:25.389079+00:00','2026-12-16T04:51:25.389079+00:00');
 INSERT INTO "topics" VALUES(217,176,86,'The Extinct Carolina Parakeet''s Surprising Appetite for Toxic Cockleburs','the extinct carolina parakeet s surprising appetite for toxic cockleburs','reserved',0,0,'49816395428','2026-12-16T14:12:23.452404+00:00','2026-12-16T14:12:23.452404+00:00');
 INSERT INTO "topics" VALUES(218,1862,87,'Why Hooded Vultures Join Steppe Eagles at Termite Swarms','why hooded vultures join steppe eagles at termite swarms','reserved',0,0,'49843736620','2026-12-16T16:38:48.724159+00:00','2026-12-16T16:38:48.724159+00:00');
+INSERT INTO "topics" VALUES(219,513,88,'Why the Fossa Is the Only Predator of Adult Lemurs','why the fossa is the only predator of adult lemurs','reserved',0,0,'49876963369','2026-12-16T18:52:19.388674+00:00','2026-12-16T18:52:19.388674+00:00');
 INSERT INTO "topics" VALUES(22,NULL,NULL,'Why sloths only poop once a week','why sloths only poop once a week','published',0,1,NULL,'2026-09-23T11:03:50.803326+00:00','2026-09-23T11:03:50.803326+00:00');
 INSERT INTO "topics" VALUES(23,NULL,NULL,'Why octopuses have nine brains, not one','why octopuses have nine brains not one','published',0,1,NULL,'2026-09-23T11:42:29.582050+00:00','2026-09-23T11:42:29.582050+00:00');
 INSERT INTO "topics" VALUES(24,NULL,NULL,'Why crows can recognize human faces for years','why crows can recognize human faces for years','published',0,1,NULL,'2026-09-23T11:46:29.953361+00:00','2026-09-23T11:46:29.953361+00:00');
@@ -42512,7 +42514,7 @@ INSERT INTO "topics" VALUES(96,NULL,NULL,'Glowing Dragonfish: How Its Light Lure
 INSERT INTO "topics" VALUES(97,NULL,NULL,'Mossy Frog''s Toxic Skin: Nature''s Deadliest Defense','mossy frog s toxic skin nature s deadliest defense','published',0,1,NULL,'2026-10-18T09:51:26.748306+00:00','2026-10-18T09:51:26.748306+00:00');
 INSERT INTO "topics" VALUES(98,NULL,NULL,'How Gharial''s Needle‑Sharp Snout Slices Fish Instantly','how gharial s needle sharp snout slices fish instantly','published',0,1,NULL,'2026-10-18T14:07:52.138398+00:00','2026-10-18T14:07:52.138398+00:00');
 INSERT INTO "topics" VALUES(99,NULL,NULL,'Cheetah''s Secret Sprint Boost: How It Hits 70 MPH','cheetah s secret sprint boost how it hits 70 mph','published',0,1,NULL,'2026-10-18T18:16:00.393218+00:00','2026-10-18T18:16:00.393218+00:00');
-INSERT INTO "sqlite_sequence" VALUES('facts',87);
+INSERT INTO "sqlite_sequence" VALUES('facts',88);
 INSERT INTO "sqlite_sequence" VALUES('groups',18);
 INSERT INTO "sqlite_sequence" VALUES('species',2040);
-INSERT INTO "sqlite_sequence" VALUES('topics',218);
+INSERT INTO "sqlite_sequence" VALUES('topics',219);
