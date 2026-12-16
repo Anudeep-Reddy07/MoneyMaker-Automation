@@ -31771,7 +31771,7 @@ It feeds by collecting medusae, plankton, copepods, mollusks, and fish eggs with
 
 == Reproduction and life history ==
 The life cycle of Aurelia aurita is similar to other species in the genus, consisting of two main stages: the free-swimming medusa and the benthic polyp, also known as a scyphistoma. During the medusa stage, A. aurita reproduces sexually, as opposed to the asexually reproducing polyp stage. The scyphistoma stage can survive for months without feeding, and have been shown to have relatively low feeding selectivity. In this stage, A. aurita can adapt to several different environmental conditions. They can be found in estuaries, bays, fjords, and polluted waters, among other habitats.
-The transition from polyp to medusa (known as strobilation) is triggered by environmental signals, the most notable being seasonal temperature changes. The transformation is regulated by both developmental signaling pathways and molecular mechanisms specific to A. aurita. Studies have found that certain secret','["common jellyfish", "moon jellyfish"]',NULL,'done',1,'active',NULL,0,NULL,'2026-11-20T01:46:43.308906+00:00','wikidata_living');
+The transition from polyp to medusa (known as strobilation) is triggered by environmental signals, the most notable being seasonal temperature changes. The transformation is regulated by both developmental signaling pathways and molecular mechanisms specific to A. aurita. Studies have found that certain secret','["common jellyfish", "moon jellyfish"]',NULL,'done',1,'active',NULL,1,'2026-12-16T01:28:57.149324+00:00','2026-11-20T01:46:43.308906+00:00','wikidata_living');
 INSERT INTO "species" VALUES(802,'Q271462','Haliaeetus leucoryphus','Pallas''s fish eagle','Pallas''s fish eagle',0,59,2450,3.3893433112520781e+00,1.0,'Pallas''s fish eagle (Haliaeetus leucoryphus), also known as Pallas''s sea eagle or band-tailed fish eagle, is a large, brownish sea eagle. It breeds in the east Palearctic in Kazakhstan, Russia, Tajikistan, Turkmenistan, Uzbekistan, Mongolia, China, India, Nepal, Bangladesh, Myanmar and Bhutan. It is listed as Endangered on the IUCN Red List. It is partially migratory, with Central Asian birds wintering among the southern Asian birds in northern India, and also further west to the Persian Gulf.
 
 == Description ==
@@ -42288,6 +42288,7 @@ INSERT INTO "facts" VALUES(8,288,'Elk can produce a high‑pitched bugle that re
 INSERT INTO "facts" VALUES(80,1830,'Adult anglewing butterflies fold their wings to look like dead leaves, a camouflage that helps them avoid predators.','adult leaf mimicry','2026-12-15T04:56:15.875304+00:00');
 INSERT INTO "facts" VALUES(81,1846,'Glaucus atlanticus preys on the dangerous Portuguese man‑o‑war and stores its venomous nematocysts for later use.','kleptocnidy venom storage','2026-12-15T07:56:07.977255+00:00');
 INSERT INTO "facts" VALUES(82,1312,'Its song was praised as "the sweetest‑throated of all the Antipodean songsters," a claim that sets it apart from the New Zealand bellbird’s call.','sweetest throated song','2026-12-15T22:56:22.035341+00:00');
+INSERT INTO "facts" VALUES(83,801,'Its life cycle includes a free‑swimming medusa stage that reproduces sexually and a benthic polyp stage that reproduces asexually.','dual life cycle','2026-12-16T01:28:57.149324+00:00');
 INSERT INTO "facts" VALUES(9,414,'Bagaceratops retained a fairly primitive overall anatomy despite appearing late in the dinosaur era.','primitive anatomy late','2026-11-14T06:59:04.688754+00:00');
 INSERT INTO "topics" VALUES(1,NULL,NULL,'What actually lives at the bottom of the Mariana Trench','what actually lives at the bottom of the mariana trench','published',0,1,NULL,'2026-09-19T07:22:04.178581+00:00','2026-09-19T07:22:04.178581+00:00');
 INSERT INTO "topics" VALUES(10,NULL,NULL,'Why most of the ocean floor remains unmapped','why most of the ocean floor remains unmapped','published',0,1,NULL,'2026-09-20T23:04:15.891208+00:00','2026-09-20T23:04:15.891208+00:00');
@@ -42417,6 +42418,7 @@ INSERT INTO "topics" VALUES(210,1030,79,'How the Indian Python Survives Two Year
 INSERT INTO "topics" VALUES(211,1830,80,'How the Anglewing Butterfly Turns Into a Dead Leaf','how the anglewing butterfly turns into a dead leaf','reserved',0,0,'49466886235','2026-12-15T04:56:15.875304+00:00','2026-12-15T04:56:15.875304+00:00');
 INSERT INTO "topics" VALUES(212,1846,81,'The Blue Dragon That Steals Venom From Portuguese Man-o-War','the blue dragon that steals venom from portuguese man o war','reserved',0,0,'49492374181','2026-12-15T07:56:07.977255+00:00','2026-12-15T07:56:07.977255+00:00');
 INSERT INTO "topics" VALUES(213,1312,82,'Why the Lost Chatham Islands Bellbird Had the Sweetest Song in Antipodes','why the lost chatham islands bellbird had the sweetest song in antipodes','reserved',0,0,'49668374639','2026-12-15T22:56:22.035341+00:00','2026-12-15T22:56:22.035341+00:00');
+INSERT INTO "topics" VALUES(214,801,83,'The Dual Life Cycle of the Common Jellyfish: Sex and Asexuality','the dual life cycle of the common jellyfish sex and asexuality','reserved',0,0,'49693013958','2026-12-16T01:28:57.149324+00:00','2026-12-16T01:28:57.149324+00:00');
 INSERT INTO "topics" VALUES(22,NULL,NULL,'Why sloths only poop once a week','why sloths only poop once a week','published',0,1,NULL,'2026-09-23T11:03:50.803326+00:00','2026-09-23T11:03:50.803326+00:00');
 INSERT INTO "topics" VALUES(23,NULL,NULL,'Why octopuses have nine brains, not one','why octopuses have nine brains not one','published',0,1,NULL,'2026-09-23T11:42:29.582050+00:00','2026-09-23T11:42:29.582050+00:00');
 INSERT INTO "topics" VALUES(24,NULL,NULL,'Why crows can recognize human faces for years','why crows can recognize human faces for years','published',0,1,NULL,'2026-09-23T11:46:29.953361+00:00','2026-09-23T11:46:29.953361+00:00');
@@ -42502,7 +42504,7 @@ INSERT INTO "topics" VALUES(96,NULL,NULL,'Glowing Dragonfish: How Its Light Lure
 INSERT INTO "topics" VALUES(97,NULL,NULL,'Mossy Frog''s Toxic Skin: Nature''s Deadliest Defense','mossy frog s toxic skin nature s deadliest defense','published',0,1,NULL,'2026-10-18T09:51:26.748306+00:00','2026-10-18T09:51:26.748306+00:00');
 INSERT INTO "topics" VALUES(98,NULL,NULL,'How Gharial''s Needle‑Sharp Snout Slices Fish Instantly','how gharial s needle sharp snout slices fish instantly','published',0,1,NULL,'2026-10-18T14:07:52.138398+00:00','2026-10-18T14:07:52.138398+00:00');
 INSERT INTO "topics" VALUES(99,NULL,NULL,'Cheetah''s Secret Sprint Boost: How It Hits 70 MPH','cheetah s secret sprint boost how it hits 70 mph','published',0,1,NULL,'2026-10-18T18:16:00.393218+00:00','2026-10-18T18:16:00.393218+00:00');
-INSERT INTO "sqlite_sequence" VALUES('facts',82);
+INSERT INTO "sqlite_sequence" VALUES('facts',83);
 INSERT INTO "sqlite_sequence" VALUES('groups',18);
 INSERT INTO "sqlite_sequence" VALUES('species',2040);
-INSERT INTO "sqlite_sequence" VALUES('topics',213);
+INSERT INTO "sqlite_sequence" VALUES('topics',214);
