@@ -29688,7 +29688,7 @@ Froese, Rainer; Pauly, Daniel, eds. (November 2005). "Scardinius erythrophthalmu
 
 == External links ==
  Media related to Scardinius erythrophthalmus at Wikimedia Commons
-Rudd at the Department of Conservation (New Zealand)','["common rudd", "yellow eye fish"]',NULL,'done',1,'active',NULL,0,NULL,'2026-11-18T02:25:03.686145+00:00','wikidata_living');
+Rudd at the Department of Conservation (New Zealand)','["common rudd", "yellow eye fish"]',NULL,'done',1,'active',NULL,1,'2026-12-16T03:39:10.525950+00:00','2026-11-18T02:25:03.686145+00:00','wikidata_living');
 INSERT INTO "species" VALUES(7,'Q8332','Vulpes vulpes','Red fox','Red fox',0,158,126961,5.10367375513086862e+00,1.0,'The red fox (Vulpes vulpes) is the largest of the true foxes, and the most widely distributed member of the order Carnivora. It is present across the entire Northern Hemisphere, including most of North America, Europe and Asia, as well as parts of North Africa. Its range has expanded alongside human settlement, with the species having been introduced into Australia, where it preys on native small and medium-sized rodents and marsupials. The red fox is listed as of Least Concern on the IUCN Red List. Because of its impact on native species, it is included on the list of the "world''s 100 worst invasive species".
 The red fox originated in Eurasia during the Middle Pleistocene 400,000 years ago and later colonised North America sometime prior to 130,000 years ago. Apart from its large size, the red fox is distinguished from other species of foxes by its ability to adapt quickly to new enviro
 
@@ -42289,6 +42289,7 @@ INSERT INTO "facts" VALUES(80,1830,'Adult anglewing butterflies fold their wings
 INSERT INTO "facts" VALUES(81,1846,'Glaucus atlanticus preys on the dangerous Portuguese man‑o‑war and stores its venomous nematocysts for later use.','kleptocnidy venom storage','2026-12-15T07:56:07.977255+00:00');
 INSERT INTO "facts" VALUES(82,1312,'Its song was praised as "the sweetest‑throated of all the Antipodean songsters," a claim that sets it apart from the New Zealand bellbird’s call.','sweetest throated song','2026-12-15T22:56:22.035341+00:00');
 INSERT INTO "facts" VALUES(83,801,'Its life cycle includes a free‑swimming medusa stage that reproduces sexually and a benthic polyp stage that reproduces asexually.','dual life cycle','2026-12-16T01:28:57.149324+00:00');
+INSERT INTO "facts" VALUES(84,699,'A mature rudd can consume up to 40% of its body weight in aquatic vegetation each day, turning about 80% of that into waste that enriches the water.','vegetation consumption waste','2026-12-16T03:39:10.525950+00:00');
 INSERT INTO "facts" VALUES(9,414,'Bagaceratops retained a fairly primitive overall anatomy despite appearing late in the dinosaur era.','primitive anatomy late','2026-11-14T06:59:04.688754+00:00');
 INSERT INTO "topics" VALUES(1,NULL,NULL,'What actually lives at the bottom of the Mariana Trench','what actually lives at the bottom of the mariana trench','published',0,1,NULL,'2026-09-19T07:22:04.178581+00:00','2026-09-19T07:22:04.178581+00:00');
 INSERT INTO "topics" VALUES(10,NULL,NULL,'Why most of the ocean floor remains unmapped','why most of the ocean floor remains unmapped','published',0,1,NULL,'2026-09-20T23:04:15.891208+00:00','2026-09-20T23:04:15.891208+00:00');
@@ -42419,6 +42420,7 @@ INSERT INTO "topics" VALUES(211,1830,80,'How the Anglewing Butterfly Turns Into 
 INSERT INTO "topics" VALUES(212,1846,81,'The Blue Dragon That Steals Venom From Portuguese Man-o-War','the blue dragon that steals venom from portuguese man o war','reserved',0,0,'49492374181','2026-12-15T07:56:07.977255+00:00','2026-12-15T07:56:07.977255+00:00');
 INSERT INTO "topics" VALUES(213,1312,82,'Why the Lost Chatham Islands Bellbird Had the Sweetest Song in Antipodes','why the lost chatham islands bellbird had the sweetest song in antipodes','reserved',0,0,'49668374639','2026-12-15T22:56:22.035341+00:00','2026-12-15T22:56:22.035341+00:00');
 INSERT INTO "topics" VALUES(214,801,83,'The Dual Life Cycle of the Common Jellyfish: Sex and Asexuality','the dual life cycle of the common jellyfish sex and asexuality','reserved',0,0,'49693013958','2026-12-16T01:28:57.149324+00:00','2026-12-16T01:28:57.149324+00:00');
+INSERT INTO "topics" VALUES(215,699,84,'How the Common Rudd Turns Plant Eating Into Nutrient-Rich Waste','how the common rudd turns plant eating into nutrient rich waste','reserved',0,0,'49711697162','2026-12-16T03:39:10.525950+00:00','2026-12-16T03:39:10.525950+00:00');
 INSERT INTO "topics" VALUES(22,NULL,NULL,'Why sloths only poop once a week','why sloths only poop once a week','published',0,1,NULL,'2026-09-23T11:03:50.803326+00:00','2026-09-23T11:03:50.803326+00:00');
 INSERT INTO "topics" VALUES(23,NULL,NULL,'Why octopuses have nine brains, not one','why octopuses have nine brains not one','published',0,1,NULL,'2026-09-23T11:42:29.582050+00:00','2026-09-23T11:42:29.582050+00:00');
 INSERT INTO "topics" VALUES(24,NULL,NULL,'Why crows can recognize human faces for years','why crows can recognize human faces for years','published',0,1,NULL,'2026-09-23T11:46:29.953361+00:00','2026-09-23T11:46:29.953361+00:00');
@@ -42504,7 +42506,7 @@ INSERT INTO "topics" VALUES(96,NULL,NULL,'Glowing Dragonfish: How Its Light Lure
 INSERT INTO "topics" VALUES(97,NULL,NULL,'Mossy Frog''s Toxic Skin: Nature''s Deadliest Defense','mossy frog s toxic skin nature s deadliest defense','published',0,1,NULL,'2026-10-18T09:51:26.748306+00:00','2026-10-18T09:51:26.748306+00:00');
 INSERT INTO "topics" VALUES(98,NULL,NULL,'How Gharial''s Needle‑Sharp Snout Slices Fish Instantly','how gharial s needle sharp snout slices fish instantly','published',0,1,NULL,'2026-10-18T14:07:52.138398+00:00','2026-10-18T14:07:52.138398+00:00');
 INSERT INTO "topics" VALUES(99,NULL,NULL,'Cheetah''s Secret Sprint Boost: How It Hits 70 MPH','cheetah s secret sprint boost how it hits 70 mph','published',0,1,NULL,'2026-10-18T18:16:00.393218+00:00','2026-10-18T18:16:00.393218+00:00');
-INSERT INTO "sqlite_sequence" VALUES('facts',83);
+INSERT INTO "sqlite_sequence" VALUES('facts',84);
 INSERT INTO "sqlite_sequence" VALUES('groups',18);
 INSERT INTO "sqlite_sequence" VALUES('species',2040);
-INSERT INTO "sqlite_sequence" VALUES('topics',214);
+INSERT INTO "sqlite_sequence" VALUES('topics',215);
