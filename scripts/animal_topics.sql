@@ -14,7 +14,7 @@ INSERT INTO "meta" VALUES('legacy_migrated','1');
 INSERT INTO "meta" VALUES('living_min_sitelinks','20');
 INSERT INTO "meta" VALUES('living_offset','2621');
 INSERT INTO "meta" VALUES('name_fix_v1','1');
-INSERT INTO "meta" VALUES('publish_slots_taken','2026-12-17T10:00:00Z,2026-12-17T12:30:00Z,2026-12-18T05:00:00Z');
+INSERT INTO "meta" VALUES('publish_slots_taken','2026-12-17T12:30:00Z,2026-12-18T05:00:00Z');
 INSERT INTO "meta" VALUES('text_refresh_v1','1');
 INSERT INTO "meta" VALUES('wishlist_unresolved','[]');
 INSERT INTO "groups" VALUES(1,'Mammal','class');
@@ -13095,7 +13095,7 @@ The Amur falcon hosts three species of lice, Degeeriella rufa, Colpocephalum sub
 
 == Status and conservation ==
 The wide breeding range and large population size of the Amur falcon have led to the species being assessed as being of least concern. The flocking behaviour during migration and the density at which they occur, however, expose them to hunting and other threats. During their migration from their breeding area to the winter quarters, they are plump and are hunted for food in parts of northeastern India as well as in eastern Africa.
-In 2012, mass trapping and capture of migrating Amur falcons at Pangti village in Nagaland (India) was reported in the media and a successful campaign was begun to ','["Amur falcon", "red-footed falcon", "Gabar goshawk"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-06T01:40:24.079794+00:00','wikidata_living');
+In 2012, mass trapping and capture of migrating Amur falcons at Pangti village in Nagaland (India) was reported in the media and a successful campaign was begun to ','["Amur falcon", "red-footed falcon", "Gabar goshawk"]',NULL,'done',1,'active',NULL,1,'2026-12-17T11:52:40.529712+00:00','2026-12-06T01:40:24.079794+00:00','wikidata_living');
 INSERT INTO "species" VALUES(1687,'Q494424','Gallicrex cinerea','Watercock','Watercock',0,45,1519,3.18184358794477262e+00,1.0,'The watercock (Gallicrex cinerea) is a waterbird in the rail and crake family, Rallidae that is widely distributed across Southeast Asia. It is the only member of the genus Gallicrex.
 
 == Description ==
@@ -42297,6 +42297,7 @@ INSERT INTO "facts" VALUES(88,513,'The fossa is the only predator on Madagascar 
 INSERT INTO "facts" VALUES(89,455,'Red admiral females only mate with males that hold a territory.','female mate territory','2026-12-16T20:01:57.594652+00:00');
 INSERT INTO "facts" VALUES(9,414,'Bagaceratops retained a fairly primitive overall anatomy despite appearing late in the dinosaur era.','primitive anatomy late','2026-11-14T06:59:04.688754+00:00');
 INSERT INTO "facts" VALUES(90,993,'In limited studies, the larger culpeo appears to dominate potential competitors such as South American gray foxes, Geoffroy''s cats, pampas cats, grisons and various raptorial birds.','dominates competitors','2026-12-17T09:39:06.093899+00:00');
+INSERT INTO "facts" VALUES(91,1686,'Their long ocean crossing aligns with massive dragonfly migrations, which provide crucial food over the Arabian Sea.','dragonfly migration food','2026-12-17T11:52:40.529712+00:00');
 INSERT INTO "topics" VALUES(1,NULL,NULL,'What actually lives at the bottom of the Mariana Trench','what actually lives at the bottom of the mariana trench','published',0,1,NULL,'2026-09-19T07:22:04.178581+00:00','2026-09-19T07:22:04.178581+00:00');
 INSERT INTO "topics" VALUES(10,NULL,NULL,'Why most of the ocean floor remains unmapped','why most of the ocean floor remains unmapped','published',0,1,NULL,'2026-09-20T23:04:15.891208+00:00','2026-09-20T23:04:15.891208+00:00');
 INSERT INTO "topics" VALUES(100,NULL,NULL,'Survival Hack: How the Horned Lizard Fires Blood','survival hack how the horned lizard fires blood','published',0,1,NULL,'2026-10-19T05:13:31.202747+00:00','2026-10-19T05:13:31.202747+00:00');
@@ -42434,6 +42435,7 @@ INSERT INTO "topics" VALUES(219,513,88,'Why the Fossa Is the Only Predator of Ad
 INSERT INTO "topics" VALUES(22,NULL,NULL,'Why sloths only poop once a week','why sloths only poop once a week','published',0,1,NULL,'2026-09-23T11:03:50.803326+00:00','2026-09-23T11:03:50.803326+00:00');
 INSERT INTO "topics" VALUES(220,455,89,'Why Female Red Admirals Only Choose Territorial Males','why female red admirals only choose territorial males','reserved',0,0,'49891624642','2026-12-16T20:01:57.594652+00:00','2026-12-16T20:01:57.594652+00:00');
 INSERT INTO "topics" VALUES(221,993,90,'Why the Culpeo Rules Over Other South American Predators','why the culpeo rules over other south american predators','reserved',0,0,'50022588594','2026-12-17T09:39:06.093899+00:00','2026-12-17T09:39:06.093899+00:00');
+INSERT INTO "topics" VALUES(222,1686,91,'How Dragonflies Fuel the Amur Falcon''s Ocean Voyage','how dragonflies fuel the amur falcon s ocean voyage','reserved',0,0,'50046384453','2026-12-17T11:52:40.529712+00:00','2026-12-17T11:52:40.529712+00:00');
 INSERT INTO "topics" VALUES(23,NULL,NULL,'Why octopuses have nine brains, not one','why octopuses have nine brains not one','published',0,1,NULL,'2026-09-23T11:42:29.582050+00:00','2026-09-23T11:42:29.582050+00:00');
 INSERT INTO "topics" VALUES(24,NULL,NULL,'Why crows can recognize human faces for years','why crows can recognize human faces for years','published',0,1,NULL,'2026-09-23T11:46:29.953361+00:00','2026-09-23T11:46:29.953361+00:00');
 INSERT INTO "topics" VALUES(25,NULL,NULL,'The jellyfish that is biologically immortal','the jellyfish that is biologically immortal','published',0,1,NULL,'2026-09-23T11:57:23.520652+00:00','2026-09-23T11:57:23.520652+00:00');
@@ -42518,7 +42520,7 @@ INSERT INTO "topics" VALUES(96,NULL,NULL,'Glowing Dragonfish: How Its Light Lure
 INSERT INTO "topics" VALUES(97,NULL,NULL,'Mossy Frog''s Toxic Skin: Nature''s Deadliest Defense','mossy frog s toxic skin nature s deadliest defense','published',0,1,NULL,'2026-10-18T09:51:26.748306+00:00','2026-10-18T09:51:26.748306+00:00');
 INSERT INTO "topics" VALUES(98,NULL,NULL,'How Gharial''s Needle‑Sharp Snout Slices Fish Instantly','how gharial s needle sharp snout slices fish instantly','published',0,1,NULL,'2026-10-18T14:07:52.138398+00:00','2026-10-18T14:07:52.138398+00:00');
 INSERT INTO "topics" VALUES(99,NULL,NULL,'Cheetah''s Secret Sprint Boost: How It Hits 70 MPH','cheetah s secret sprint boost how it hits 70 mph','published',0,1,NULL,'2026-10-18T18:16:00.393218+00:00','2026-10-18T18:16:00.393218+00:00');
-INSERT INTO "sqlite_sequence" VALUES('facts',90);
+INSERT INTO "sqlite_sequence" VALUES('facts',91);
 INSERT INTO "sqlite_sequence" VALUES('groups',18);
 INSERT INTO "sqlite_sequence" VALUES('species',2040);
-INSERT INTO "sqlite_sequence" VALUES('topics',221);
+INSERT INTO "sqlite_sequence" VALUES('topics',222);
