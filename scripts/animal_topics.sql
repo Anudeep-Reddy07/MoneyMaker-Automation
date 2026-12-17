@@ -14,7 +14,7 @@ INSERT INTO "meta" VALUES('legacy_migrated','1');
 INSERT INTO "meta" VALUES('living_min_sitelinks','20');
 INSERT INTO "meta" VALUES('living_offset','2621');
 INSERT INTO "meta" VALUES('name_fix_v1','1');
-INSERT INTO "meta" VALUES('publish_slots_taken','2026-12-17T12:30:00Z,2026-12-18T05:00:00Z,2026-12-18T07:30:00Z');
+INSERT INTO "meta" VALUES('publish_slots_taken','2026-12-18T05:00:00Z,2026-12-18T07:30:00Z');
 INSERT INTO "meta" VALUES('text_refresh_v1','1');
 INSERT INTO "meta" VALUES('wishlist_unresolved','[]');
 INSERT INTO "groups" VALUES(1,'Mammal','class');
@@ -35321,7 +35321,7 @@ This species of toad is mainly nocturnal, although diurnal behaviors are sometim
 Bufotes viridis eats a variety of insects and invertebrates, mainly crickets, meal worms, small butterflies, earthworms, moths, beetles, ants, spiders and caterpillars. There has also been a reported attack on a common pipistrelle in Russia.
 
 === Defense mechanism ===
-The European green toad has the ability to secrete defensive toxins from its parotoid glands and these toxins are effective enough to kill most of the toad''s predators. They are harmless to humans when contact is made with the skin.','["European green toad", "toad", "amphibian"]',NULL,'done',1,'active',NULL,0,NULL,'2026-11-23T00:49:11.721515+00:00','wikidata_living');
+The European green toad has the ability to secrete defensive toxins from its parotoid glands and these toxins are effective enough to kill most of the toad''s predators. They are harmless to humans when contact is made with the skin.','["European green toad", "toad", "amphibian"]',NULL,'done',1,'active',NULL,1,'2026-12-17T15:00:20.041541+00:00','2026-11-23T00:49:11.721515+00:00','wikidata_living');
 INSERT INTO "species" VALUES(988,'Q243727','Microtus arvalis','Common vole','Common vole',0,55,2806,3.44824241263443909e+00,1.0,'The common vole (Microtus arvalis) is a European rodent.
 
 == Distribution and habitat ==
@@ -42298,6 +42298,7 @@ INSERT INTO "facts" VALUES(89,455,'Red admiral females only mate with males that
 INSERT INTO "facts" VALUES(9,414,'Bagaceratops retained a fairly primitive overall anatomy despite appearing late in the dinosaur era.','primitive anatomy late','2026-11-14T06:59:04.688754+00:00');
 INSERT INTO "facts" VALUES(90,993,'In limited studies, the larger culpeo appears to dominate potential competitors such as South American gray foxes, Geoffroy''s cats, pampas cats, grisons and various raptorial birds.','dominates competitors','2026-12-17T09:39:06.093899+00:00');
 INSERT INTO "facts" VALUES(91,1686,'Their long ocean crossing aligns with massive dragonfly migrations, which provide crucial food over the Arabian Sea.','dragonfly migration food','2026-12-17T11:52:40.529712+00:00');
+INSERT INTO "facts" VALUES(92,987,'Female European green toads are larger than males and can lay between 9,000 and 15,000 eggs at once.','female egg production','2026-12-17T15:00:20.041541+00:00');
 INSERT INTO "topics" VALUES(1,NULL,NULL,'What actually lives at the bottom of the Mariana Trench','what actually lives at the bottom of the mariana trench','published',0,1,NULL,'2026-09-19T07:22:04.178581+00:00','2026-09-19T07:22:04.178581+00:00');
 INSERT INTO "topics" VALUES(10,NULL,NULL,'Why most of the ocean floor remains unmapped','why most of the ocean floor remains unmapped','published',0,1,NULL,'2026-09-20T23:04:15.891208+00:00','2026-09-20T23:04:15.891208+00:00');
 INSERT INTO "topics" VALUES(100,NULL,NULL,'Survival Hack: How the Horned Lizard Fires Blood','survival hack how the horned lizard fires blood','published',0,1,NULL,'2026-10-19T05:13:31.202747+00:00','2026-10-19T05:13:31.202747+00:00');
@@ -42436,6 +42437,7 @@ INSERT INTO "topics" VALUES(22,NULL,NULL,'Why sloths only poop once a week','why
 INSERT INTO "topics" VALUES(220,455,89,'Why Female Red Admirals Only Choose Territorial Males','why female red admirals only choose territorial males','reserved',0,0,'49891624642','2026-12-16T20:01:57.594652+00:00','2026-12-16T20:01:57.594652+00:00');
 INSERT INTO "topics" VALUES(221,993,90,'Why the Culpeo Rules Over Other South American Predators','why the culpeo rules over other south american predators','reserved',0,0,'50022588594','2026-12-17T09:39:06.093899+00:00','2026-12-17T09:39:06.093899+00:00');
 INSERT INTO "topics" VALUES(222,1686,91,'How Dragonflies Fuel the Amur Falcon''s Ocean Voyage','how dragonflies fuel the amur falcon s ocean voyage','reserved',0,0,'50046384453','2026-12-17T11:52:40.529712+00:00','2026-12-17T11:52:40.529712+00:00');
+INSERT INTO "topics" VALUES(223,987,92,'How the European Green Toad Produces Thousands of Eggs','how the european green toad produces thousands of eggs','reserved',0,0,'50082469789','2026-12-17T15:00:20.041541+00:00','2026-12-17T15:00:20.041541+00:00');
 INSERT INTO "topics" VALUES(23,NULL,NULL,'Why octopuses have nine brains, not one','why octopuses have nine brains not one','published',0,1,NULL,'2026-09-23T11:42:29.582050+00:00','2026-09-23T11:42:29.582050+00:00');
 INSERT INTO "topics" VALUES(24,NULL,NULL,'Why crows can recognize human faces for years','why crows can recognize human faces for years','published',0,1,NULL,'2026-09-23T11:46:29.953361+00:00','2026-09-23T11:46:29.953361+00:00');
 INSERT INTO "topics" VALUES(25,NULL,NULL,'The jellyfish that is biologically immortal','the jellyfish that is biologically immortal','published',0,1,NULL,'2026-09-23T11:57:23.520652+00:00','2026-09-23T11:57:23.520652+00:00');
@@ -42520,7 +42522,7 @@ INSERT INTO "topics" VALUES(96,NULL,NULL,'Glowing Dragonfish: How Its Light Lure
 INSERT INTO "topics" VALUES(97,NULL,NULL,'Mossy Frog''s Toxic Skin: Nature''s Deadliest Defense','mossy frog s toxic skin nature s deadliest defense','published',0,1,NULL,'2026-10-18T09:51:26.748306+00:00','2026-10-18T09:51:26.748306+00:00');
 INSERT INTO "topics" VALUES(98,NULL,NULL,'How Gharial''s Needle‑Sharp Snout Slices Fish Instantly','how gharial s needle sharp snout slices fish instantly','published',0,1,NULL,'2026-10-18T14:07:52.138398+00:00','2026-10-18T14:07:52.138398+00:00');
 INSERT INTO "topics" VALUES(99,NULL,NULL,'Cheetah''s Secret Sprint Boost: How It Hits 70 MPH','cheetah s secret sprint boost how it hits 70 mph','published',0,1,NULL,'2026-10-18T18:16:00.393218+00:00','2026-10-18T18:16:00.393218+00:00');
-INSERT INTO "sqlite_sequence" VALUES('facts',91);
+INSERT INTO "sqlite_sequence" VALUES('facts',92);
 INSERT INTO "sqlite_sequence" VALUES('groups',18);
 INSERT INTO "sqlite_sequence" VALUES('species',2040);
-INSERT INTO "sqlite_sequence" VALUES('topics',222);
+INSERT INTO "sqlite_sequence" VALUES('topics',223);
