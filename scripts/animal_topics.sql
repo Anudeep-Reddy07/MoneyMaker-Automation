@@ -14,7 +14,7 @@ INSERT INTO "meta" VALUES('legacy_migrated','1');
 INSERT INTO "meta" VALUES('living_min_sitelinks','20');
 INSERT INTO "meta" VALUES('living_offset','2621');
 INSERT INTO "meta" VALUES('name_fix_v1','1');
-INSERT INTO "meta" VALUES('publish_slots_taken','2026-12-17T05:00:00Z,2026-12-17T07:30:00Z,2026-12-17T10:00:00Z,2026-12-17T12:30:00Z');
+INSERT INTO "meta" VALUES('publish_slots_taken','2026-12-17T10:00:00Z,2026-12-17T12:30:00Z');
 INSERT INTO "meta" VALUES('text_refresh_v1','1');
 INSERT INTO "meta" VALUES('wishlist_unresolved','[]');
 INSERT INTO "groups" VALUES(1,'Mammal','class');
@@ -35439,7 +35439,7 @@ The culpeo lives in a wide variety of habitats of western South America. They ar
 The culpeo is an opportunistic predator that will take any variety of prey. It mainly feeds on rodents (including common degus) and lagomorphs (especially the introduced European rabbit and European hare); however, it occasionally feeds on domestic livestock and young guanacos. They will also feed on insects, birds, lizards, fruit, and carrion of llamas and vicuñas. Culpeos are considered beneficial because they are significant predators of the rabbits introduced in 1915; such introduced rabbit populations are believed to have allowed culpeos to spread from the Andean foothills across the Patagonian plain. They sometimes take young lambs up to 1 week old. In limited studies, the larger culpeo appears to dominate potential competitors, including South American gray foxes, Geoffroy''s cats, pampas cats, grisons and various raptorial birds. In the southeastern Argentine Patagonia region, cul
 
 == Reproduction ==
-The typical mating period is between August and October. After a gestation period of 55–60 days, the female gives birth usually to between two and five pups.','["culpeo", "fox", "wolf"]',NULL,'done',1,'active',NULL,0,NULL,'2026-11-23T00:49:13.406141+00:00','wikidata_living');
+The typical mating period is between August and October. After a gestation period of 55–60 days, the female gives birth usually to between two and five pups.','["culpeo", "fox", "wolf"]',NULL,'done',1,'active',NULL,1,'2026-12-17T09:39:06.093899+00:00','2026-11-23T00:49:13.406141+00:00','wikidata_living');
 INSERT INTO "species" VALUES(994,'Q375790','Casuarius casuarius','Southern cassowary','Southern cassowary',0,55,41707,4.62021936486887252e+00,1.0,'The southern cassowary (Casuarius casuarius), also known as double-wattled cassowary, Australian cassowary, or two-wattled cassowary, is a large, flightless, mostly black bird, found in Indonesia, Papua New Guinea, and northeastern Australia. It is one of the three living species of cassowary, alongside the dwarf cassowary and the northern cassowary. It is a ratite and therefore related to the emu, ostrich, rhea and kiwi. Southern cassowaries are among the largest birds in the world, only weighing less than ostriches. 
 The Australian population is listed as Endangered under federal and Queensland state legislation.
 
@@ -42296,6 +42296,7 @@ INSERT INTO "facts" VALUES(87,1862,'During termite emergences, large numbers of 
 INSERT INTO "facts" VALUES(88,513,'The fossa is the only predator on Madagascar capable of killing adult lemurs, some weighing nearly as much as the fossa itself.','only adult lemur predator','2026-12-16T18:52:19.388674+00:00');
 INSERT INTO "facts" VALUES(89,455,'Red admiral females only mate with males that hold a territory.','female mate territory','2026-12-16T20:01:57.594652+00:00');
 INSERT INTO "facts" VALUES(9,414,'Bagaceratops retained a fairly primitive overall anatomy despite appearing late in the dinosaur era.','primitive anatomy late','2026-11-14T06:59:04.688754+00:00');
+INSERT INTO "facts" VALUES(90,993,'In limited studies, the larger culpeo appears to dominate potential competitors such as South American gray foxes, Geoffroy''s cats, pampas cats, grisons and various raptorial birds.','dominates competitors','2026-12-17T09:39:06.093899+00:00');
 INSERT INTO "topics" VALUES(1,NULL,NULL,'What actually lives at the bottom of the Mariana Trench','what actually lives at the bottom of the mariana trench','published',0,1,NULL,'2026-09-19T07:22:04.178581+00:00','2026-09-19T07:22:04.178581+00:00');
 INSERT INTO "topics" VALUES(10,NULL,NULL,'Why most of the ocean floor remains unmapped','why most of the ocean floor remains unmapped','published',0,1,NULL,'2026-09-20T23:04:15.891208+00:00','2026-09-20T23:04:15.891208+00:00');
 INSERT INTO "topics" VALUES(100,NULL,NULL,'Survival Hack: How the Horned Lizard Fires Blood','survival hack how the horned lizard fires blood','published',0,1,NULL,'2026-10-19T05:13:31.202747+00:00','2026-10-19T05:13:31.202747+00:00');
@@ -42432,6 +42433,7 @@ INSERT INTO "topics" VALUES(218,1862,87,'Why Hooded Vultures Join Steppe Eagles 
 INSERT INTO "topics" VALUES(219,513,88,'Why the Fossa Is the Only Predator of Adult Lemurs','why the fossa is the only predator of adult lemurs','reserved',0,0,'49876963369','2026-12-16T18:52:19.388674+00:00','2026-12-16T18:52:19.388674+00:00');
 INSERT INTO "topics" VALUES(22,NULL,NULL,'Why sloths only poop once a week','why sloths only poop once a week','published',0,1,NULL,'2026-09-23T11:03:50.803326+00:00','2026-09-23T11:03:50.803326+00:00');
 INSERT INTO "topics" VALUES(220,455,89,'Why Female Red Admirals Only Choose Territorial Males','why female red admirals only choose territorial males','reserved',0,0,'49891624642','2026-12-16T20:01:57.594652+00:00','2026-12-16T20:01:57.594652+00:00');
+INSERT INTO "topics" VALUES(221,993,90,'Why the Culpeo Rules Over Other South American Predators','why the culpeo rules over other south american predators','reserved',0,0,'50022588594','2026-12-17T09:39:06.093899+00:00','2026-12-17T09:39:06.093899+00:00');
 INSERT INTO "topics" VALUES(23,NULL,NULL,'Why octopuses have nine brains, not one','why octopuses have nine brains not one','published',0,1,NULL,'2026-09-23T11:42:29.582050+00:00','2026-09-23T11:42:29.582050+00:00');
 INSERT INTO "topics" VALUES(24,NULL,NULL,'Why crows can recognize human faces for years','why crows can recognize human faces for years','published',0,1,NULL,'2026-09-23T11:46:29.953361+00:00','2026-09-23T11:46:29.953361+00:00');
 INSERT INTO "topics" VALUES(25,NULL,NULL,'The jellyfish that is biologically immortal','the jellyfish that is biologically immortal','published',0,1,NULL,'2026-09-23T11:57:23.520652+00:00','2026-09-23T11:57:23.520652+00:00');
@@ -42516,7 +42518,7 @@ INSERT INTO "topics" VALUES(96,NULL,NULL,'Glowing Dragonfish: How Its Light Lure
 INSERT INTO "topics" VALUES(97,NULL,NULL,'Mossy Frog''s Toxic Skin: Nature''s Deadliest Defense','mossy frog s toxic skin nature s deadliest defense','published',0,1,NULL,'2026-10-18T09:51:26.748306+00:00','2026-10-18T09:51:26.748306+00:00');
 INSERT INTO "topics" VALUES(98,NULL,NULL,'How Gharial''s Needle‑Sharp Snout Slices Fish Instantly','how gharial s needle sharp snout slices fish instantly','published',0,1,NULL,'2026-10-18T14:07:52.138398+00:00','2026-10-18T14:07:52.138398+00:00');
 INSERT INTO "topics" VALUES(99,NULL,NULL,'Cheetah''s Secret Sprint Boost: How It Hits 70 MPH','cheetah s secret sprint boost how it hits 70 mph','published',0,1,NULL,'2026-10-18T18:16:00.393218+00:00','2026-10-18T18:16:00.393218+00:00');
-INSERT INTO "sqlite_sequence" VALUES('facts',89);
+INSERT INTO "sqlite_sequence" VALUES('facts',90);
 INSERT INTO "sqlite_sequence" VALUES('groups',18);
 INSERT INTO "sqlite_sequence" VALUES('species',2040);
-INSERT INTO "sqlite_sequence" VALUES('topics',220);
+INSERT INTO "sqlite_sequence" VALUES('topics',221);
