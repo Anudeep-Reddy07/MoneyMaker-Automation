@@ -14,7 +14,7 @@ INSERT INTO "meta" VALUES('legacy_migrated','1');
 INSERT INTO "meta" VALUES('living_min_sitelinks','20');
 INSERT INTO "meta" VALUES('living_offset','2621');
 INSERT INTO "meta" VALUES('name_fix_v1','1');
-INSERT INTO "meta" VALUES('publish_slots_taken','2026-12-18T10:00:00Z,2026-12-18T12:30:00Z,2026-12-19T05:00:00Z');
+INSERT INTO "meta" VALUES('publish_slots_taken','2026-12-18T12:30:00Z,2026-12-19T05:00:00Z');
 INSERT INTO "meta" VALUES('text_refresh_v1','1');
 INSERT INTO "meta" VALUES('wishlist_unresolved','[]');
 INSERT INTO "groups" VALUES(1,'Mammal','class');
@@ -33967,7 +33967,7 @@ On the Nicobar Islands (which are referred to in its common and scientific names
 
 == Behaviour and ecology ==
 The Nicobar pigeon''s breeding range encompasses the Andaman and Nicobar Islands of India, the Mergui Archipelago of Myanmar, offshore islands of south-western Thailand, Peninsular Malaysia, southern Cambodia and Vietnam, and many of the small islands between Sumatra, the Philippines and the Solomon Islands. On Palau, the only distinct subspecies C. n. pelewensis is found.
-The Nicobar pigeon roams in flocks from island to island, usually sleeping on offshore islets where no predators occur and spends the day in areas with better food availability, not shying away from areas inhabited by humans. Its diet consists of seeds, fruit, and buds, and it is attracted to areas where grain is available. A gizzard stone helps to grind up hard food items. Its flight is quick, with regular beats and an occasional sharp flicks of the wings, as is characteristic of pigeons in general. Unlike other pigeon','["Nicobar pigeon", "dodo", "pigeon"]',NULL,'done',1,'active',NULL,0,NULL,'2026-11-22T00:19:22.865015+00:00','wikidata_living');
+The Nicobar pigeon roams in flocks from island to island, usually sleeping on offshore islets where no predators occur and spends the day in areas with better food availability, not shying away from areas inhabited by humans. Its diet consists of seeds, fruit, and buds, and it is attracted to areas where grain is available. A gizzard stone helps to grind up hard food items. Its flight is quick, with regular beats and an occasional sharp flicks of the wings, as is characteristic of pigeons in general. Unlike other pigeon','["Nicobar pigeon", "dodo", "pigeon"]',NULL,'done',1,'active',NULL,1,'2026-12-18T11:33:53.257486+00:00','2026-11-22T00:19:22.865015+00:00','wikidata_living');
 INSERT INTO "species" VALUES(914,'Q652151','Scopus umbretta','Hamerkop','Hamerkop',0,57,16119,4.20736503746907164e+00,1.0,'The hamerkop (Scopus umbretta), also called the umbrette, is a medium-sized water bird with brown plumage. It is found in mainland Africa, Madagascar and Arabia, living in a wide variety of wetlands, including estuaries, lakesides, fish ponds, riverbanks, and rocky coasts. The shape of its head, with its long bill and crest at the back, gives this species its name, hamerkop being the Afrikaans word for hammerhead. Long considered to sit with the Ciconiiformes, the species and its family is now placed with the Pelecaniformes, its closest relatives thought to be the pelicans and the shoebill. It is the only living species in the genus Scopus and the family Scopidae.
 The hamerkop is a sedentary bird that often shows local movements. Usually hunting in shallow water, either by sight or touch, it feeds mostly on fish and amphibians; however, the species is adaptable and will take any prey it 
 
@@ -42301,6 +42301,7 @@ INSERT INTO "facts" VALUES(91,1686,'Their long ocean crossing aligns with massiv
 INSERT INTO "facts" VALUES(92,987,'Female European green toads are larger than males and can lay between 9,000 and 15,000 eggs at once.','female egg production','2026-12-17T15:00:20.041541+00:00');
 INSERT INTO "facts" VALUES(93,1510,'Hybridization between green junglefowl and domestic chickens has been reported.','hybridization with chickens','2026-12-17T16:54:48.714228+00:00');
 INSERT INTO "facts" VALUES(94,1170,'When threatened, the Chinese pangolin can curl into a tight ball, a defensive behavior called volvation.','volvation defense','2026-12-18T09:26:08.318910+00:00');
+INSERT INTO "facts" VALUES(95,913,'Nicobar pigeons roost on offshore islets without predators and travel by day to islands with better food.','predator free roosting islands','2026-12-18T11:33:53.257486+00:00');
 INSERT INTO "topics" VALUES(1,NULL,NULL,'What actually lives at the bottom of the Mariana Trench','what actually lives at the bottom of the mariana trench','published',0,1,NULL,'2026-09-19T07:22:04.178581+00:00','2026-09-19T07:22:04.178581+00:00');
 INSERT INTO "topics" VALUES(10,NULL,NULL,'Why most of the ocean floor remains unmapped','why most of the ocean floor remains unmapped','published',0,1,NULL,'2026-09-20T23:04:15.891208+00:00','2026-09-20T23:04:15.891208+00:00');
 INSERT INTO "topics" VALUES(100,NULL,NULL,'Survival Hack: How the Horned Lizard Fires Blood','survival hack how the horned lizard fires blood','published',0,1,NULL,'2026-10-19T05:13:31.202747+00:00','2026-10-19T05:13:31.202747+00:00');
@@ -42442,6 +42443,7 @@ INSERT INTO "topics" VALUES(222,1686,91,'How Dragonflies Fuel the Amur Falcon''s
 INSERT INTO "topics" VALUES(223,987,92,'How the European Green Toad Produces Thousands of Eggs','how the european green toad produces thousands of eggs','reserved',0,0,'50082469789','2026-12-17T15:00:20.041541+00:00','2026-12-17T15:00:20.041541+00:00');
 INSERT INTO "topics" VALUES(224,1510,93,'Why the Green Junglefowl Can Hybridize With Chickens','why the green junglefowl can hybridize with chickens','reserved',0,0,'50106685354','2026-12-17T16:54:48.714228+00:00','2026-12-17T16:54:48.714228+00:00');
 INSERT INTO "topics" VALUES(225,1170,94,'How the Chinese Pangolin Uses Volvation To Protect Itself','how the chinese pangolin uses volvation to protect itself','reserved',0,0,'50266007254','2026-12-18T09:26:08.318910+00:00','2026-12-18T09:26:08.318910+00:00');
+INSERT INTO "topics" VALUES(226,913,95,'How the Nicobar Pigeon Chooses Safe Night Roosts','how the nicobar pigeon chooses safe night roosts','reserved',0,0,'50286633312','2026-12-18T11:33:53.257486+00:00','2026-12-18T11:33:53.257486+00:00');
 INSERT INTO "topics" VALUES(23,NULL,NULL,'Why octopuses have nine brains, not one','why octopuses have nine brains not one','published',0,1,NULL,'2026-09-23T11:42:29.582050+00:00','2026-09-23T11:42:29.582050+00:00');
 INSERT INTO "topics" VALUES(24,NULL,NULL,'Why crows can recognize human faces for years','why crows can recognize human faces for years','published',0,1,NULL,'2026-09-23T11:46:29.953361+00:00','2026-09-23T11:46:29.953361+00:00');
 INSERT INTO "topics" VALUES(25,NULL,NULL,'The jellyfish that is biologically immortal','the jellyfish that is biologically immortal','published',0,1,NULL,'2026-09-23T11:57:23.520652+00:00','2026-09-23T11:57:23.520652+00:00');
@@ -42526,7 +42528,7 @@ INSERT INTO "topics" VALUES(96,NULL,NULL,'Glowing Dragonfish: How Its Light Lure
 INSERT INTO "topics" VALUES(97,NULL,NULL,'Mossy Frog''s Toxic Skin: Nature''s Deadliest Defense','mossy frog s toxic skin nature s deadliest defense','published',0,1,NULL,'2026-10-18T09:51:26.748306+00:00','2026-10-18T09:51:26.748306+00:00');
 INSERT INTO "topics" VALUES(98,NULL,NULL,'How Gharial''s Needle‑Sharp Snout Slices Fish Instantly','how gharial s needle sharp snout slices fish instantly','published',0,1,NULL,'2026-10-18T14:07:52.138398+00:00','2026-10-18T14:07:52.138398+00:00');
 INSERT INTO "topics" VALUES(99,NULL,NULL,'Cheetah''s Secret Sprint Boost: How It Hits 70 MPH','cheetah s secret sprint boost how it hits 70 mph','published',0,1,NULL,'2026-10-18T18:16:00.393218+00:00','2026-10-18T18:16:00.393218+00:00');
-INSERT INTO "sqlite_sequence" VALUES('facts',94);
+INSERT INTO "sqlite_sequence" VALUES('facts',95);
 INSERT INTO "sqlite_sequence" VALUES('groups',18);
 INSERT INTO "sqlite_sequence" VALUES('species',2040);
-INSERT INTO "sqlite_sequence" VALUES('topics',225);
+INSERT INTO "sqlite_sequence" VALUES('topics',226);
