@@ -31187,7 +31187,7 @@ Tullimonstrum had a pair of vertical, ventral fins (though the fidelity of prese
 The absence of hard parts in the fossil implies that the animal did not possess organs composed of bone, chitin or calcium carbonate. There is evidence of serially repeated internal struc
 
 == Paleoecology ==
-Tullimonstrum was probably a free-swimming carnivore that dwelt in open marine water, and was occasionally washed to the near-shore setting in which it was preserved. This means it swam freely in the water and not clamped to a hard surface or benthic environment.','["Tully Monster fossil", "Mazon Creek fossil bed"]',NULL,'done',1,'active',NULL,0,NULL,'2026-11-19T01:52:32.913759+00:00','wikidata_extinct');
+Tullimonstrum was probably a free-swimming carnivore that dwelt in open marine water, and was occasionally washed to the near-shore setting in which it was preserved. This means it swam freely in the water and not clamped to a hard surface or benthic environment.','["Tully Monster fossil", "Mazon Creek fossil bed"]',NULL,'done',1,'active',NULL,1,'2026-12-26T16:37:46.158201+00:00','2026-11-19T01:52:32.913759+00:00','wikidata_extinct');
 INSERT INTO "species" VALUES(775,'Q137848','Chlorostilbon bracei','Brace''s emerald','Brace''s emerald',1,24,1044,3.01911629044707297e+00,1.0,'Brace''s emerald (Riccordia bracei) is an extinct species of hummingbird which was endemic to the main island of the Bahamas, New Providence.
 
 
@@ -42303,6 +42303,7 @@ INSERT INTO "facts" VALUES(93,1510,'Hybridization between green junglefowl and d
 INSERT INTO "facts" VALUES(94,1170,'When threatened, the Chinese pangolin can curl into a tight ball, a defensive behavior called volvation.','volvation defense','2026-12-18T09:26:08.318910+00:00');
 INSERT INTO "facts" VALUES(95,913,'Nicobar pigeons roost on offshore islets without predators and travel by day to islands with better food.','predator free roosting islands','2026-12-18T11:33:53.257486+00:00');
 INSERT INTO "facts" VALUES(96,1774,'One or two helper birds may join the breeding pair after incubation begins, aiding the brood.','helpers assist breeding','2026-12-26T14:51:55.285493+00:00');
+INSERT INTO "facts" VALUES(97,774,'Each side of its proboscis bore up to eight tiny sharp teeth for grasping small creatures.','sharp teeth proboscis','2026-12-26T16:37:46.158201+00:00');
 INSERT INTO "topics" VALUES(1,NULL,NULL,'What actually lives at the bottom of the Mariana Trench','what actually lives at the bottom of the mariana trench','published',0,1,NULL,'2026-09-19T07:22:04.178581+00:00','2026-09-19T07:22:04.178581+00:00');
 INSERT INTO "topics" VALUES(10,NULL,NULL,'Why most of the ocean floor remains unmapped','why most of the ocean floor remains unmapped','published',0,1,NULL,'2026-09-20T23:04:15.891208+00:00','2026-09-20T23:04:15.891208+00:00');
 INSERT INTO "topics" VALUES(100,NULL,NULL,'Survival Hack: How the Horned Lizard Fires Blood','survival hack how the horned lizard fires blood','published',0,1,NULL,'2026-10-19T05:13:31.202747+00:00','2026-10-19T05:13:31.202747+00:00');
@@ -42446,6 +42447,7 @@ INSERT INTO "topics" VALUES(224,1510,93,'Why the Green Junglefowl Can Hybridize 
 INSERT INTO "topics" VALUES(225,1170,94,'How the Chinese Pangolin Uses Volvation To Protect Itself','how the chinese pangolin uses volvation to protect itself','reserved',0,0,'50266007254','2026-12-18T09:26:08.318910+00:00','2026-12-18T09:26:08.318910+00:00');
 INSERT INTO "topics" VALUES(226,913,95,'How the Nicobar Pigeon Chooses Safe Night Roosts','how the nicobar pigeon chooses safe night roosts','reserved',0,0,'50286633312','2026-12-18T11:33:53.257486+00:00','2026-12-18T11:33:53.257486+00:00');
 INSERT INTO "topics" VALUES(227,1774,96,'The Surprising Helpers of the Blue-Tailed Bee-Eater','the surprising helpers of the blue tailed bee eater','reserved',0,0,'51963849262','2026-12-26T14:51:55.285493+00:00','2026-12-26T14:51:55.285493+00:00');
+INSERT INTO "topics" VALUES(228,774,97,'The Ancient Tully Monster''s Sharp-Toothed Proboscis','the ancient tully monster s sharp toothed proboscis','reserved',0,0,'51976403720','2026-12-26T16:37:46.158201+00:00','2026-12-26T16:37:46.158201+00:00');
 INSERT INTO "topics" VALUES(23,NULL,NULL,'Why octopuses have nine brains, not one','why octopuses have nine brains not one','published',0,1,NULL,'2026-09-23T11:42:29.582050+00:00','2026-09-23T11:42:29.582050+00:00');
 INSERT INTO "topics" VALUES(24,NULL,NULL,'Why crows can recognize human faces for years','why crows can recognize human faces for years','published',0,1,NULL,'2026-09-23T11:46:29.953361+00:00','2026-09-23T11:46:29.953361+00:00');
 INSERT INTO "topics" VALUES(25,NULL,NULL,'The jellyfish that is biologically immortal','the jellyfish that is biologically immortal','published',0,1,NULL,'2026-09-23T11:57:23.520652+00:00','2026-09-23T11:57:23.520652+00:00');
@@ -42530,7 +42532,7 @@ INSERT INTO "topics" VALUES(96,NULL,NULL,'Glowing Dragonfish: How Its Light Lure
 INSERT INTO "topics" VALUES(97,NULL,NULL,'Mossy Frog''s Toxic Skin: Nature''s Deadliest Defense','mossy frog s toxic skin nature s deadliest defense','published',0,1,NULL,'2026-10-18T09:51:26.748306+00:00','2026-10-18T09:51:26.748306+00:00');
 INSERT INTO "topics" VALUES(98,NULL,NULL,'How Gharial''s Needle‑Sharp Snout Slices Fish Instantly','how gharial s needle sharp snout slices fish instantly','published',0,1,NULL,'2026-10-18T14:07:52.138398+00:00','2026-10-18T14:07:52.138398+00:00');
 INSERT INTO "topics" VALUES(99,NULL,NULL,'Cheetah''s Secret Sprint Boost: How It Hits 70 MPH','cheetah s secret sprint boost how it hits 70 mph','published',0,1,NULL,'2026-10-18T18:16:00.393218+00:00','2026-10-18T18:16:00.393218+00:00');
-INSERT INTO "sqlite_sequence" VALUES('facts',96);
+INSERT INTO "sqlite_sequence" VALUES('facts',97);
 INSERT INTO "sqlite_sequence" VALUES('groups',18);
 INSERT INTO "sqlite_sequence" VALUES('species',2040);
-INSERT INTO "sqlite_sequence" VALUES('topics',227);
+INSERT INTO "sqlite_sequence" VALUES('topics',228);
