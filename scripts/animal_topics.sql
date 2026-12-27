@@ -14,7 +14,7 @@ INSERT INTO "meta" VALUES('legacy_migrated','1');
 INSERT INTO "meta" VALUES('living_min_sitelinks','20');
 INSERT INTO "meta" VALUES('living_offset','2621');
 INSERT INTO "meta" VALUES('name_fix_v1','1');
-INSERT INTO "meta" VALUES('publish_slots_taken','2026-12-27T05:00:00Z,2026-12-27T07:30:00Z');
+INSERT INTO "meta" VALUES('publish_slots_taken','');
 INSERT INTO "meta" VALUES('text_refresh_v1','1');
 INSERT INTO "meta" VALUES('wishlist_unresolved','[]');
 INSERT INTO "groups" VALUES(1,'Mammal','class');
@@ -29100,7 +29100,7 @@ The basking shark is a ram feeder, filtering zooplankton, very small fish, and i
 Basking sharks are ovoviviparous: the developing embryos first rely on a yolk sac, with no placental connection. Their seemingly useless teeth may play a role before birth in helping them feed on the mother''s unfertilized ova (a behaviour known as oophagy). In females, only the right ovary appears to function, and it is currently unknown why only one of the organs seems to function.
 Gestation is thought to span over a year (perhaps two to three years), with a small, though unknown, number of young born fully developed at 1.5–2 m (4 ft 11 in – 6 ft 7 in). Only one pregnant female is known to have been caught; she was carrying six unborn young.
 Mating is thought to occur in early summer, and birthing in late summer, following the female''s movement into shallow waters.
-The age of maturity is thought to be between the ages of six and 13 and at a length of 4.6–6 m (15–20 ft). Breeding frequen','["basking shark", "whale shark"]',NULL,'done',1,'active',NULL,0,NULL,'2026-11-18T02:24:53.020714+00:00','wikidata_living');
+The age of maturity is thought to be between the ages of six and 13 and at a length of 4.6–6 m (15–20 ft). Breeding frequen','["basking shark", "whale shark"]',NULL,'done',1,'active',NULL,1,'2026-12-27T10:02:12.317616+00:00','2026-11-18T02:24:53.020714+00:00','wikidata_living');
 INSERT INTO "species" VALUES(672,'Q188387','Engraulis encrasicolus','European anchovy','European anchovy',0,63,6775,3.83097339732265051e+00,1.0,'The European anchovy (Engraulis encrasicolus) is a forage fish somewhat related to the herring. It is a type of anchovy; anchovies are placed in the family Engraulidae. It lives off the coasts of Europe and Africa, including in the Mediterranean Sea, the Black Sea, and the Sea of Azov. It is fished by humans throughout much of its range.
 
 == Description ==
@@ -42304,6 +42304,7 @@ INSERT INTO "facts" VALUES(94,1170,'When threatened, the Chinese pangolin can cu
 INSERT INTO "facts" VALUES(95,913,'Nicobar pigeons roost on offshore islets without predators and travel by day to islands with better food.','predator free roosting islands','2026-12-18T11:33:53.257486+00:00');
 INSERT INTO "facts" VALUES(96,1774,'One or two helper birds may join the breeding pair after incubation begins, aiding the brood.','helpers assist breeding','2026-12-26T14:51:55.285493+00:00');
 INSERT INTO "facts" VALUES(97,774,'Each side of its proboscis bore up to eight tiny sharp teeth for grasping small creatures.','sharp teeth proboscis','2026-12-26T16:37:46.158201+00:00');
+INSERT INTO "facts" VALUES(98,671,'While filter‑feeding, a basking shark can process up to 500 short tons of water per hour.','filter 500 tons water','2026-12-27T10:02:12.317616+00:00');
 INSERT INTO "topics" VALUES(1,NULL,NULL,'What actually lives at the bottom of the Mariana Trench','what actually lives at the bottom of the mariana trench','published',0,1,NULL,'2026-09-19T07:22:04.178581+00:00','2026-09-19T07:22:04.178581+00:00');
 INSERT INTO "topics" VALUES(10,NULL,NULL,'Why most of the ocean floor remains unmapped','why most of the ocean floor remains unmapped','published',0,1,NULL,'2026-09-20T23:04:15.891208+00:00','2026-09-20T23:04:15.891208+00:00');
 INSERT INTO "topics" VALUES(100,NULL,NULL,'Survival Hack: How the Horned Lizard Fires Blood','survival hack how the horned lizard fires blood','published',0,1,NULL,'2026-10-19T05:13:31.202747+00:00','2026-10-19T05:13:31.202747+00:00');
@@ -42448,6 +42449,7 @@ INSERT INTO "topics" VALUES(225,1170,94,'How the Chinese Pangolin Uses Volvation
 INSERT INTO "topics" VALUES(226,913,95,'How the Nicobar Pigeon Chooses Safe Night Roosts','how the nicobar pigeon chooses safe night roosts','reserved',0,0,'50286633312','2026-12-18T11:33:53.257486+00:00','2026-12-18T11:33:53.257486+00:00');
 INSERT INTO "topics" VALUES(227,1774,96,'The Surprising Helpers of the Blue-Tailed Bee-Eater','the surprising helpers of the blue tailed bee eater','reserved',0,0,'51963849262','2026-12-26T14:51:55.285493+00:00','2026-12-26T14:51:55.285493+00:00');
 INSERT INTO "topics" VALUES(228,774,97,'The Ancient Tully Monster''s Sharp-Toothed Proboscis','the ancient tully monster s sharp toothed proboscis','reserved',0,0,'51976403720','2026-12-26T16:37:46.158201+00:00','2026-12-26T16:37:46.158201+00:00');
+INSERT INTO "topics" VALUES(229,671,98,'How the Basking Shark Filters Half A Thousand Tons Hourly','how the basking shark filters half a thousand tons hourly','reserved',0,0,'52091863773','2026-12-27T10:02:12.317616+00:00','2026-12-27T10:02:12.317616+00:00');
 INSERT INTO "topics" VALUES(23,NULL,NULL,'Why octopuses have nine brains, not one','why octopuses have nine brains not one','published',0,1,NULL,'2026-09-23T11:42:29.582050+00:00','2026-09-23T11:42:29.582050+00:00');
 INSERT INTO "topics" VALUES(24,NULL,NULL,'Why crows can recognize human faces for years','why crows can recognize human faces for years','published',0,1,NULL,'2026-09-23T11:46:29.953361+00:00','2026-09-23T11:46:29.953361+00:00');
 INSERT INTO "topics" VALUES(25,NULL,NULL,'The jellyfish that is biologically immortal','the jellyfish that is biologically immortal','published',0,1,NULL,'2026-09-23T11:57:23.520652+00:00','2026-09-23T11:57:23.520652+00:00');
@@ -42532,7 +42534,7 @@ INSERT INTO "topics" VALUES(96,NULL,NULL,'Glowing Dragonfish: How Its Light Lure
 INSERT INTO "topics" VALUES(97,NULL,NULL,'Mossy Frog''s Toxic Skin: Nature''s Deadliest Defense','mossy frog s toxic skin nature s deadliest defense','published',0,1,NULL,'2026-10-18T09:51:26.748306+00:00','2026-10-18T09:51:26.748306+00:00');
 INSERT INTO "topics" VALUES(98,NULL,NULL,'How Gharial''s Needle‑Sharp Snout Slices Fish Instantly','how gharial s needle sharp snout slices fish instantly','published',0,1,NULL,'2026-10-18T14:07:52.138398+00:00','2026-10-18T14:07:52.138398+00:00');
 INSERT INTO "topics" VALUES(99,NULL,NULL,'Cheetah''s Secret Sprint Boost: How It Hits 70 MPH','cheetah s secret sprint boost how it hits 70 mph','published',0,1,NULL,'2026-10-18T18:16:00.393218+00:00','2026-10-18T18:16:00.393218+00:00');
-INSERT INTO "sqlite_sequence" VALUES('facts',97);
+INSERT INTO "sqlite_sequence" VALUES('facts',98);
 INSERT INTO "sqlite_sequence" VALUES('groups',18);
 INSERT INTO "sqlite_sequence" VALUES('species',2040);
-INSERT INTO "sqlite_sequence" VALUES('topics',228);
+INSERT INTO "sqlite_sequence" VALUES('topics',229);
