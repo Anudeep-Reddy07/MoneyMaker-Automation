@@ -14,7 +14,7 @@ INSERT INTO "meta" VALUES('legacy_migrated','1');
 INSERT INTO "meta" VALUES('living_min_sitelinks','20');
 INSERT INTO "meta" VALUES('living_offset','2621');
 INSERT INTO "meta" VALUES('name_fix_v1','1');
-INSERT INTO "meta" VALUES('publish_slots_taken','2026-12-27T12:30:00Z,2026-12-28T05:00:00Z');
+INSERT INTO "meta" VALUES('publish_slots_taken','2026-12-28T05:00:00Z');
 INSERT INTO "meta" VALUES('text_refresh_v1','1');
 INSERT INTO "meta" VALUES('wishlist_unresolved','[]');
 INSERT INTO "groups" VALUES(1,'Mammal','class');
@@ -23481,7 +23481,7 @@ The diet of green turtles changes with age. Juveniles are carnivorous, but as th
 
 === Life cycle ===
 Green sea turtles migrate long distances between feeding sites and nesting sites; some swim more than 2,600 kilometres (1,600 mi) to reach their spawning grounds. Beaches in Southeast Asia, India, islands in the western Pacific, and Central America are where green sea turtles breed. Mature turtles often return to the exact beach from which they hatched. Females usually mate every two to four years. Males, on the other hand, visit the breeding areas every year, attempting to mate. Mating seasons vary between populations. For most C. mydas in the Caribbean, mating season is from June to September. The French Guiana nesting subpopulation nests from March to June. In the tropics, green turtles nest throughout the year, although some subpopulations prefer particular times of the year. In Pakistan, Indian Ocean turtles nest year-round, but prefer the months of July to December.
-Sea turtles ret','["green sea turtle", "sea turtle", "turtle shell"]',NULL,'done',1,'active',NULL,0,NULL,'2026-11-12T01:53:58.781374+00:00','wikidata_living');
+Sea turtles ret','["green sea turtle", "sea turtle", "turtle shell"]',NULL,'done',1,'active',NULL,1,'2026-12-27T15:16:44.465163+00:00','2026-11-12T01:53:58.781374+00:00','wikidata_living');
 INSERT INTO "species" VALUES(396,'Q213084','Antidorcas marsupialis','Springbok','Springbok',0,75,40426,4.6066715144777115e+00,1.0,'The springbok or springbuck (Antidorcas marsupialis) is an antelope found mainly in south and southwest Africa. The sole living member of the genus Antidorcas, this bovid was first described by the German zoologist Eberhard August Wilhelm von Zimmermann in 1780. Three subspecies are identified. A slender, long-legged antelope, the springbok reaches 71 to 86 cm (28 to 34 in) at the shoulder and weighs between 27 and 42 kg (60 and 93 lb). Both sexes have a pair of black, 35 to 50 cm (14 to 20 in) long horns that curve backwards. The springbok is characterised by a white face, a dark stripe running from the eyes to the mouth, a light brown coat marked by a reddish-brown stripe that runs from the upper foreleg to the buttocks across the flanks like the Thomson''s gazelle, and a white rump flap.
 Active mainly at dawn and dusk, springbok form harems (mixed-sex herds). In earlier times, springbo
 
@@ -42209,6 +42209,7 @@ INSERT INTO "species_groups" VALUES(999,15);
 INSERT INTO "species_groups" VALUES(999,17);
 INSERT INTO "facts" VALUES(1,248,'Andean condors spend about 99% of their flight time soaring on thermals and flap their wings only about 1% of the time.','minimal wing flapping','2026-11-06T21:44:40.142694+00:00');
 INSERT INTO "facts" VALUES(10,205,'The fennec fox’s ears are unusually large, helping dissipate heat and locate underground prey.','large heat‑dissipating ears','2026-11-14T14:08:15.599840+00:00');
+INSERT INTO "facts" VALUES(100,395,'Female green sea turtles often return to the exact beach where they hatched to lay their own eggs.','females return to hatch beach','2026-12-27T15:16:44.465163+00:00');
 INSERT INTO "facts" VALUES(11,208,'Secretarybirds hunt their prey on foot, stalking and striking while running rather than swooping from the air.','ground hunting behavior','2026-11-14T14:37:51.277643+00:00');
 INSERT INTO "facts" VALUES(12,191,'Swans that signal with head bobs convince their flock to follow 61% of the time, versus 35% for non‑signaling birds.','signaling success rate','2026-11-14T15:07:46.052169+00:00');
 INSERT INTO "facts" VALUES(13,274,'The Colorado potato beetle is a major pest that can devastate potato crops.','major potato pest','2026-11-14T16:43:34.481689+00:00');
@@ -42453,6 +42454,7 @@ INSERT INTO "topics" VALUES(228,774,97,'The Ancient Tully Monster''s Sharp-Tooth
 INSERT INTO "topics" VALUES(229,671,98,'How the Basking Shark Filters Half A Thousand Tons Hourly','how the basking shark filters half a thousand tons hourly','reserved',0,0,'52091863773','2026-12-27T10:02:12.317616+00:00','2026-12-27T10:02:12.317616+00:00');
 INSERT INTO "topics" VALUES(23,NULL,NULL,'Why octopuses have nine brains, not one','why octopuses have nine brains not one','published',0,1,NULL,'2026-09-23T11:42:29.582050+00:00','2026-09-23T11:42:29.582050+00:00');
 INSERT INTO "topics" VALUES(230,1071,99,'Why the Ancient ʻUla-ʻai-hāwane Died With Its Palm Habitat','why the ancient ula ai h wane died with its palm habitat','reserved',0,0,'52105586373','2026-12-27T12:03:46.004761+00:00','2026-12-27T12:03:46.004761+00:00');
+INSERT INTO "topics" VALUES(231,395,100,'Why Female Green Sea Turtles Return Home to Nest','why female green sea turtles return home to nest','reserved',0,0,'52128710283','2026-12-27T15:16:44.465163+00:00','2026-12-27T15:16:44.465163+00:00');
 INSERT INTO "topics" VALUES(24,NULL,NULL,'Why crows can recognize human faces for years','why crows can recognize human faces for years','published',0,1,NULL,'2026-09-23T11:46:29.953361+00:00','2026-09-23T11:46:29.953361+00:00');
 INSERT INTO "topics" VALUES(25,NULL,NULL,'The jellyfish that is biologically immortal','the jellyfish that is biologically immortal','published',0,1,NULL,'2026-09-23T11:57:23.520652+00:00','2026-09-23T11:57:23.520652+00:00');
 INSERT INTO "topics" VALUES(26,NULL,NULL,'The snail that can sleep for three years','the snail that can sleep for three years','published',0,1,NULL,'2026-09-23T16:25:07.049120+00:00','2026-09-23T16:25:07.049120+00:00');
@@ -42536,7 +42538,7 @@ INSERT INTO "topics" VALUES(96,NULL,NULL,'Glowing Dragonfish: How Its Light Lure
 INSERT INTO "topics" VALUES(97,NULL,NULL,'Mossy Frog''s Toxic Skin: Nature''s Deadliest Defense','mossy frog s toxic skin nature s deadliest defense','published',0,1,NULL,'2026-10-18T09:51:26.748306+00:00','2026-10-18T09:51:26.748306+00:00');
 INSERT INTO "topics" VALUES(98,NULL,NULL,'How Gharial''s Needle‑Sharp Snout Slices Fish Instantly','how gharial s needle sharp snout slices fish instantly','published',0,1,NULL,'2026-10-18T14:07:52.138398+00:00','2026-10-18T14:07:52.138398+00:00');
 INSERT INTO "topics" VALUES(99,NULL,NULL,'Cheetah''s Secret Sprint Boost: How It Hits 70 MPH','cheetah s secret sprint boost how it hits 70 mph','published',0,1,NULL,'2026-10-18T18:16:00.393218+00:00','2026-10-18T18:16:00.393218+00:00');
-INSERT INTO "sqlite_sequence" VALUES('facts',99);
+INSERT INTO "sqlite_sequence" VALUES('facts',100);
 INSERT INTO "sqlite_sequence" VALUES('groups',18);
 INSERT INTO "sqlite_sequence" VALUES('species',2040);
-INSERT INTO "sqlite_sequence" VALUES('topics',230);
+INSERT INTO "sqlite_sequence" VALUES('topics',231);
