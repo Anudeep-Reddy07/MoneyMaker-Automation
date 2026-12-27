@@ -15532,7 +15532,7 @@ The species is omnivorous, eating mainly roots, bulbs, and tubers, and supplemen
 
 == Reproduction ==
 Red river hogs breed seasonally, so that the young are born between the end of the dry season in February and the midpoint of the rainy season in July. The oestrus cycle lasts 34 to 37 days. The male licks the female''s genital region before mating, which lasts about five to ten minutes. Gestation lasts 120 days.
-The mother constructs a nest from dead leaves and dry grass before giving birth to a litter of up to six piglets, with three to four being most common. The piglets weigh 650 to 900 g (23 to 32 oz) at birth, and are initially dark brown with yellowish stripes and spots. They are weaned after about four months, and develop the plain reddish adult coat by about six months; the dark facial markings do not appear until they reach adulthood at about two years of age. They probably live for about fifteen years in the wild.','["red river hog", "bushpig"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-08T06:44:52.324978+00:00','wikidata_living');
+The mother constructs a nest from dead leaves and dry grass before giving birth to a litter of up to six piglets, with three to four being most common. The piglets weigh 650 to 900 g (23 to 32 oz) at birth, and are initially dark brown with yellowish stripes and spots. They are weaned after about four months, and develop the plain reddish adult coat by about six months; the dark facial markings do not appear until they reach adulthood at about two years of age. They probably live for about fifteen years in the wild.','["red river hog", "bushpig"]',NULL,'done',1,'active',NULL,1,'2026-12-27T17:05:35.609749+00:00','2026-12-08T06:44:52.324978+00:00','wikidata_living');
 INSERT INTO "species" VALUES(1812,'Q655145','Pitta brachyura','Indian pitta','Indian pitta',0,44,2989,3.47567118832442956e+00,1.0,'The Indian pitta (Pitta brachyura) also known as Navrang, is a passerine bird native to the Indian subcontinent. It inhabits scrub jungle, deciduous and dense evergreen forest. It breeds in the forests of the Himalayas, hills of central and western India, and migrates to other parts of the peninsula in winter. Although very colourful, it is usually shy and hidden in the undergrowth where it picks insects on the forest floor. It has a distinctive two note whistling call which is heard at dawn and dusk. It is listed as least concern on the IUCN Red List as the population is considered large.
 
 == Description ==
@@ -42210,6 +42210,7 @@ INSERT INTO "species_groups" VALUES(999,17);
 INSERT INTO "facts" VALUES(1,248,'Andean condors spend about 99% of their flight time soaring on thermals and flap their wings only about 1% of the time.','minimal wing flapping','2026-11-06T21:44:40.142694+00:00');
 INSERT INTO "facts" VALUES(10,205,'The fennec fox’s ears are unusually large, helping dissipate heat and locate underground prey.','large heat‑dissipating ears','2026-11-14T14:08:15.599840+00:00');
 INSERT INTO "facts" VALUES(100,395,'Female green sea turtles often return to the exact beach where they hatched to lay their own eggs.','females return to hatch beach','2026-12-27T15:16:44.465163+00:00');
+INSERT INTO "facts" VALUES(101,1811,'A single adult male defends his harem aggressively against predators such as leopards.','male harem defense','2026-12-27T17:05:35.609749+00:00');
 INSERT INTO "facts" VALUES(11,208,'Secretarybirds hunt their prey on foot, stalking and striking while running rather than swooping from the air.','ground hunting behavior','2026-11-14T14:37:51.277643+00:00');
 INSERT INTO "facts" VALUES(12,191,'Swans that signal with head bobs convince their flock to follow 61% of the time, versus 35% for non‑signaling birds.','signaling success rate','2026-11-14T15:07:46.052169+00:00');
 INSERT INTO "facts" VALUES(13,274,'The Colorado potato beetle is a major pest that can devastate potato crops.','major potato pest','2026-11-14T16:43:34.481689+00:00');
@@ -42455,6 +42456,7 @@ INSERT INTO "topics" VALUES(229,671,98,'How the Basking Shark Filters Half A Tho
 INSERT INTO "topics" VALUES(23,NULL,NULL,'Why octopuses have nine brains, not one','why octopuses have nine brains not one','published',0,1,NULL,'2026-09-23T11:42:29.582050+00:00','2026-09-23T11:42:29.582050+00:00');
 INSERT INTO "topics" VALUES(230,1071,99,'Why the Ancient ʻUla-ʻai-hāwane Died With Its Palm Habitat','why the ancient ula ai h wane died with its palm habitat','reserved',0,0,'52105586373','2026-12-27T12:03:46.004761+00:00','2026-12-27T12:03:46.004761+00:00');
 INSERT INTO "topics" VALUES(231,395,100,'Why Female Green Sea Turtles Return Home to Nest','why female green sea turtles return home to nest','reserved',0,0,'52128710283','2026-12-27T15:16:44.465163+00:00','2026-12-27T15:16:44.465163+00:00');
+INSERT INTO "topics" VALUES(232,1811,101,'Why the Red River Hog Boar Guards His Harem','why the red river hog boar guards his harem','reserved',0,0,'52142146572','2026-12-27T17:05:35.609749+00:00','2026-12-27T17:05:35.609749+00:00');
 INSERT INTO "topics" VALUES(24,NULL,NULL,'Why crows can recognize human faces for years','why crows can recognize human faces for years','published',0,1,NULL,'2026-09-23T11:46:29.953361+00:00','2026-09-23T11:46:29.953361+00:00');
 INSERT INTO "topics" VALUES(25,NULL,NULL,'The jellyfish that is biologically immortal','the jellyfish that is biologically immortal','published',0,1,NULL,'2026-09-23T11:57:23.520652+00:00','2026-09-23T11:57:23.520652+00:00');
 INSERT INTO "topics" VALUES(26,NULL,NULL,'The snail that can sleep for three years','the snail that can sleep for three years','published',0,1,NULL,'2026-09-23T16:25:07.049120+00:00','2026-09-23T16:25:07.049120+00:00');
@@ -42538,7 +42540,7 @@ INSERT INTO "topics" VALUES(96,NULL,NULL,'Glowing Dragonfish: How Its Light Lure
 INSERT INTO "topics" VALUES(97,NULL,NULL,'Mossy Frog''s Toxic Skin: Nature''s Deadliest Defense','mossy frog s toxic skin nature s deadliest defense','published',0,1,NULL,'2026-10-18T09:51:26.748306+00:00','2026-10-18T09:51:26.748306+00:00');
 INSERT INTO "topics" VALUES(98,NULL,NULL,'How Gharial''s Needle‑Sharp Snout Slices Fish Instantly','how gharial s needle sharp snout slices fish instantly','published',0,1,NULL,'2026-10-18T14:07:52.138398+00:00','2026-10-18T14:07:52.138398+00:00');
 INSERT INTO "topics" VALUES(99,NULL,NULL,'Cheetah''s Secret Sprint Boost: How It Hits 70 MPH','cheetah s secret sprint boost how it hits 70 mph','published',0,1,NULL,'2026-10-18T18:16:00.393218+00:00','2026-10-18T18:16:00.393218+00:00');
-INSERT INTO "sqlite_sequence" VALUES('facts',100);
+INSERT INTO "sqlite_sequence" VALUES('facts',101);
 INSERT INTO "sqlite_sequence" VALUES('groups',18);
 INSERT INTO "sqlite_sequence" VALUES('species',2040);
-INSERT INTO "sqlite_sequence" VALUES('topics',231);
+INSERT INTO "sqlite_sequence" VALUES('topics',232);
