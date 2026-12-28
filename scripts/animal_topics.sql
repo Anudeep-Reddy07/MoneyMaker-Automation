@@ -14,7 +14,7 @@ INSERT INTO "meta" VALUES('legacy_migrated','1');
 INSERT INTO "meta" VALUES('living_min_sitelinks','20');
 INSERT INTO "meta" VALUES('living_offset','2621');
 INSERT INTO "meta" VALUES('name_fix_v1','1');
-INSERT INTO "meta" VALUES('publish_slots_taken','2026-12-28T05:00:00Z,2026-12-28T07:30:00Z,2026-12-28T10:00:00Z');
+INSERT INTO "meta" VALUES('publish_slots_taken','');
 INSERT INTO "meta" VALUES('text_refresh_v1','1');
 INSERT INTO "meta" VALUES('wishlist_unresolved','[]');
 INSERT INTO "groups" VALUES(1,'Mammal','class');
@@ -2505,7 +2505,7 @@ A false killer may respond to distress calls and protect other species from pred
 
 == Ecology ==
 The false killer whale is an active predator, inhabiting tropical and subtropical waters. Generally, the false killer whale targets a wide array of squid and fish of various sizes during daylight hours. They typically target large species of fish, such as mahi-mahi, wahoo and tuna. They are also known to prey on marine mammals, such as some species of dolphins and whales. In captivity, it eats 3.4 to 4.3% of its body weight per day. A video taken in 2016 near Sydney shows a group hunting a juvenile shark. It sometimes discards the tail, gills, and stomach of captured fish, and pod members have been known to share food.
-In the Eastern Pacific, the false killer whale has been known to target smaller dolphins during tuna purse-seine fishing operations; there are attacks on sperm whales (Physeter macrocephalus), and one instance against a humpback whale (Megaptera novaeangliae) calf. Killer','["false killer whale", "orca", "bottlenose dolphin"]',NULL,'done',1,'active',NULL,0,NULL,'2026-11-25T03:31:57.590261+00:00','wikidata_living');
+In the Eastern Pacific, the false killer whale has been known to target smaller dolphins during tuna purse-seine fishing operations; there are attacks on sperm whales (Physeter macrocephalus), and one instance against a humpback whale (Megaptera novaeangliae) calf. Killer','["false killer whale", "orca", "bottlenose dolphin"]',NULL,'done',1,'active',NULL,1,'2026-12-28T11:10:20.925560+00:00','2026-11-25T03:31:57.590261+00:00','wikidata_living');
 INSERT INTO "species" VALUES(1125,'Q208682','Diomedea exulans','Snowy albatross','Snowy albatross',0,52,22212,4.34660721660613269e+00,1.0,'The snowy albatross (Diomedea exulans), also known as the wandering albatross, white-winged albatross, or goonie, is a large seabird from the family Diomedeidae; they have a circumpolar range in the Southern Ocean. It is the largest species of albatross and was long considered to be the same species as the Tristan albatross and the Antipodean albatross. Together with the Amsterdam albatross, it forms the wandering albatross species complex, which some began referring to more recently as "snowy".
 The snowy albatross is one of the two largest members of the genus Diomedea (the great albatrosses), being similar in size to the southern royal albatross. It has the greatest known wingspan of any living bird and is also one of the most far-ranging birds. Some individual snowy albatrosses are known to circumnavigate the Southern Ocean three times in one year, covering more than 120,000 km (75,00
 
@@ -42211,6 +42211,7 @@ INSERT INTO "facts" VALUES(1,248,'Andean condors spend about 99% of their flight
 INSERT INTO "facts" VALUES(10,205,'The fennec fox’s ears are unusually large, helping dissipate heat and locate underground prey.','large heat‑dissipating ears','2026-11-14T14:08:15.599840+00:00');
 INSERT INTO "facts" VALUES(100,395,'Female green sea turtles often return to the exact beach where they hatched to lay their own eggs.','females return to hatch beach','2026-12-27T15:16:44.465163+00:00');
 INSERT INTO "facts" VALUES(101,1811,'A single adult male defends his harem aggressively against predators such as leopards.','male harem defense','2026-12-27T17:05:35.609749+00:00');
+INSERT INTO "facts" VALUES(102,1124,'They have been observed helping a birthing dolphin by removing the afterbirth.','assist dolphin childbirth','2026-12-28T11:10:20.925560+00:00');
 INSERT INTO "facts" VALUES(11,208,'Secretarybirds hunt their prey on foot, stalking and striking while running rather than swooping from the air.','ground hunting behavior','2026-11-14T14:37:51.277643+00:00');
 INSERT INTO "facts" VALUES(12,191,'Swans that signal with head bobs convince their flock to follow 61% of the time, versus 35% for non‑signaling birds.','signaling success rate','2026-11-14T15:07:46.052169+00:00');
 INSERT INTO "facts" VALUES(13,274,'The Colorado potato beetle is a major pest that can devastate potato crops.','major potato pest','2026-11-14T16:43:34.481689+00:00');
@@ -42457,6 +42458,7 @@ INSERT INTO "topics" VALUES(23,NULL,NULL,'Why octopuses have nine brains, not on
 INSERT INTO "topics" VALUES(230,1071,99,'Why the Ancient ʻUla-ʻai-hāwane Died With Its Palm Habitat','why the ancient ula ai h wane died with its palm habitat','reserved',0,0,'52105586373','2026-12-27T12:03:46.004761+00:00','2026-12-27T12:03:46.004761+00:00');
 INSERT INTO "topics" VALUES(231,395,100,'Why Female Green Sea Turtles Return Home to Nest','why female green sea turtles return home to nest','reserved',0,0,'52128710283','2026-12-27T15:16:44.465163+00:00','2026-12-27T15:16:44.465163+00:00');
 INSERT INTO "topics" VALUES(232,1811,101,'Why the Red River Hog Boar Guards His Harem','why the red river hog boar guards his harem','reserved',0,0,'52142146572','2026-12-27T17:05:35.609749+00:00','2026-12-27T17:05:35.609749+00:00');
+INSERT INTO "topics" VALUES(233,1124,102,'How False Killer Whales Assist Dolphin Childbirth','how false killer whales assist dolphin childbirth','reserved',0,0,'52282380499','2026-12-28T11:10:20.925560+00:00','2026-12-28T11:10:20.925560+00:00');
 INSERT INTO "topics" VALUES(24,NULL,NULL,'Why crows can recognize human faces for years','why crows can recognize human faces for years','published',0,1,NULL,'2026-09-23T11:46:29.953361+00:00','2026-09-23T11:46:29.953361+00:00');
 INSERT INTO "topics" VALUES(25,NULL,NULL,'The jellyfish that is biologically immortal','the jellyfish that is biologically immortal','published',0,1,NULL,'2026-09-23T11:57:23.520652+00:00','2026-09-23T11:57:23.520652+00:00');
 INSERT INTO "topics" VALUES(26,NULL,NULL,'The snail that can sleep for three years','the snail that can sleep for three years','published',0,1,NULL,'2026-09-23T16:25:07.049120+00:00','2026-09-23T16:25:07.049120+00:00');
@@ -42540,7 +42542,7 @@ INSERT INTO "topics" VALUES(96,NULL,NULL,'Glowing Dragonfish: How Its Light Lure
 INSERT INTO "topics" VALUES(97,NULL,NULL,'Mossy Frog''s Toxic Skin: Nature''s Deadliest Defense','mossy frog s toxic skin nature s deadliest defense','published',0,1,NULL,'2026-10-18T09:51:26.748306+00:00','2026-10-18T09:51:26.748306+00:00');
 INSERT INTO "topics" VALUES(98,NULL,NULL,'How Gharial''s Needle‑Sharp Snout Slices Fish Instantly','how gharial s needle sharp snout slices fish instantly','published',0,1,NULL,'2026-10-18T14:07:52.138398+00:00','2026-10-18T14:07:52.138398+00:00');
 INSERT INTO "topics" VALUES(99,NULL,NULL,'Cheetah''s Secret Sprint Boost: How It Hits 70 MPH','cheetah s secret sprint boost how it hits 70 mph','published',0,1,NULL,'2026-10-18T18:16:00.393218+00:00','2026-10-18T18:16:00.393218+00:00');
-INSERT INTO "sqlite_sequence" VALUES('facts',101);
+INSERT INTO "sqlite_sequence" VALUES('facts',102);
 INSERT INTO "sqlite_sequence" VALUES('groups',18);
 INSERT INTO "sqlite_sequence" VALUES('species',2040);
-INSERT INTO "sqlite_sequence" VALUES('topics',232);
+INSERT INTO "sqlite_sequence" VALUES('topics',233);
