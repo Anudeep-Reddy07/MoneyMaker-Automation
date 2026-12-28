@@ -3816,7 +3816,7 @@ List of recently extinct insects
 == External links ==
 The Giant Earwig of St. Helena – The Dodo of the Dermaptera
 "It''s giant earwigs versus aircraft on remote St Helena"
-"The giant earwig that could bring a country to a standstill"[link removed]','["Saint Helena earwig", "giant earwig", "large insect"]',NULL,'done',1,'active',NULL,0,NULL,'2026-11-26T02:49:14.911063+00:00','wikidata_extinct');
+"The giant earwig that could bring a country to a standstill"[link removed]','["Saint Helena earwig", "giant earwig", "large insect"]',NULL,'done',1,'active',NULL,1,'2026-12-28T18:55:35.477473+00:00','2026-11-26T02:49:14.911063+00:00','wikidata_extinct');
 INSERT INTO "species" VALUES(1198,'Q1268926','Emeus crassus','Eastern moa','Eastern moa',1,20,797,2.90200289135072964e+00,1.0,'The eastern moa (Emeus crassus) is an extinct species of moa that was endemic to New Zealand. It is the only species in the genus Emeus.
 
 == Description ==
@@ -42213,6 +42213,7 @@ INSERT INTO "facts" VALUES(100,395,'Female green sea turtles often return to the
 INSERT INTO "facts" VALUES(101,1811,'A single adult male defends his harem aggressively against predators such as leopards.','male harem defense','2026-12-27T17:05:35.609749+00:00');
 INSERT INTO "facts" VALUES(102,1124,'They have been observed helping a birthing dolphin by removing the afterbirth.','assist dolphin childbirth','2026-12-28T11:10:20.925560+00:00');
 INSERT INTO "facts" VALUES(103,1772,'Male purple emperors obtain nutrition from honeydew, oak sap, dung, urine and even decaying animal carcasses rather than flower nectar.','unusual feeding habits','2026-12-28T14:49:11.206601+00:00');
+INSERT INTO "facts" VALUES(104,1197,'The Saint Helena earwig was the world’s largest earwig, reaching up to 84 mm (3.3 in) in length including its forceps.','world''s largest earwig','2026-12-28T18:55:35.477473+00:00');
 INSERT INTO "facts" VALUES(11,208,'Secretarybirds hunt their prey on foot, stalking and striking while running rather than swooping from the air.','ground hunting behavior','2026-11-14T14:37:51.277643+00:00');
 INSERT INTO "facts" VALUES(12,191,'Swans that signal with head bobs convince their flock to follow 61% of the time, versus 35% for non‑signaling birds.','signaling success rate','2026-11-14T15:07:46.052169+00:00');
 INSERT INTO "facts" VALUES(13,274,'The Colorado potato beetle is a major pest that can devastate potato crops.','major potato pest','2026-11-14T16:43:34.481689+00:00');
@@ -42461,6 +42462,7 @@ INSERT INTO "topics" VALUES(231,395,100,'Why Female Green Sea Turtles Return Hom
 INSERT INTO "topics" VALUES(232,1811,101,'Why the Red River Hog Boar Guards His Harem','why the red river hog boar guards his harem','reserved',0,0,'52142146572','2026-12-27T17:05:35.609749+00:00','2026-12-27T17:05:35.609749+00:00');
 INSERT INTO "topics" VALUES(233,1124,102,'How False Killer Whales Assist Dolphin Childbirth','how false killer whales assist dolphin childbirth','reserved',0,0,'52282380499','2026-12-28T11:10:20.925560+00:00','2026-12-28T11:10:20.925560+00:00');
 INSERT INTO "topics" VALUES(234,1772,103,'How the Purple Emperor Feeds on Dung and Carcasses','how the purple emperor feeds on dung and carcasses','reserved',0,0,'52318913189','2026-12-28T14:49:11.206601+00:00','2026-12-28T14:49:11.206601+00:00');
+INSERT INTO "topics" VALUES(235,1197,104,'Why the Lost Saint Helena Earwig Held the Record for Size','why the lost saint helena earwig held the record for size','reserved',0,0,'52362877074','2026-12-28T18:55:35.477473+00:00','2026-12-28T18:55:35.477473+00:00');
 INSERT INTO "topics" VALUES(24,NULL,NULL,'Why crows can recognize human faces for years','why crows can recognize human faces for years','published',0,1,NULL,'2026-09-23T11:46:29.953361+00:00','2026-09-23T11:46:29.953361+00:00');
 INSERT INTO "topics" VALUES(25,NULL,NULL,'The jellyfish that is biologically immortal','the jellyfish that is biologically immortal','published',0,1,NULL,'2026-09-23T11:57:23.520652+00:00','2026-09-23T11:57:23.520652+00:00');
 INSERT INTO "topics" VALUES(26,NULL,NULL,'The snail that can sleep for three years','the snail that can sleep for three years','published',0,1,NULL,'2026-09-23T16:25:07.049120+00:00','2026-09-23T16:25:07.049120+00:00');
@@ -42544,7 +42546,7 @@ INSERT INTO "topics" VALUES(96,NULL,NULL,'Glowing Dragonfish: How Its Light Lure
 INSERT INTO "topics" VALUES(97,NULL,NULL,'Mossy Frog''s Toxic Skin: Nature''s Deadliest Defense','mossy frog s toxic skin nature s deadliest defense','published',0,1,NULL,'2026-10-18T09:51:26.748306+00:00','2026-10-18T09:51:26.748306+00:00');
 INSERT INTO "topics" VALUES(98,NULL,NULL,'How Gharial''s Needle‑Sharp Snout Slices Fish Instantly','how gharial s needle sharp snout slices fish instantly','published',0,1,NULL,'2026-10-18T14:07:52.138398+00:00','2026-10-18T14:07:52.138398+00:00');
 INSERT INTO "topics" VALUES(99,NULL,NULL,'Cheetah''s Secret Sprint Boost: How It Hits 70 MPH','cheetah s secret sprint boost how it hits 70 mph','published',0,1,NULL,'2026-10-18T18:16:00.393218+00:00','2026-10-18T18:16:00.393218+00:00');
-INSERT INTO "sqlite_sequence" VALUES('facts',103);
+INSERT INTO "sqlite_sequence" VALUES('facts',104);
 INSERT INTO "sqlite_sequence" VALUES('groups',18);
 INSERT INTO "sqlite_sequence" VALUES('species',2040);
-INSERT INTO "sqlite_sequence" VALUES('topics',234);
+INSERT INTO "sqlite_sequence" VALUES('topics',235);
