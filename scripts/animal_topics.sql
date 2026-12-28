@@ -14,7 +14,7 @@ INSERT INTO "meta" VALUES('legacy_migrated','1');
 INSERT INTO "meta" VALUES('living_min_sitelinks','20');
 INSERT INTO "meta" VALUES('living_offset','2621');
 INSERT INTO "meta" VALUES('name_fix_v1','1');
-INSERT INTO "meta" VALUES('publish_slots_taken','2026-12-28T12:30:00Z');
+INSERT INTO "meta" VALUES('publish_slots_taken','');
 INSERT INTO "meta" VALUES('text_refresh_v1','1');
 INSERT INTO "meta" VALUES('wishlist_unresolved','[]');
 INSERT INTO "groups" VALUES(1,'Mammal','class');
@@ -14735,7 +14735,7 @@ A specimen of Apatura iris plays a key role in solving a murder mystery in Rober
 
 == External links ==
 Purple emperor at Butterfly Conservation
-Purple emperor at UK Butterflies','["purple emperor butterfly", "butterfly wings"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-07T01:51:35.280198+00:00','wikidata_living');
+Purple emperor at UK Butterflies','["purple emperor butterfly", "butterfly wings"]',NULL,'done',1,'active',NULL,1,'2026-12-28T14:49:11.206601+00:00','2026-12-07T01:51:35.280198+00:00','wikidata_living');
 INSERT INTO "species" VALUES(1773,'Q317386','Chelus fimbriatus','Amazon mata mata','Amazon mata mata',0,44,4867,3.68735056955802731e+00,1.0,'The Amazon mata mata (Chelus fimbriata) is a South American species of freshwater turtle found in the Amazon basin and river system of the eastern Guianas.
 
 
@@ -42212,6 +42212,7 @@ INSERT INTO "facts" VALUES(10,205,'The fennec fox’s ears are unusually large, 
 INSERT INTO "facts" VALUES(100,395,'Female green sea turtles often return to the exact beach where they hatched to lay their own eggs.','females return to hatch beach','2026-12-27T15:16:44.465163+00:00');
 INSERT INTO "facts" VALUES(101,1811,'A single adult male defends his harem aggressively against predators such as leopards.','male harem defense','2026-12-27T17:05:35.609749+00:00');
 INSERT INTO "facts" VALUES(102,1124,'They have been observed helping a birthing dolphin by removing the afterbirth.','assist dolphin childbirth','2026-12-28T11:10:20.925560+00:00');
+INSERT INTO "facts" VALUES(103,1772,'Male purple emperors obtain nutrition from honeydew, oak sap, dung, urine and even decaying animal carcasses rather than flower nectar.','unusual feeding habits','2026-12-28T14:49:11.206601+00:00');
 INSERT INTO "facts" VALUES(11,208,'Secretarybirds hunt their prey on foot, stalking and striking while running rather than swooping from the air.','ground hunting behavior','2026-11-14T14:37:51.277643+00:00');
 INSERT INTO "facts" VALUES(12,191,'Swans that signal with head bobs convince their flock to follow 61% of the time, versus 35% for non‑signaling birds.','signaling success rate','2026-11-14T15:07:46.052169+00:00');
 INSERT INTO "facts" VALUES(13,274,'The Colorado potato beetle is a major pest that can devastate potato crops.','major potato pest','2026-11-14T16:43:34.481689+00:00');
@@ -42459,6 +42460,7 @@ INSERT INTO "topics" VALUES(230,1071,99,'Why the Ancient ʻUla-ʻai-hāwane Died
 INSERT INTO "topics" VALUES(231,395,100,'Why Female Green Sea Turtles Return Home to Nest','why female green sea turtles return home to nest','reserved',0,0,'52128710283','2026-12-27T15:16:44.465163+00:00','2026-12-27T15:16:44.465163+00:00');
 INSERT INTO "topics" VALUES(232,1811,101,'Why the Red River Hog Boar Guards His Harem','why the red river hog boar guards his harem','reserved',0,0,'52142146572','2026-12-27T17:05:35.609749+00:00','2026-12-27T17:05:35.609749+00:00');
 INSERT INTO "topics" VALUES(233,1124,102,'How False Killer Whales Assist Dolphin Childbirth','how false killer whales assist dolphin childbirth','reserved',0,0,'52282380499','2026-12-28T11:10:20.925560+00:00','2026-12-28T11:10:20.925560+00:00');
+INSERT INTO "topics" VALUES(234,1772,103,'How the Purple Emperor Feeds on Dung and Carcasses','how the purple emperor feeds on dung and carcasses','reserved',0,0,'52318913189','2026-12-28T14:49:11.206601+00:00','2026-12-28T14:49:11.206601+00:00');
 INSERT INTO "topics" VALUES(24,NULL,NULL,'Why crows can recognize human faces for years','why crows can recognize human faces for years','published',0,1,NULL,'2026-09-23T11:46:29.953361+00:00','2026-09-23T11:46:29.953361+00:00');
 INSERT INTO "topics" VALUES(25,NULL,NULL,'The jellyfish that is biologically immortal','the jellyfish that is biologically immortal','published',0,1,NULL,'2026-09-23T11:57:23.520652+00:00','2026-09-23T11:57:23.520652+00:00');
 INSERT INTO "topics" VALUES(26,NULL,NULL,'The snail that can sleep for three years','the snail that can sleep for three years','published',0,1,NULL,'2026-09-23T16:25:07.049120+00:00','2026-09-23T16:25:07.049120+00:00');
@@ -42542,7 +42544,7 @@ INSERT INTO "topics" VALUES(96,NULL,NULL,'Glowing Dragonfish: How Its Light Lure
 INSERT INTO "topics" VALUES(97,NULL,NULL,'Mossy Frog''s Toxic Skin: Nature''s Deadliest Defense','mossy frog s toxic skin nature s deadliest defense','published',0,1,NULL,'2026-10-18T09:51:26.748306+00:00','2026-10-18T09:51:26.748306+00:00');
 INSERT INTO "topics" VALUES(98,NULL,NULL,'How Gharial''s Needle‑Sharp Snout Slices Fish Instantly','how gharial s needle sharp snout slices fish instantly','published',0,1,NULL,'2026-10-18T14:07:52.138398+00:00','2026-10-18T14:07:52.138398+00:00');
 INSERT INTO "topics" VALUES(99,NULL,NULL,'Cheetah''s Secret Sprint Boost: How It Hits 70 MPH','cheetah s secret sprint boost how it hits 70 mph','published',0,1,NULL,'2026-10-18T18:16:00.393218+00:00','2026-10-18T18:16:00.393218+00:00');
-INSERT INTO "sqlite_sequence" VALUES('facts',102);
+INSERT INTO "sqlite_sequence" VALUES('facts',103);
 INSERT INTO "sqlite_sequence" VALUES('groups',18);
 INSERT INTO "sqlite_sequence" VALUES('species',2040);
-INSERT INTO "sqlite_sequence" VALUES('topics',233);
+INSERT INTO "sqlite_sequence" VALUES('topics',234);
