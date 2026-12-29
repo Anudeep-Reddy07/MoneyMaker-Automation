@@ -14,7 +14,7 @@ INSERT INTO "meta" VALUES('legacy_migrated','1');
 INSERT INTO "meta" VALUES('living_min_sitelinks','20');
 INSERT INTO "meta" VALUES('living_offset','2621');
 INSERT INTO "meta" VALUES('name_fix_v1','1');
-INSERT INTO "meta" VALUES('publish_slots_taken','2026-12-29T05:00:00Z,2026-12-29T07:30:00Z,2026-12-29T10:00:00Z');
+INSERT INTO "meta" VALUES('publish_slots_taken','');
 INSERT INTO "meta" VALUES('text_refresh_v1','1');
 INSERT INTO "meta" VALUES('wishlist_unresolved','[]');
 INSERT INTO "groups" VALUES(1,'Mammal','class');
@@ -31731,7 +31731,7 @@ Chirping: A chirp (or a "stutter-bark") is an intense bird-like call and lasts l
 
 === Social organisation ===
 The cheetah has a flexible and complex social structure and tends to be more gregarious than other cat species. Individuals typically avoid one another but are generally amicable; males may fight over territories or access to females in oestrus, and on rare occasions such fights can result in severe injury and death. Females are not social and have minimal interaction with other individuals, barring the interaction with males when they enter their territories or during the mating season. Some females, generally mother and offspring or siblings, may rest beside one another during the day. Females tend to lead a solitary life or live with offspring in undefended home ranges; young females often stay close to their mothers for life but young males leave their mother''s range to live elsewhere.
-Some males are territorial, and group together for life, forming coalitions that collectively defen','["cheetah", "fastest land animal", "African savanna predator"]',NULL,'done',1,'active',NULL,0,NULL,'2026-11-01T08:34:55.189808+00:00','wikidata_living');
+Some males are territorial, and group together for life, forming coalitions that collectively defen','["cheetah", "fastest land animal", "African savanna predator"]',NULL,'done',1,'active',NULL,1,'2026-12-29T10:50:12.974424+00:00','2026-11-01T08:34:55.189808+00:00','wikidata_living');
 INSERT INTO "species" VALUES(80,'Q26490','Falco tinnunculus','Common kestrel','Common kestrel',0,107,29549,4.4705574852172738e+00,1.0,'The common kestrel (Falco tinnunculus), also known as the European kestrel, Eurasian kestrel, Old World kestrel, is a species of predatory bird belonging to the kestrel group of the falcon family Falconidae. In the United Kingdom, where no other kestrel species commonly occurs, it is generally just called the "kestrel".
 This species occurs over a large native range. It is widespread in Europe, Asia and Africa, as well as occasionally reaching the east coast of North America. It has colonized a few oceanic islands, but vagrant individuals are generally rare; in the whole of Micronesia for example, the species was only recorded twice each on Guam and Saipan in the Marianas.
 
@@ -42215,6 +42215,7 @@ INSERT INTO "facts" VALUES(102,1124,'They have been observed helping a birthing 
 INSERT INTO "facts" VALUES(103,1772,'Male purple emperors obtain nutrition from honeydew, oak sap, dung, urine and even decaying animal carcasses rather than flower nectar.','unusual feeding habits','2026-12-28T14:49:11.206601+00:00');
 INSERT INTO "facts" VALUES(104,1197,'The Saint Helena earwig was the world’s largest earwig, reaching up to 84 mm (3.3 in) in length including its forceps.','world''s largest earwig','2026-12-28T18:55:35.477473+00:00');
 INSERT INTO "facts" VALUES(105,939,'A large adult can drink up to ten times its body weight, about 5–15 mL of blood per meal.','drink ten times body weight','2026-12-28T21:04:53.324327+00:00');
+INSERT INTO "facts" VALUES(106,8,'The cheetah''s thigh muscles are about 50% heavier than would be expected for a quadrupedal mammal of its size.','thigh muscles overweight','2026-12-29T10:50:12.974424+00:00');
 INSERT INTO "facts" VALUES(11,208,'Secretarybirds hunt their prey on foot, stalking and striking while running rather than swooping from the air.','ground hunting behavior','2026-11-14T14:37:51.277643+00:00');
 INSERT INTO "facts" VALUES(12,191,'Swans that signal with head bobs convince their flock to follow 61% of the time, versus 35% for non‑signaling birds.','signaling success rate','2026-11-14T15:07:46.052169+00:00');
 INSERT INTO "facts" VALUES(13,274,'The Colorado potato beetle is a major pest that can devastate potato crops.','major potato pest','2026-11-14T16:43:34.481689+00:00');
@@ -42465,6 +42466,7 @@ INSERT INTO "topics" VALUES(233,1124,102,'How False Killer Whales Assist Dolphin
 INSERT INTO "topics" VALUES(234,1772,103,'How the Purple Emperor Feeds on Dung and Carcasses','how the purple emperor feeds on dung and carcasses','reserved',0,0,'52318913189','2026-12-28T14:49:11.206601+00:00','2026-12-28T14:49:11.206601+00:00');
 INSERT INTO "topics" VALUES(235,1197,104,'Why the Lost Saint Helena Earwig Held the Record for Size','why the lost saint helena earwig held the record for size','reserved',0,0,'52362877074','2026-12-28T18:55:35.477473+00:00','2026-12-28T18:55:35.477473+00:00');
 INSERT INTO "topics" VALUES(236,939,105,'The European Medicinal Leech That Drinks Ten Times Its Weight','the european medicinal leech that drinks ten times its weight','reserved',0,0,'52385215918','2026-12-28T21:04:53.324327+00:00','2026-12-28T21:04:53.324327+00:00');
+INSERT INTO "topics" VALUES(237,8,106,'Why the Cheetah Has Super-Heavy Thigh Muscles','why the cheetah has super heavy thigh muscles','reserved',0,0,'52503525578','2026-12-29T10:50:12.974424+00:00','2026-12-29T10:50:12.974424+00:00');
 INSERT INTO "topics" VALUES(24,NULL,NULL,'Why crows can recognize human faces for years','why crows can recognize human faces for years','published',0,1,NULL,'2026-09-23T11:46:29.953361+00:00','2026-09-23T11:46:29.953361+00:00');
 INSERT INTO "topics" VALUES(25,NULL,NULL,'The jellyfish that is biologically immortal','the jellyfish that is biologically immortal','published',0,1,NULL,'2026-09-23T11:57:23.520652+00:00','2026-09-23T11:57:23.520652+00:00');
 INSERT INTO "topics" VALUES(26,NULL,NULL,'The snail that can sleep for three years','the snail that can sleep for three years','published',0,1,NULL,'2026-09-23T16:25:07.049120+00:00','2026-09-23T16:25:07.049120+00:00');
@@ -42548,7 +42550,7 @@ INSERT INTO "topics" VALUES(96,NULL,NULL,'Glowing Dragonfish: How Its Light Lure
 INSERT INTO "topics" VALUES(97,NULL,NULL,'Mossy Frog''s Toxic Skin: Nature''s Deadliest Defense','mossy frog s toxic skin nature s deadliest defense','published',0,1,NULL,'2026-10-18T09:51:26.748306+00:00','2026-10-18T09:51:26.748306+00:00');
 INSERT INTO "topics" VALUES(98,NULL,NULL,'How Gharial''s Needle‑Sharp Snout Slices Fish Instantly','how gharial s needle sharp snout slices fish instantly','published',0,1,NULL,'2026-10-18T14:07:52.138398+00:00','2026-10-18T14:07:52.138398+00:00');
 INSERT INTO "topics" VALUES(99,NULL,NULL,'Cheetah''s Secret Sprint Boost: How It Hits 70 MPH','cheetah s secret sprint boost how it hits 70 mph','published',0,1,NULL,'2026-10-18T18:16:00.393218+00:00','2026-10-18T18:16:00.393218+00:00');
-INSERT INTO "sqlite_sequence" VALUES('facts',105);
+INSERT INTO "sqlite_sequence" VALUES('facts',106);
 INSERT INTO "sqlite_sequence" VALUES('groups',18);
 INSERT INTO "sqlite_sequence" VALUES('species',2040);
-INSERT INTO "sqlite_sequence" VALUES('topics',236);
+INSERT INTO "sqlite_sequence" VALUES('topics',237);
