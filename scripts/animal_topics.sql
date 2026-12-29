@@ -4677,7 +4677,7 @@ The species is grey-bronze dorsally and white ventrally, being countershaded. As
 
 === Life cycle ===
 Mating and birthing seems to occur in early summer in the northwest Atlantic Ocean and southwest Indian Ocean, although females captured in the Pacific have been found with embryos year round, suggesting a longer mating season there. The shark is viviparous—embryos develop in utero and are fed by a placental sac. Its gestation period lasts nine months to one year. In the northwest Atlantic, shark pups are born 65–75 cm (26–30 in) long while off South Africa, birth length is 60–65 cm (24–26 in) long. In the Pacific Ocean, newborns average 45–55 cm (18–22 in) long, and number two to fourteen per litter.
-In one population off Brazil, sharks were recorded to grow an average of 25.2 cm (9.9 in) in one year, reducing to 13.6 cm (5.4 in) per year up to four years and then 9.7 cm (3.8 in) in their fifth year. Both sexes reached maturity at 180–190 cm (71–75 in) between the ages of six and seven','["oceanic whitetip shark", "shark hunting"]',NULL,'done',1,'active',NULL,0,NULL,'2026-11-27T02:49:58.088021+00:00','wikidata_living');
+In one population off Brazil, sharks were recorded to grow an average of 25.2 cm (9.9 in) in one year, reducing to 13.6 cm (5.4 in) per year up to four years and then 9.7 cm (3.8 in) in their fifth year. Both sexes reached maturity at 180–190 cm (71–75 in) between the ages of six and seven','["oceanic whitetip shark", "shark hunting"]',NULL,'done',1,'active',NULL,1,'2026-12-29T16:29:27.985794+00:00','2026-11-27T02:49:58.088021+00:00','wikidata_living');
 INSERT INTO "species" VALUES(1249,'Q133655','Malawisaurus','Malawisaurus ("Malawi lizard")','Malawisaurus',1,20,1696,3.22968184231767585e+00,1.0,'Malawisaurus (meaning "Malawi lizard") is an extinct genus of titanosaurian sauropod dinosaur. It is known from the Dinosaur Beds of northern Malawi, which probably date to the Aptian stage of the Early Cretaceous. The type species is M. dixeyi and the specific name honours Frederick Augustus Dixey.
 
 
@@ -42217,6 +42217,7 @@ INSERT INTO "facts" VALUES(104,1197,'The Saint Helena earwig was the world’s l
 INSERT INTO "facts" VALUES(105,939,'A large adult can drink up to ten times its body weight, about 5–15 mL of blood per meal.','drink ten times body weight','2026-12-28T21:04:53.324327+00:00');
 INSERT INTO "facts" VALUES(106,8,'The cheetah''s thigh muscles are about 50% heavier than would be expected for a quadrupedal mammal of its size.','thigh muscles overweight','2026-12-29T10:50:12.974424+00:00');
 INSERT INTO "facts" VALUES(107,1507,'Red kangaroo females can delay the birth of their joey until the previous one leaves the pouch, a process called embryonic diapause.','embryonic diapause delay','2026-12-29T13:56:29.905473+00:00');
+INSERT INTO "facts" VALUES(108,1248,'Despite being slow‑moving, the oceanic whitetip shark is opportunistic and aggressively attacks shipwreck survivors.','slow but aggressive predator','2026-12-29T16:29:27.985794+00:00');
 INSERT INTO "facts" VALUES(11,208,'Secretarybirds hunt their prey on foot, stalking and striking while running rather than swooping from the air.','ground hunting behavior','2026-11-14T14:37:51.277643+00:00');
 INSERT INTO "facts" VALUES(12,191,'Swans that signal with head bobs convince their flock to follow 61% of the time, versus 35% for non‑signaling birds.','signaling success rate','2026-11-14T15:07:46.052169+00:00');
 INSERT INTO "facts" VALUES(13,274,'The Colorado potato beetle is a major pest that can devastate potato crops.','major potato pest','2026-11-14T16:43:34.481689+00:00');
@@ -42469,6 +42470,7 @@ INSERT INTO "topics" VALUES(235,1197,104,'Why the Lost Saint Helena Earwig Held 
 INSERT INTO "topics" VALUES(236,939,105,'The European Medicinal Leech That Drinks Ten Times Its Weight','the european medicinal leech that drinks ten times its weight','reserved',0,0,'52385215918','2026-12-28T21:04:53.324327+00:00','2026-12-28T21:04:53.324327+00:00');
 INSERT INTO "topics" VALUES(237,8,106,'Why the Cheetah Has Super-Heavy Thigh Muscles','why the cheetah has super heavy thigh muscles','reserved',0,0,'52503525578','2026-12-29T10:50:12.974424+00:00','2026-12-29T10:50:12.974424+00:00');
 INSERT INTO "topics" VALUES(238,1507,107,'Why the Red Kangaroo Can Pause Pregnancy Until the Pouch Is Empty','why the red kangaroo can pause pregnancy until the pouch is empty','reserved',0,0,'52535540219','2026-12-29T13:56:29.905473+00:00','2026-12-29T13:56:29.905473+00:00');
+INSERT INTO "topics" VALUES(239,1248,108,'How the Oceanic Whitetip Shark Becomes a Shipwreck Threat','how the oceanic whitetip shark becomes a shipwreck threat','reserved',0,0,'52563972838','2026-12-29T16:29:27.985794+00:00','2026-12-29T16:29:27.985794+00:00');
 INSERT INTO "topics" VALUES(24,NULL,NULL,'Why crows can recognize human faces for years','why crows can recognize human faces for years','published',0,1,NULL,'2026-09-23T11:46:29.953361+00:00','2026-09-23T11:46:29.953361+00:00');
 INSERT INTO "topics" VALUES(25,NULL,NULL,'The jellyfish that is biologically immortal','the jellyfish that is biologically immortal','published',0,1,NULL,'2026-09-23T11:57:23.520652+00:00','2026-09-23T11:57:23.520652+00:00');
 INSERT INTO "topics" VALUES(26,NULL,NULL,'The snail that can sleep for three years','the snail that can sleep for three years','published',0,1,NULL,'2026-09-23T16:25:07.049120+00:00','2026-09-23T16:25:07.049120+00:00');
@@ -42552,7 +42554,7 @@ INSERT INTO "topics" VALUES(96,NULL,NULL,'Glowing Dragonfish: How Its Light Lure
 INSERT INTO "topics" VALUES(97,NULL,NULL,'Mossy Frog''s Toxic Skin: Nature''s Deadliest Defense','mossy frog s toxic skin nature s deadliest defense','published',0,1,NULL,'2026-10-18T09:51:26.748306+00:00','2026-10-18T09:51:26.748306+00:00');
 INSERT INTO "topics" VALUES(98,NULL,NULL,'How Gharial''s Needle‑Sharp Snout Slices Fish Instantly','how gharial s needle sharp snout slices fish instantly','published',0,1,NULL,'2026-10-18T14:07:52.138398+00:00','2026-10-18T14:07:52.138398+00:00');
 INSERT INTO "topics" VALUES(99,NULL,NULL,'Cheetah''s Secret Sprint Boost: How It Hits 70 MPH','cheetah s secret sprint boost how it hits 70 mph','published',0,1,NULL,'2026-10-18T18:16:00.393218+00:00','2026-10-18T18:16:00.393218+00:00');
-INSERT INTO "sqlite_sequence" VALUES('facts',107);
+INSERT INTO "sqlite_sequence" VALUES('facts',108);
 INSERT INTO "sqlite_sequence" VALUES('groups',18);
 INSERT INTO "sqlite_sequence" VALUES('species',2040);
-INSERT INTO "sqlite_sequence" VALUES('topics',238);
+INSERT INTO "sqlite_sequence" VALUES('topics',239);
