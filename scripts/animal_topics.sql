@@ -23209,7 +23209,7 @@ Jack snipes can be secretive in their non-breeding areas and are difficult to ob
 They forage in soft mud, probing or picking up food by sight. They mainly eat insects and earthworms, also plant material.
 
 === Breeding ===
-The male performs an aerial display during courtship, during which it makes a distinctive sound like a galloping horse. It is silent in winter. They nest in a well-hidden location on the ground, laying 3–4 eggs.','["jack snipe", "small wader"]',NULL,'done',1,'active',NULL,0,NULL,'2026-11-12T01:53:55.435678+00:00','wikidata_living');
+The male performs an aerial display during courtship, during which it makes a distinctive sound like a galloping horse. It is silent in winter. They nest in a well-hidden location on the ground, laying 3–4 eggs.','["jack snipe", "small wader"]',NULL,'done',1,'active',NULL,1,'2026-12-30T17:55:52.498101+00:00','2026-11-12T01:53:55.435678+00:00','wikidata_living');
 INSERT INTO "species" VALUES(382,'Q26755','Phoenicurus ochruros','Black redstart','Black redstart',0,76,7123,3.85272391079120613e+00,1.0,'The black redstart (Phoenicurus ochruros) is a small passerine bird in the Old World flycatcher family. It is a widespread breeder in rocky habitats across Eurasia and North Africa, from the British Isles south to Morocco and east to central China. It is resident in the milder parts of its range, but northern and eastern birds migrate.
 
 == Description ==
@@ -42224,6 +42224,7 @@ INSERT INTO "facts" VALUES(110,121,'Tamed bullfinches can be taught to repeat sp
 INSERT INTO "facts" VALUES(111,1159,'When threatened, burrowing owls produce rattling and hissing sounds that mimic a rattlesnake.','rattlesnake mimicry','2026-12-30T13:08:21.588532+00:00');
 INSERT INTO "facts" VALUES(112,891,'Koolasuchus is the youngest known temnospondyl, surviving until about 120 million years ago.','youngest temnospondyl','2026-12-30T15:59:52.449428+00:00');
 INSERT INTO "facts" VALUES(113,284,'The ruff can swim like a phalarope on saline lakes in East Africa, picking food from the water surface.','swims like phalarope','2026-12-30T17:24:53.311235+00:00');
+INSERT INTO "facts" VALUES(114,381,'The male jack snipe performs an aerial courtship display that sounds like a galloping horse.','courtship gallop sound','2026-12-30T17:55:52.498101+00:00');
 INSERT INTO "facts" VALUES(12,191,'Swans that signal with head bobs convince their flock to follow 61% of the time, versus 35% for non‑signaling birds.','signaling success rate','2026-11-14T15:07:46.052169+00:00');
 INSERT INTO "facts" VALUES(13,274,'The Colorado potato beetle is a major pest that can devastate potato crops.','major potato pest','2026-11-14T16:43:34.481689+00:00');
 INSERT INTO "facts" VALUES(14,286,'Anaeroplasma bacteria in the Iberian lynx''s gut help digest rabbit prey and may break down plant material from the rabbits'' stomachs.','gut bacteria digestion aid','2026-11-15T07:07:56.570359+00:00');
@@ -42482,6 +42483,7 @@ INSERT INTO "topics" VALUES(241,121,110,'Why the Eurasian Bullfinch Can Learn Hu
 INSERT INTO "topics" VALUES(242,1159,111,'How the Burrowing Owl Mimics Rattlesnakes To Escape Predators','how the burrowing owl mimics rattlesnakes to escape predators','reserved',0,0,'52756380587','2026-12-30T13:08:21.588532+00:00','2026-12-30T13:08:21.588532+00:00');
 INSERT INTO "topics" VALUES(243,891,112,'Why the Fossil Koolasuchus Holds the Record as the Youngest Temnospondyl','why the fossil koolasuchus holds the record as the youngest temnospondyl','reserved',0,0,'52786418282','2026-12-30T15:59:52.449428+00:00','2026-12-30T15:59:52.449428+00:00');
 INSERT INTO "topics" VALUES(244,284,113,'How the Ruff Swims Like a Phalarope on African Lakes','how the ruff swims like a phalarope on african lakes','reserved',0,0,'52801897128','2026-12-30T17:24:53.311235+00:00','2026-12-30T17:24:53.311235+00:00');
+INSERT INTO "topics" VALUES(245,381,114,'How the Jack Snipe''s Courtship Sounds Like Galloping','how the jack snipe s courtship sounds like galloping','reserved',0,0,'52807340044','2026-12-30T17:55:52.498101+00:00','2026-12-30T17:55:52.498101+00:00');
 INSERT INTO "topics" VALUES(25,NULL,NULL,'The jellyfish that is biologically immortal','the jellyfish that is biologically immortal','published',0,1,NULL,'2026-09-23T11:57:23.520652+00:00','2026-09-23T11:57:23.520652+00:00');
 INSERT INTO "topics" VALUES(26,NULL,NULL,'The snail that can sleep for three years','the snail that can sleep for three years','published',0,1,NULL,'2026-09-23T16:25:07.049120+00:00','2026-09-23T16:25:07.049120+00:00');
 INSERT INTO "topics" VALUES(27,NULL,NULL,'The chimp that beats humans at memory games','the chimp that beats humans at memory games','published',0,1,NULL,'2026-09-23T21:17:09.006650+00:00','2026-09-23T21:17:09.006650+00:00');
@@ -42564,7 +42566,7 @@ INSERT INTO "topics" VALUES(96,NULL,NULL,'Glowing Dragonfish: How Its Light Lure
 INSERT INTO "topics" VALUES(97,NULL,NULL,'Mossy Frog''s Toxic Skin: Nature''s Deadliest Defense','mossy frog s toxic skin nature s deadliest defense','published',0,1,NULL,'2026-10-18T09:51:26.748306+00:00','2026-10-18T09:51:26.748306+00:00');
 INSERT INTO "topics" VALUES(98,NULL,NULL,'How Gharial''s Needle‑Sharp Snout Slices Fish Instantly','how gharial s needle sharp snout slices fish instantly','published',0,1,NULL,'2026-10-18T14:07:52.138398+00:00','2026-10-18T14:07:52.138398+00:00');
 INSERT INTO "topics" VALUES(99,NULL,NULL,'Cheetah''s Secret Sprint Boost: How It Hits 70 MPH','cheetah s secret sprint boost how it hits 70 mph','published',0,1,NULL,'2026-10-18T18:16:00.393218+00:00','2026-10-18T18:16:00.393218+00:00');
-INSERT INTO "sqlite_sequence" VALUES('facts',113);
+INSERT INTO "sqlite_sequence" VALUES('facts',114);
 INSERT INTO "sqlite_sequence" VALUES('groups',18);
 INSERT INTO "sqlite_sequence" VALUES('species',2040);
-INSERT INTO "sqlite_sequence" VALUES('topics',244);
+INSERT INTO "sqlite_sequence" VALUES('topics',245);
