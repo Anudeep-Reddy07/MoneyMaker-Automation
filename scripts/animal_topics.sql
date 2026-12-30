@@ -14,7 +14,7 @@ INSERT INTO "meta" VALUES('legacy_migrated','1');
 INSERT INTO "meta" VALUES('living_min_sitelinks','20');
 INSERT INTO "meta" VALUES('living_offset','2621');
 INSERT INTO "meta" VALUES('name_fix_v1','1');
-INSERT INTO "meta" VALUES('publish_slots_taken','2026-12-30T05:00:00Z,2026-12-30T07:30:00Z,2026-12-30T10:00:00Z');
+INSERT INTO "meta" VALUES('publish_slots_taken','');
 INSERT INTO "meta" VALUES('text_refresh_v1','1');
 INSERT INTO "meta" VALUES('wishlist_unresolved','[]');
 INSERT INTO "groups" VALUES(1,'Mammal','class');
@@ -4077,7 +4077,7 @@ This species does not form large flocks outside the breeding season, and is usua
 It builds its nest in a bush, (preferably more than four metres tall and wide), mature stands of scrub, or tree, laying four to seven pale blue eggs which are mottled with red-brown. It is peculiar among the Passeriformes for having spermatozoa with a rounded head and a blunt acrosome.  This species produces two or three broods per season, from early May to mid-July. Nesting success increases progressively from April–May to June–July and August.
 
 == Food and feeding ==
-The food is mainly seeds and buds of fruit trees, which can make it a pest in orchards: in England, for centuries every parish paid a bounty for every bullfinch killed. Populations in the UK have declined since the 1970s due to loss of orchards and woodlands. Ash and hawthorn are favoured in autumn and early winter.  If wild bird cover is planted for it, kale, quinoa and millet are preferred, next to tall hedges or woodland. Adults will feed chicks with invertebrates.','["Eurasian bullfinch", "bullfinch", "finch"]',NULL,'done',1,'active',NULL,0,NULL,'2026-11-01T18:01:01.181669+00:00','wikidata_living');
+The food is mainly seeds and buds of fruit trees, which can make it a pest in orchards: in England, for centuries every parish paid a bounty for every bullfinch killed. Populations in the UK have declined since the 1970s due to loss of orchards and woodlands. Ash and hawthorn are favoured in autumn and early winter.  If wild bird cover is planted for it, kale, quinoa and millet are preferred, next to tall hedges or woodland. Adults will feed chicks with invertebrates.','["Eurasian bullfinch", "bullfinch", "finch"]',NULL,'done',1,'active',NULL,1,'2026-12-30T10:31:30.704510+00:00','2026-11-01T18:01:01.181669+00:00','wikidata_living');
 INSERT INTO "species" VALUES(1210,'Q41524','Acherontia atropos','African death head''s hawkmoth','Acherontia atropos',0,51,13534,4.13145826010652506e+00,1.0,'Acherontia atropos, the African death''s-head hawkmoth, is the most widely recognized of three species within the genus Acherontia (the other two being Acherontia lachesis and Acherontia styx). It is most commonly identified by the vaguely skull-shaped pattern adorning the thorax, the characteristic from which its common and scientific names are derived. The species was first given its scientific name by Carl Linnaeus in his 1758 10th edition of Systema Naturae.
 Death''s-head hawk moths are large, ranging from 3.5 to 5 inches (80–120 mm) as adults. The upper wings are dark, creating a stark contrast between them and the lower wings, which range from a bright yellow to a light cream, yellow being the more common.
 A. atropos appears in popular fiction and media, including The Silence of the Lambs (1991), Dracula (1958), and The Blood Beast Terror (1967). 
@@ -42220,6 +42220,7 @@ INSERT INTO "facts" VALUES(107,1507,'Red kangaroo females can delay the birth of
 INSERT INTO "facts" VALUES(108,1248,'Despite being slow‑moving, the oceanic whitetip shark is opportunistic and aggressively attacks shipwreck survivors.','slow but aggressive predator','2026-12-29T16:29:27.985794+00:00');
 INSERT INTO "facts" VALUES(109,1100,'Both male and female Savi''s warblers sing, often from the tops of reeds with an open beak and vibrating throat.','both sexes sing','2026-12-29T18:16:16.568483+00:00');
 INSERT INTO "facts" VALUES(11,208,'Secretarybirds hunt their prey on foot, stalking and striking while running rather than swooping from the air.','ground hunting behavior','2026-11-14T14:37:51.277643+00:00');
+INSERT INTO "facts" VALUES(110,121,'Tamed bullfinches can be taught to repeat specific melodies.','bullfinch melody learning','2026-12-30T10:31:30.704510+00:00');
 INSERT INTO "facts" VALUES(12,191,'Swans that signal with head bobs convince their flock to follow 61% of the time, versus 35% for non‑signaling birds.','signaling success rate','2026-11-14T15:07:46.052169+00:00');
 INSERT INTO "facts" VALUES(13,274,'The Colorado potato beetle is a major pest that can devastate potato crops.','major potato pest','2026-11-14T16:43:34.481689+00:00');
 INSERT INTO "facts" VALUES(14,286,'Anaeroplasma bacteria in the Iberian lynx''s gut help digest rabbit prey and may break down plant material from the rabbits'' stomachs.','gut bacteria digestion aid','2026-11-15T07:07:56.570359+00:00');
@@ -42474,6 +42475,7 @@ INSERT INTO "topics" VALUES(238,1507,107,'Why the Red Kangaroo Can Pause Pregnan
 INSERT INTO "topics" VALUES(239,1248,108,'How the Oceanic Whitetip Shark Becomes a Shipwreck Threat','how the oceanic whitetip shark becomes a shipwreck threat','reserved',0,0,'52563972838','2026-12-29T16:29:27.985794+00:00','2026-12-29T16:29:27.985794+00:00');
 INSERT INTO "topics" VALUES(24,NULL,NULL,'Why crows can recognize human faces for years','why crows can recognize human faces for years','published',0,1,NULL,'2026-09-23T11:46:29.953361+00:00','2026-09-23T11:46:29.953361+00:00');
 INSERT INTO "topics" VALUES(240,1100,109,'Why Both Male and Female Savi''s Warblers Sing From Reed Tops','why both male and female savi s warblers sing from reed tops','reserved',0,0,'52583527605','2026-12-29T18:16:16.568483+00:00','2026-12-29T18:16:16.568483+00:00');
+INSERT INTO "topics" VALUES(241,121,110,'Why the Eurasian Bullfinch Can Learn Human Melodies','why the eurasian bullfinch can learn human melodies','reserved',0,0,'52731332154','2026-12-30T10:31:30.704510+00:00','2026-12-30T10:31:30.704510+00:00');
 INSERT INTO "topics" VALUES(25,NULL,NULL,'The jellyfish that is biologically immortal','the jellyfish that is biologically immortal','published',0,1,NULL,'2026-09-23T11:57:23.520652+00:00','2026-09-23T11:57:23.520652+00:00');
 INSERT INTO "topics" VALUES(26,NULL,NULL,'The snail that can sleep for three years','the snail that can sleep for three years','published',0,1,NULL,'2026-09-23T16:25:07.049120+00:00','2026-09-23T16:25:07.049120+00:00');
 INSERT INTO "topics" VALUES(27,NULL,NULL,'The chimp that beats humans at memory games','the chimp that beats humans at memory games','published',0,1,NULL,'2026-09-23T21:17:09.006650+00:00','2026-09-23T21:17:09.006650+00:00');
@@ -42556,7 +42558,7 @@ INSERT INTO "topics" VALUES(96,NULL,NULL,'Glowing Dragonfish: How Its Light Lure
 INSERT INTO "topics" VALUES(97,NULL,NULL,'Mossy Frog''s Toxic Skin: Nature''s Deadliest Defense','mossy frog s toxic skin nature s deadliest defense','published',0,1,NULL,'2026-10-18T09:51:26.748306+00:00','2026-10-18T09:51:26.748306+00:00');
 INSERT INTO "topics" VALUES(98,NULL,NULL,'How Gharial''s Needle‑Sharp Snout Slices Fish Instantly','how gharial s needle sharp snout slices fish instantly','published',0,1,NULL,'2026-10-18T14:07:52.138398+00:00','2026-10-18T14:07:52.138398+00:00');
 INSERT INTO "topics" VALUES(99,NULL,NULL,'Cheetah''s Secret Sprint Boost: How It Hits 70 MPH','cheetah s secret sprint boost how it hits 70 mph','published',0,1,NULL,'2026-10-18T18:16:00.393218+00:00','2026-10-18T18:16:00.393218+00:00');
-INSERT INTO "sqlite_sequence" VALUES('facts',109);
+INSERT INTO "sqlite_sequence" VALUES('facts',110);
 INSERT INTO "sqlite_sequence" VALUES('groups',18);
 INSERT INTO "sqlite_sequence" VALUES('species',2040);
-INSERT INTO "sqlite_sequence" VALUES('topics',240);
+INSERT INTO "sqlite_sequence" VALUES('topics',241);
