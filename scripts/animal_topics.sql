@@ -33551,7 +33551,7 @@ Koolasuchus was a large, aquatic temnospondyl, measuring up to 3 metres (9.8 ft)
 
 === Anatomy ===
 Although more complete skull material has been mentioned in literature, no full-length descriptions of Koolasuchus'' skull have been published. However, several tentatively-assigned cranial fragments have been described, including: two pterygoids, a right prefrontal, and an ectopterygoid (a part of the pterygoid that links it to the outer part of the skull). The right prefrontal is incomplete, but bears a significant portion of the orbital margin. It was referred to Koolasuchus on the basis of its origin and its anatomy, which is similar to that of brachyopoids and plagiosaurs. As for the ectopterygoid, it does not bear characteristics of brachyopids and instead is more similar to those of chigutisaurids and Triassic temnospondyls.
-Four mandibular ramii are from Koolasuchus are known. The postglenoid area, PGA, (where the mandible articulates with the skull) contains extensions of the pre','["museum skeleton of prehistoric amphibian", "fossil temnospondyl", "amphibian skeleton"]',NULL,'done',1,'active',NULL,0,NULL,'2026-11-21T01:29:31.281224+00:00','wikidata_extinct');
+Four mandibular ramii are from Koolasuchus are known. The postglenoid area, PGA, (where the mandible articulates with the skull) contains extensions of the pre','["museum skeleton of prehistoric amphibian", "fossil temnospondyl", "amphibian skeleton"]',NULL,'done',1,'active',NULL,1,'2026-12-30T15:59:52.449428+00:00','2026-11-21T01:29:31.281224+00:00','wikidata_extinct');
 INSERT INTO "species" VALUES(892,'Q134701','Andesaurus','Andesaurus ("Andes lizard")','Andesaurus',1,23,2042,3.31026836663244772e+00,1.0,'Andesaurus ( AN-də-SOR-əs; "Andes lizard") is a genus of basal titanosaurian sauropod dinosaur which existed during the Albian stage of the Early Cretaceous in South America. Like most sauropods, it would have had a small head on the end of a long neck and an equally long tail.
 
 == Description ==
@@ -42222,6 +42222,7 @@ INSERT INTO "facts" VALUES(109,1100,'Both male and female Savi''s warblers sing,
 INSERT INTO "facts" VALUES(11,208,'Secretarybirds hunt their prey on foot, stalking and striking while running rather than swooping from the air.','ground hunting behavior','2026-11-14T14:37:51.277643+00:00');
 INSERT INTO "facts" VALUES(110,121,'Tamed bullfinches can be taught to repeat specific melodies.','bullfinch melody learning','2026-12-30T10:31:30.704510+00:00');
 INSERT INTO "facts" VALUES(111,1159,'When threatened, burrowing owls produce rattling and hissing sounds that mimic a rattlesnake.','rattlesnake mimicry','2026-12-30T13:08:21.588532+00:00');
+INSERT INTO "facts" VALUES(112,891,'Koolasuchus is the youngest known temnospondyl, surviving until about 120 million years ago.','youngest temnospondyl','2026-12-30T15:59:52.449428+00:00');
 INSERT INTO "facts" VALUES(12,191,'Swans that signal with head bobs convince their flock to follow 61% of the time, versus 35% for non‑signaling birds.','signaling success rate','2026-11-14T15:07:46.052169+00:00');
 INSERT INTO "facts" VALUES(13,274,'The Colorado potato beetle is a major pest that can devastate potato crops.','major potato pest','2026-11-14T16:43:34.481689+00:00');
 INSERT INTO "facts" VALUES(14,286,'Anaeroplasma bacteria in the Iberian lynx''s gut help digest rabbit prey and may break down plant material from the rabbits'' stomachs.','gut bacteria digestion aid','2026-11-15T07:07:56.570359+00:00');
@@ -42478,6 +42479,7 @@ INSERT INTO "topics" VALUES(24,NULL,NULL,'Why crows can recognize human faces fo
 INSERT INTO "topics" VALUES(240,1100,109,'Why Both Male and Female Savi''s Warblers Sing From Reed Tops','why both male and female savi s warblers sing from reed tops','reserved',0,0,'52583527605','2026-12-29T18:16:16.568483+00:00','2026-12-29T18:16:16.568483+00:00');
 INSERT INTO "topics" VALUES(241,121,110,'Why the Eurasian Bullfinch Can Learn Human Melodies','why the eurasian bullfinch can learn human melodies','reserved',0,0,'52731332154','2026-12-30T10:31:30.704510+00:00','2026-12-30T10:31:30.704510+00:00');
 INSERT INTO "topics" VALUES(242,1159,111,'How the Burrowing Owl Mimics Rattlesnakes To Escape Predators','how the burrowing owl mimics rattlesnakes to escape predators','reserved',0,0,'52756380587','2026-12-30T13:08:21.588532+00:00','2026-12-30T13:08:21.588532+00:00');
+INSERT INTO "topics" VALUES(243,891,112,'Why the Fossil Koolasuchus Holds the Record as the Youngest Temnospondyl','why the fossil koolasuchus holds the record as the youngest temnospondyl','reserved',0,0,'52786418282','2026-12-30T15:59:52.449428+00:00','2026-12-30T15:59:52.449428+00:00');
 INSERT INTO "topics" VALUES(25,NULL,NULL,'The jellyfish that is biologically immortal','the jellyfish that is biologically immortal','published',0,1,NULL,'2026-09-23T11:57:23.520652+00:00','2026-09-23T11:57:23.520652+00:00');
 INSERT INTO "topics" VALUES(26,NULL,NULL,'The snail that can sleep for three years','the snail that can sleep for three years','published',0,1,NULL,'2026-09-23T16:25:07.049120+00:00','2026-09-23T16:25:07.049120+00:00');
 INSERT INTO "topics" VALUES(27,NULL,NULL,'The chimp that beats humans at memory games','the chimp that beats humans at memory games','published',0,1,NULL,'2026-09-23T21:17:09.006650+00:00','2026-09-23T21:17:09.006650+00:00');
@@ -42560,7 +42562,7 @@ INSERT INTO "topics" VALUES(96,NULL,NULL,'Glowing Dragonfish: How Its Light Lure
 INSERT INTO "topics" VALUES(97,NULL,NULL,'Mossy Frog''s Toxic Skin: Nature''s Deadliest Defense','mossy frog s toxic skin nature s deadliest defense','published',0,1,NULL,'2026-10-18T09:51:26.748306+00:00','2026-10-18T09:51:26.748306+00:00');
 INSERT INTO "topics" VALUES(98,NULL,NULL,'How Gharial''s Needle‑Sharp Snout Slices Fish Instantly','how gharial s needle sharp snout slices fish instantly','published',0,1,NULL,'2026-10-18T14:07:52.138398+00:00','2026-10-18T14:07:52.138398+00:00');
 INSERT INTO "topics" VALUES(99,NULL,NULL,'Cheetah''s Secret Sprint Boost: How It Hits 70 MPH','cheetah s secret sprint boost how it hits 70 mph','published',0,1,NULL,'2026-10-18T18:16:00.393218+00:00','2026-10-18T18:16:00.393218+00:00');
-INSERT INTO "sqlite_sequence" VALUES('facts',111);
+INSERT INTO "sqlite_sequence" VALUES('facts',112);
 INSERT INTO "sqlite_sequence" VALUES('groups',18);
 INSERT INTO "sqlite_sequence" VALUES('species',2040);
-INSERT INTO "sqlite_sequence" VALUES('topics',242);
+INSERT INTO "sqlite_sequence" VALUES('topics',243);
