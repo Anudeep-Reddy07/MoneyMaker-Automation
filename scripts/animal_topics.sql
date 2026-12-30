@@ -4542,7 +4542,7 @@ The mealworm beetle is currently considered a pest when infesting and degrading 
 
 === Behavioral immunity ===
 When the mealworms feed on infected rodent feces, they may consume the eggs of the parasitic tapeworm Hymenolepis diminuta. Infected male beetles pay a higher reproductive cost than the female beetles. T. molitor displays behavioral immunity when exposed to H. diminuta, shown by how the infected males develop an avoidance behavior for feces that harbor the tapeworm, which decreases their probability of coming into contact with the tapeworm in the future. The female mealworm beetles develop a qualitative resistance through mate choice, as they are able to evaluate male immunocompetence through pheromone signaling, allowing them to choose the more immunologically fit males as mates. This also reduces the probability of the females being infected by their mates, and may cause them to pass on an enhanced level of immunocompetence to their offspring.
-Another way mealworms may display behavior','["yellow mealworm", "darkling beetle"]',NULL,'done',1,'active',NULL,0,NULL,'2026-11-27T02:49:55.112319+00:00','wikidata_living');
+Another way mealworms may display behavior','["yellow mealworm", "darkling beetle"]',NULL,'done',1,'active',NULL,1,'2026-12-30T19:51:46.231838+00:00','2026-11-27T02:49:55.112319+00:00','wikidata_living');
 INSERT INTO "species" VALUES(124,'Q25851','Oryctolagus cuniculus','European rabbit','European rabbit',0,100,98213,4.9921733990840762e+00,1.0,'The European rabbit (Oryctolagus cuniculus) or coney is a species of rabbit native to the Iberian Peninsula and southwestern France. It has been introduced to hundreds of locations around the world. Wild and domesticated European rabbits around the world can vary widely in size, shape, and colour. The average adult European rabbit is smaller than the European hare, though size and weight vary with habitat and diet.
 European rabbits prefer grassland habitats and are herbivorous, mainly feeding on grasses and leaves, though they may supplement their diet with berries, tree bark, and field crops such as maize. They are prey to a variety of predators, including birds of prey, weasels, cats, and canids. The European rabbit''s main defence against predators is to run and hide, using vegetation and its own burrows for cover. It is well known for digging networks of burrows, called warrens, where
 
@@ -42225,6 +42225,7 @@ INSERT INTO "facts" VALUES(111,1159,'When threatened, burrowing owls produce rat
 INSERT INTO "facts" VALUES(112,891,'Koolasuchus is the youngest known temnospondyl, surviving until about 120 million years ago.','youngest temnospondyl','2026-12-30T15:59:52.449428+00:00');
 INSERT INTO "facts" VALUES(113,284,'The ruff can swim like a phalarope on saline lakes in East Africa, picking food from the water surface.','swims like phalarope','2026-12-30T17:24:53.311235+00:00');
 INSERT INTO "facts" VALUES(114,381,'The male jack snipe performs an aerial courtship display that sounds like a galloping horse.','courtship gallop sound','2026-12-30T17:55:52.498101+00:00');
+INSERT INTO "facts" VALUES(115,1239,'Mealworms can degrade plastic waste and polystyrene, turning waste into biomass.','plastic degradation ability','2026-12-30T19:51:46.231838+00:00');
 INSERT INTO "facts" VALUES(12,191,'Swans that signal with head bobs convince their flock to follow 61% of the time, versus 35% for non‑signaling birds.','signaling success rate','2026-11-14T15:07:46.052169+00:00');
 INSERT INTO "facts" VALUES(13,274,'The Colorado potato beetle is a major pest that can devastate potato crops.','major potato pest','2026-11-14T16:43:34.481689+00:00');
 INSERT INTO "facts" VALUES(14,286,'Anaeroplasma bacteria in the Iberian lynx''s gut help digest rabbit prey and may break down plant material from the rabbits'' stomachs.','gut bacteria digestion aid','2026-11-15T07:07:56.570359+00:00');
@@ -42484,6 +42485,7 @@ INSERT INTO "topics" VALUES(242,1159,111,'How the Burrowing Owl Mimics Rattlesna
 INSERT INTO "topics" VALUES(243,891,112,'Why the Fossil Koolasuchus Holds the Record as the Youngest Temnospondyl','why the fossil koolasuchus holds the record as the youngest temnospondyl','reserved',0,0,'52786418282','2026-12-30T15:59:52.449428+00:00','2026-12-30T15:59:52.449428+00:00');
 INSERT INTO "topics" VALUES(244,284,113,'How the Ruff Swims Like a Phalarope on African Lakes','how the ruff swims like a phalarope on african lakes','reserved',0,0,'52801897128','2026-12-30T17:24:53.311235+00:00','2026-12-30T17:24:53.311235+00:00');
 INSERT INTO "topics" VALUES(245,381,114,'How the Jack Snipe''s Courtship Sounds Like Galloping','how the jack snipe s courtship sounds like galloping','reserved',0,0,'52807340044','2026-12-30T17:55:52.498101+00:00','2026-12-30T17:55:52.498101+00:00');
+INSERT INTO "topics" VALUES(246,1239,115,'How Mealworms Turn Plastic Waste Into Food','how mealworms turn plastic waste into food','reserved',0,0,'52827422246','2026-12-30T19:51:46.231838+00:00','2026-12-30T19:51:46.231838+00:00');
 INSERT INTO "topics" VALUES(25,NULL,NULL,'The jellyfish that is biologically immortal','the jellyfish that is biologically immortal','published',0,1,NULL,'2026-09-23T11:57:23.520652+00:00','2026-09-23T11:57:23.520652+00:00');
 INSERT INTO "topics" VALUES(26,NULL,NULL,'The snail that can sleep for three years','the snail that can sleep for three years','published',0,1,NULL,'2026-09-23T16:25:07.049120+00:00','2026-09-23T16:25:07.049120+00:00');
 INSERT INTO "topics" VALUES(27,NULL,NULL,'The chimp that beats humans at memory games','the chimp that beats humans at memory games','published',0,1,NULL,'2026-09-23T21:17:09.006650+00:00','2026-09-23T21:17:09.006650+00:00');
@@ -42566,7 +42568,7 @@ INSERT INTO "topics" VALUES(96,NULL,NULL,'Glowing Dragonfish: How Its Light Lure
 INSERT INTO "topics" VALUES(97,NULL,NULL,'Mossy Frog''s Toxic Skin: Nature''s Deadliest Defense','mossy frog s toxic skin nature s deadliest defense','published',0,1,NULL,'2026-10-18T09:51:26.748306+00:00','2026-10-18T09:51:26.748306+00:00');
 INSERT INTO "topics" VALUES(98,NULL,NULL,'How Gharial''s Needle‑Sharp Snout Slices Fish Instantly','how gharial s needle sharp snout slices fish instantly','published',0,1,NULL,'2026-10-18T14:07:52.138398+00:00','2026-10-18T14:07:52.138398+00:00');
 INSERT INTO "topics" VALUES(99,NULL,NULL,'Cheetah''s Secret Sprint Boost: How It Hits 70 MPH','cheetah s secret sprint boost how it hits 70 mph','published',0,1,NULL,'2026-10-18T18:16:00.393218+00:00','2026-10-18T18:16:00.393218+00:00');
-INSERT INTO "sqlite_sequence" VALUES('facts',114);
+INSERT INTO "sqlite_sequence" VALUES('facts',115);
 INSERT INTO "sqlite_sequence" VALUES('groups',18);
 INSERT INTO "sqlite_sequence" VALUES('species',2040);
-INSERT INTO "sqlite_sequence" VALUES('topics',245);
+INSERT INTO "sqlite_sequence" VALUES('topics',246);
