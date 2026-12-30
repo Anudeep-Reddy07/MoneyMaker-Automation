@@ -2,12 +2,10 @@ name: Animal Generator Claude
 
 on:
   schedule:
-    # Start about 2 hours before the publish slots 10:30, 13:00, 15:30 and
-    # 18:00 IST; GitHub cron uses UTC.
-    - cron: '7 3 * * *'
-    - cron: '37 5 * * *'
-    - cron: '7 8 * * *'
+    # Start about 2 hours before the publish slots 18:00 and 23:30 IST;
+    # GitHub cron uses UTC.
     - cron: '37 10 * * *'
+    - cron: '37 15 * * *'
   workflow_dispatch:
     inputs:
       publish_timing:
@@ -42,7 +40,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     env:
-      PUBLISH_SLOTS_IST: '10:30,13:00,15:30,18:00'
+      PUBLISH_SLOTS_IST: '18:00,23:30'
+      KOKORO_SUBTITLE_MODE: proportional
 
     permissions:
       contents: write  # Required to push topic_history.json back to the repo.
@@ -178,7 +177,7 @@ jobs:
             --video-language en-US \
             --voice-name "kokoro:am_michael" \
             --video-aspect 9:16 \
-            --paragraph-number 2 \
+            --paragraph-number 3 \
             --video-count 1 \
             --bgm-type random \
             --bgm-volume 0.15 \

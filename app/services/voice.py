@@ -2021,8 +2021,27 @@ def normalize_script_for_tts_and_subtitles(text: str) -> str:
     return re.sub(r"\s+", " ", "".join(chars)).strip()
 
 
+def _kokoro_subtitle_mode() -> str:
+    """Read KOKORO_SUBTITLE_MODE; unset or invalid values mean ``sentence``."""
+    mode = os.environ.get("KOKORO_SUBTITLE_MODE", "sentence")
+    if mode not in ("proportional", "sentence"):
+        print(
+            f"warning: invalid KOKORO_SUBTITLE_MODE {mode!r}; using sentence",
+            file=sys.stderr,
+        )
+        mode = "sentence"
+    print(f"kokoro subtitle mode: {mode}", file=sys.stderr)
+    return mode
+
+
 def create_kokoro_subtitle(sub_maker, text, audio_file, subtitle_file) -> bool:
-    """Use measured sentence boundaries; interpolate only within each sentence."""
+    """Build Kokoro subtitles using the timing mode in KOKORO_SUBTITLE_MODE.
+
+    ``sentence`` uses measured sentence boundaries and interpolates only within
+    each sentence; ``proportional`` spreads the script over the audio duration.
+    """
+    if _kokoro_subtitle_mode() == "proportional":
+        return create_subtitle_fallback(text, audio_file, subtitle_file)
     timings = getattr(sub_maker, "sentence_timings", None)
     if not timings:
         return create_subtitle_fallback(text, audio_file, subtitle_file)

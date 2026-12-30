@@ -64,3 +64,35 @@ def test_task_prefers_kokoro_timings(tmp_path):
          patch.object(voice, 'create_subtitle_fallback', side_effect=AssertionError('unexpected fallback')):
         path = task.generate_subtitle('sample', VideoParams(video_subject="fox", subtitle_enabled=True), 'A fox walks.', maker, 'unused.mp3')
     assert path and Path(path).exists()
+
+
+@pytest.mark.parametrize('value, expected, warns', [
+    ('proportional', 'proportional', False),
+    ('sentence', 'sentence', False),
+    (None, 'sentence', False),
+    ('bogus', 'sentence', True),
+])
+def test_kokoro_subtitle_mode(tmp_path, monkeypatch, capsys, value, expected, warns):
+    from types import SimpleNamespace
+    if value is None:
+        monkeypatch.delenv('KOKORO_SUBTITLE_MODE', raising=False)
+    else:
+        monkeypatch.setenv('KOKORO_SUBTITLE_MODE', value)
+    monkeypatch.setattr(voice, '_get_audio_duration_from_file', lambda _: 10.0)
+    maker = SimpleNamespace(sentence_timings=[('One two, three four.', 0, 4), ('Five six.', 4.15, 7)])
+    text = 'One two, three four. Five six.'
+    actual, reference = tmp_path / 'actual.srt', tmp_path / 'reference.srt'
+
+    assert voice.create_kokoro_subtitle(maker, text, 'unused.mp3', str(actual))
+    stderr = capsys.readouterr().err
+    assert f'kokoro subtitle mode: {expected}\n' in stderr
+    assert ('invalid KOKORO_SUBTITLE_MODE' in stderr) is warns
+
+    cues = file_to_subtitles(str(actual))
+    if expected == 'proportional':
+        assert voice.create_subtitle_fallback(text, 'unused.mp3', str(reference))
+        assert actual.read_text() == reference.read_text()
+        assert cues == [([0.0, 10.0], text)]
+    else:
+        assert cues[0][1] == 'One two,'
+        assert cues[-1] == ([4.15, 7.0], 'Five six.')
