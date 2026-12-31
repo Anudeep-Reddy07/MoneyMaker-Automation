@@ -14,7 +14,7 @@ INSERT INTO "meta" VALUES('legacy_migrated','1');
 INSERT INTO "meta" VALUES('living_min_sitelinks','20');
 INSERT INTO "meta" VALUES('living_offset','2621');
 INSERT INTO "meta" VALUES('name_fix_v1','1');
-INSERT INTO "meta" VALUES('publish_slots_taken','2026-12-31T05:00:00Z,2026-12-31T07:30:00Z,2026-12-31T12:30:00Z,2026-12-31T18:00:00Z');
+INSERT INTO "meta" VALUES('publish_slots_taken','');
 INSERT INTO "meta" VALUES('text_refresh_v1','1');
 INSERT INTO "meta" VALUES('wishlist_unresolved','[]');
 INSERT INTO "groups" VALUES(1,'Mammal','class');
@@ -26640,7 +26640,7 @@ Like many other mustelids, ferrets have scent glands near their anus, the secret
 As with skunks, ferrets can release their anal gland secretions when startled or scared, but the smell is much less potent and dissipates
 
 === Diet ===
-Ferrets are obligate carnivores. The natural diet of their wild ancestors consisted of whole small prey, including meat, organs, bones, skin, feathers and fur. Ferrets have short digestive systems and a quick metabolism, so they need to eat frequently. Prepared dry foods consisting almost entirely of meat (including high-grade cat food, although specialized ferret food is increasingly available and preferable) provide the most nutritional value. Some ferret owners feed pre-killed or live prey (such as mice and rabbits) to their ferrets to more closely mimic their natural diet. Ferret digestive tracts lack a cecum and the animal is largely unable to digest plant matter. Before much was known about ferret physiology, many breeders and pet stores recommended food like fruit in the ferret diet, but it is now known that such foods are inappropriate, and may in fact have negative consequences','["ferret", "European polecat", "mustelid"]',NULL,'done',1,'active',NULL,0,NULL,'2026-11-15T23:57:39.336656+00:00','wikidata_living');
+Ferrets are obligate carnivores. The natural diet of their wild ancestors consisted of whole small prey, including meat, organs, bones, skin, feathers and fur. Ferrets have short digestive systems and a quick metabolism, so they need to eat frequently. Prepared dry foods consisting almost entirely of meat (including high-grade cat food, although specialized ferret food is increasingly available and preferable) provide the most nutritional value. Some ferret owners feed pre-killed or live prey (such as mice and rabbits) to their ferrets to more closely mimic their natural diet. Ferret digestive tracts lack a cecum and the animal is largely unable to digest plant matter. Before much was known about ferret physiology, many breeders and pet stores recommended food like fruit in the ferret diet, but it is now known that such foods are inappropriate, and may in fact have negative consequences','["ferret", "European polecat", "mustelid"]',NULL,'done',1,'active',NULL,1,'2026-12-31T18:03:51.928178+00:00','2026-11-15T23:57:39.336656+00:00','wikidata_living');
 INSERT INTO "species" VALUES(546,'Q183255','Phacochoerus africanus','Common warthog','Common warthog',0,68,17420,4.24107308075298661e+00,1.0,'The common warthog (Phacochoerus africanus) is a wild member of the pig family (Suidae) found in grassland, savanna, and woodland in sub-Saharan Africa. In the past, it was commonly treated as a subspecies of P. aethiopicus, but today that scientific name is restricted to the desert warthog of northern Kenya, Somalia, and eastern Ethiopia.
 
 == Description ==
@@ -42226,6 +42226,7 @@ INSERT INTO "facts" VALUES(112,891,'Koolasuchus is the youngest known temnospond
 INSERT INTO "facts" VALUES(113,284,'The ruff can swim like a phalarope on saline lakes in East Africa, picking food from the water surface.','swims like phalarope','2026-12-30T17:24:53.311235+00:00');
 INSERT INTO "facts" VALUES(114,381,'The male jack snipe performs an aerial courtship display that sounds like a galloping horse.','courtship gallop sound','2026-12-30T17:55:52.498101+00:00');
 INSERT INTO "facts" VALUES(115,1239,'Mealworms can degrade plastic waste and polystyrene, turning waste into biomass.','plastic degradation ability','2026-12-30T19:51:46.231838+00:00');
+INSERT INTO "facts" VALUES(116,545,'Ferrets use anal‑gland secretions to recognize individuals and determine sex.','anal gland identification','2026-12-31T18:03:51.928178+00:00');
 INSERT INTO "facts" VALUES(12,191,'Swans that signal with head bobs convince their flock to follow 61% of the time, versus 35% for non‑signaling birds.','signaling success rate','2026-11-14T15:07:46.052169+00:00');
 INSERT INTO "facts" VALUES(13,274,'The Colorado potato beetle is a major pest that can devastate potato crops.','major potato pest','2026-11-14T16:43:34.481689+00:00');
 INSERT INTO "facts" VALUES(14,286,'Anaeroplasma bacteria in the Iberian lynx''s gut help digest rabbit prey and may break down plant material from the rabbits'' stomachs.','gut bacteria digestion aid','2026-11-15T07:07:56.570359+00:00');
@@ -42486,6 +42487,7 @@ INSERT INTO "topics" VALUES(243,891,112,'Why the Fossil Koolasuchus Holds the Re
 INSERT INTO "topics" VALUES(244,284,113,'How the Ruff Swims Like a Phalarope on African Lakes','how the ruff swims like a phalarope on african lakes','reserved',0,0,'52801897128','2026-12-30T17:24:53.311235+00:00','2026-12-30T17:24:53.311235+00:00');
 INSERT INTO "topics" VALUES(245,381,114,'How the Jack Snipe''s Courtship Sounds Like Galloping','how the jack snipe s courtship sounds like galloping','reserved',0,0,'52807340044','2026-12-30T17:55:52.498101+00:00','2026-12-30T17:55:52.498101+00:00');
 INSERT INTO "topics" VALUES(246,1239,115,'How Mealworms Turn Plastic Waste Into Food','how mealworms turn plastic waste into food','reserved',0,0,'52827422246','2026-12-30T19:51:46.231838+00:00','2026-12-30T19:51:46.231838+00:00');
+INSERT INTO "topics" VALUES(247,545,116,'How Ferrets Identify Each Other With Scent Glands','how ferrets identify each other with scent glands','reserved',0,0,'53013447148','2026-12-31T18:03:51.928178+00:00','2026-12-31T18:03:51.928178+00:00');
 INSERT INTO "topics" VALUES(25,NULL,NULL,'The jellyfish that is biologically immortal','the jellyfish that is biologically immortal','published',0,1,NULL,'2026-09-23T11:57:23.520652+00:00','2026-09-23T11:57:23.520652+00:00');
 INSERT INTO "topics" VALUES(26,NULL,NULL,'The snail that can sleep for three years','the snail that can sleep for three years','published',0,1,NULL,'2026-09-23T16:25:07.049120+00:00','2026-09-23T16:25:07.049120+00:00');
 INSERT INTO "topics" VALUES(27,NULL,NULL,'The chimp that beats humans at memory games','the chimp that beats humans at memory games','published',0,1,NULL,'2026-09-23T21:17:09.006650+00:00','2026-09-23T21:17:09.006650+00:00');
@@ -42568,7 +42570,7 @@ INSERT INTO "topics" VALUES(96,NULL,NULL,'Glowing Dragonfish: How Its Light Lure
 INSERT INTO "topics" VALUES(97,NULL,NULL,'Mossy Frog''s Toxic Skin: Nature''s Deadliest Defense','mossy frog s toxic skin nature s deadliest defense','published',0,1,NULL,'2026-10-18T09:51:26.748306+00:00','2026-10-18T09:51:26.748306+00:00');
 INSERT INTO "topics" VALUES(98,NULL,NULL,'How Gharial''s Needle‑Sharp Snout Slices Fish Instantly','how gharial s needle sharp snout slices fish instantly','published',0,1,NULL,'2026-10-18T14:07:52.138398+00:00','2026-10-18T14:07:52.138398+00:00');
 INSERT INTO "topics" VALUES(99,NULL,NULL,'Cheetah''s Secret Sprint Boost: How It Hits 70 MPH','cheetah s secret sprint boost how it hits 70 mph','published',0,1,NULL,'2026-10-18T18:16:00.393218+00:00','2026-10-18T18:16:00.393218+00:00');
-INSERT INTO "sqlite_sequence" VALUES('facts',115);
+INSERT INTO "sqlite_sequence" VALUES('facts',116);
 INSERT INTO "sqlite_sequence" VALUES('groups',18);
 INSERT INTO "sqlite_sequence" VALUES('species',2040);
-INSERT INTO "sqlite_sequence" VALUES('topics',246);
+INSERT INTO "sqlite_sequence" VALUES('topics',247);
