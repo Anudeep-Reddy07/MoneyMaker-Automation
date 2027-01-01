@@ -21,20 +21,36 @@ Optional environment variables:
                              behaviour) when unset — matches the same variable
                              already set by pick_topic.py / animal-video.yml.
     YOUTUBE_PUBLISH_AT      RFC 3339 UTC time for a scheduled private upload.
+    THUMBNAIL_ENABLED       "1" sets a custom thumbnail after the upload.
+    THUMBNAIL_PATH          The image (default: thumbnail.jpg next to the video).
 """
 
 from __future__ import annotations
 
 import argparse
+import io
 import json
 import os
 import sys
 import time
+from pathlib import Path
 
 import requests
 
 YOUTUBE_TOKEN_URL = "https://oauth2.googleapis.com/token"
 YOUTUBE_UPLOAD_URL = "https://www.googleapis.com/upload/youtube/v3/videos"
+
+YOUTUBE_VIDEOS_URL = "https://www.googleapis.com/youtube/v3/videos"
+YOUTUBE_THUMBNAIL_URL = "https://www.googleapis.com/upload/youtube/v3/thumbnails/set"
+
+THUMBNAIL_MAX_BYTES = 2_000_000
+THUMBNAIL_ATTEMPTS = 3
+THUMBNAIL_RETRY_WAITS = (60, 180)
+THUMBNAIL_FIRST_DELAY = 90  # Seconds after the upload when processing cannot be polled.
+THUMBNAIL_CONFIRM_DELAY = 240
+THUMBNAIL_POLL_INTERVAL = 20
+THUMBNAIL_POLL_LIMIT = 480
+THUMBNAIL_BUDGET = 690  # Total seconds of waiting, kept under 12 minutes.
 
 # Retry configuration for transient upload failures.
 MAX_RETRIES = 3
@@ -210,6 +226,201 @@ def upload_video(
         file=sys.stderr,
     )
     return result
+
+
+# ── Custom thumbnail ─────────────────────────────────────────────────────────
+
+
+class YouTubeAPIError(Exception):
+    """An error answer from the YouTube API."""
+
+    def __init__(self, status: int, reason: str, message: str) -> None:
+        super().__init__(f"HTTP {status} {reason}: {message}")
+        self.status, self.reason, self.message = status, reason, message
+
+    @classmethod
+    def from_response(cls, response: requests.Response) -> YouTubeAPIError:
+        reason, message = "unknown", ""
+        try:
+            error = response.json()["error"]
+            message = str(error.get("message", ""))
+            reason = str((error.get("errors") or [{}])[0].get("reason") or error.get("status") or reason)
+        except (ValueError, KeyError, TypeError, AttributeError, IndexError):
+            message = (response.text or "")[:300]
+        return cls(response.status_code, reason, " ".join(message.split()))
+
+
+class YouTubeClient:
+    """The two YouTube calls a thumbnail needs."""
+
+    def __init__(self, access_token: str) -> None:
+        self._headers = {"Authorization": f"Bearer {access_token}"}
+
+    def video_status(self, video_id: str) -> dict:
+        response = requests.get(
+            YOUTUBE_VIDEOS_URL,
+            params={"part": "status,processingDetails", "id": video_id},
+            headers=self._headers,
+            timeout=30,
+        )
+        if response.status_code != 200:
+            raise YouTubeAPIError.from_response(response)
+        items = response.json().get("items") or [{}]
+        return items[0]
+
+    def set_thumbnail(self, video_id: str, image: bytes) -> int:
+        response = requests.post(
+            YOUTUBE_THUMBNAIL_URL,
+            params={"videoId": video_id, "uploadType": "media"},
+            headers={**self._headers, "Content-Type": "image/jpeg"},
+            data=image,
+            timeout=60,
+        )
+        if response.status_code != 200:
+            raise YouTubeAPIError.from_response(response)
+        return response.status_code
+
+
+class _Waiter:
+    """Sleeps, but never longer in total than the budget."""
+
+    def __init__(self, budget: float) -> None:
+        self._budget, self._slept, self._started = budget, 0.0, time.monotonic()
+
+    def wait(self, seconds: float) -> bool:
+        """Sleep and return True, or return False when the budget is used up."""
+        used = max(self._slept, time.monotonic() - self._started)
+        seconds = min(seconds, self._budget - used)
+        if seconds <= 0:
+            return False
+        time.sleep(seconds)
+        self._slept += seconds
+        return True
+
+
+def _thumbnail_log(message: str) -> None:
+    print(f"thumbnail: {message}", file=sys.stderr, flush=True)
+
+
+def _thumbnail_bytes(path: Path) -> bytes:
+    """Return the image as a JPEG under 2 MB, re-encoding it only when needed."""
+    from PIL import Image
+
+    data = path.read_bytes()
+    with Image.open(io.BytesIO(data)) as image:
+        image.load()
+        size, is_jpeg, picture = image.size, image.format == "JPEG", image.convert("RGB")
+    quality = 90
+    while not is_jpeg or len(data) >= THUMBNAIL_MAX_BYTES:
+        if quality < 30:
+            raise ValueError("image cannot be made smaller than 2 MB")
+        buffer = io.BytesIO()
+        picture.save(buffer, "JPEG", quality=quality, optimize=True)
+        data, is_jpeg, quality = buffer.getvalue(), True, quality - 15
+    _thumbnail_log(f"image {path.name}, {size[0]}x{size[1]}, {len(data) / 1024:.0f} KB")
+    return data
+
+
+def _wait_until_processed(youtube: YouTubeClient, video_id: str, waiter: _Waiter) -> bool | None:
+    """True once processed, False if that stays unknown, None if it cannot be read."""
+    for _ in range(THUMBNAIL_POLL_LIMIT // THUMBNAIL_POLL_INTERVAL + 1):
+        try:
+            video = youtube.video_status(video_id)
+        except YouTubeAPIError as error:
+            if error.status == 403 and "insufficient" in f"{error.reason} {error.message}".lower():
+                _thumbnail_log("cannot read processing status (token scope), using fixed delays")
+                return None
+            if error.status < 500 and error.status != 429:
+                _thumbnail_log(f"cannot read processing status ({error}), using fixed delays")
+                return None
+            _thumbnail_log(f"processing status not available yet ({error})")
+        except requests.RequestException as error:
+            _thumbnail_log(f"processing status not available yet ({type(error).__name__})")
+        else:
+            processing = (video.get("processingDetails") or {}).get("processingStatus", "unknown")
+            uploaded = (video.get("status") or {}).get("uploadStatus", "unknown")
+            _thumbnail_log(f"processingStatus={processing} uploadStatus={uploaded}")
+            if processing == "succeeded" or uploaded == "processed":
+                return True
+            if processing in ("failed", "terminated") or uploaded in ("failed", "rejected", "deleted"):
+                return False
+        if not waiter.wait(THUMBNAIL_POLL_INTERVAL):
+            break
+    _thumbnail_log("processing not confirmed in time, trying anyway")
+    return False
+
+
+def _is_retryable(error: YouTubeAPIError) -> bool:
+    if error.status >= 500 or error.status == 429:
+        return True
+    if error.status == 404:
+        return error.reason == "videoNotFound"
+    text = f"{error.reason} {error.message}".lower()
+    still_processing = "processing" in text or "not been processed" in text or "not processed" in text
+    return error.status in (400, 403) and error.reason != "invalidImage" and still_processing
+
+
+def _set_thumbnail(youtube: YouTubeClient, video_id: str, path: Path, uploaded_at: float) -> bool:
+    image = _thumbnail_bytes(path)
+    waiter = _Waiter(THUMBNAIL_BUDGET)
+    processed = _wait_until_processed(youtube, video_id, waiter)
+    if processed is None:
+        waiter.wait(THUMBNAIL_FIRST_DELAY - (time.monotonic() - uploaded_at))
+
+    for attempt in range(1, THUMBNAIL_ATTEMPTS + 1):
+        _thumbnail_log(f"attempt {attempt}/{THUMBNAIL_ATTEMPTS} for video {video_id}")
+        try:
+            status = youtube.set_thumbnail(video_id, image)
+            _thumbnail_log(f"HTTP {status}")
+            break
+        except YouTubeAPIError as error:
+            _thumbnail_log(f"HTTP {error.status} reason={error.reason} message={error.message}")
+            failure = f"HTTP {error.status} {error.reason}"
+            if not _is_retryable(error):
+                _thumbnail_log(f"FAILED ({failure}, not retryable)")
+                return False
+            if attempt == THUMBNAIL_ATTEMPTS or not waiter.wait(THUMBNAIL_RETRY_WAITS[attempt - 1]):
+                _thumbnail_log(f"FAILED ({failure})")
+                return False
+
+    # A thumbnail set before processing ends may silently not be applied: set it again.
+    if not processed and waiter.wait(THUMBNAIL_CONFIRM_DELAY):
+        try:
+            _thumbnail_log(f"setting it once more: HTTP {youtube.set_thumbnail(video_id, image)}")
+        except Exception as error:  # The first call already succeeded.
+            detail = error if isinstance(error, YouTubeAPIError) else type(error).__name__
+            _thumbnail_log(f"WARNING: second call failed ({detail}), the first one was accepted")
+    _thumbnail_log("set OK")
+    return True
+
+
+def set_thumbnail(
+    youtube: YouTubeClient, video_id: str, path: str | Path, uploaded_at: float | None = None
+) -> bool:
+    """Set a custom thumbnail. Logs every step, never raises, returns True on success."""
+    try:
+        started = time.monotonic() if uploaded_at is None else uploaded_at
+        return _set_thumbnail(youtube, video_id, Path(path), started)
+    except Exception as error:
+        # Only our own messages are shown: others could contain request details.
+        detail = f": {error}" if isinstance(error, (ValueError, OSError, YouTubeAPIError)) and not isinstance(
+            error, requests.RequestException) else ""
+        _thumbnail_log(f"FAILED ({type(error).__name__}{detail})")
+        return False
+
+
+def add_thumbnail(access_token: str, video_id: str | None, video_file: str, uploaded_at: float) -> bool:
+    """Set the thumbnail of a finished upload when it is enabled and available."""
+    if os.environ.get("THUMBNAIL_ENABLED", "").strip() != "1":
+        return False
+    path = Path(os.environ.get("THUMBNAIL_PATH", "").strip() or Path(video_file).with_name("thumbnail.jpg"))
+    if not path.is_file():
+        _thumbnail_log(f"WARNING: no image at {path}, YouTube will choose the thumbnail")
+        return False
+    if not video_id:
+        _thumbnail_log("FAILED (the upload returned no video id)")
+        return False
+    return set_thumbnail(YouTubeClient(access_token), video_id, path, uploaded_at)
 
 
 def _format_general_metadata(clean_topic: str) -> tuple[str, list[str]]:
@@ -392,8 +603,12 @@ def main() -> None:
         privacy_status=args.privacy,
     )
 
+    uploaded_at = time.monotonic()
+
     # JSON result to stdout for the workflow to capture if needed.
-    print(json.dumps(result, indent=2))
+    print(json.dumps(result, indent=2), flush=True)
+
+    add_thumbnail(access_token, result.get("id"), args.video_file, uploaded_at)
 
 
 if __name__ == "__main__":

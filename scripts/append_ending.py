@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""Append one random pre-made ending clip to finished videos, in place.
+"""Append one pre-made ending clip to finished videos, in place.
+
+The clip rotates with the publish slot; without a slot it is picked at random.
 
 Usage:
     APPEND_ENDING=1 python scripts/append_ending.py storage/tasks/<id>/final-1.mp4
@@ -7,7 +9,8 @@ Usage:
 Environment:
     APPEND_ENDING   "1" enables the script; anything else does nothing.
     ENDING_DIR      Folder with the ending .mp4 files (default resource/endings).
-    ENDING_SEED     Optional seed that makes the choice repeatable.
+    ENDING_SEED     Optional seed that makes the random choice repeatable.
+    YOUTUBE_PUBLISH_AT, PUBLISH_SLOTS_IST   Identify the publish slot.
 
 The original file is replaced only after the new one passes validation. On any
 problem it is left untouched and the exit code is still 0, so a missing or broken
@@ -26,6 +29,8 @@ import sys
 import tempfile
 from fractions import Fraction
 from pathlib import Path
+
+import rotation
 
 MAX_TOTAL_SECONDS = 175.0  # YouTube Shorts allow 180 s.
 DURATION_TOLERANCE = 0.3
@@ -110,7 +115,10 @@ def pick_ending(rng: random.Random) -> Path:
     clips = sorted(p for p in folder.glob("*.mp4") if p.is_file() and not p.name.startswith("."))
     if not clips:
         raise EndingError(f"no ending clips found in {folder}")
-    return rng.choice(clips)
+    slot = rotation.current_slot_number()
+    if slot is None:
+        return rng.choice(clips)
+    return clips[rotation.pick_index(len(clips), slot, "ending")]
 
 
 def measured_loudnorm(ffmpeg: str, clip: Path) -> str:

@@ -10,6 +10,7 @@ from pathlib import Path
 import pytest
 
 SCRIPT = Path(__file__).resolve().parents[1] / "scripts" / "append_ending.py"
+sys.path.insert(0, str(SCRIPT.parent))  # As when the script is run directly.
 spec = importlib.util.spec_from_file_location("append_ending", SCRIPT)
 append_ending = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(append_ending)
@@ -48,6 +49,7 @@ def info(path):
 def run_script(*videos, folder, enabled="1", seed=None):
     env = {**os.environ, "APPEND_ENDING": enabled, "ENDING_DIR": str(folder)}
     env.pop("ENDING_SEED", None)
+    env.pop("YOUTUBE_PUBLISH_AT", None)
     if seed is not None:
         env["ENDING_SEED"] = seed
     result = subprocess.run(
@@ -138,6 +140,7 @@ def test_seed_is_repeatable_and_all_clips_can_be_picked(tmp_path, monkeypatch):
         (tmp_path / f"end{index}.mp4").touch()
     (tmp_path / "._end1.mp4").touch()
     monkeypatch.setenv("ENDING_DIR", str(tmp_path))
+    monkeypatch.delenv("YOUTUBE_PUBLISH_AT", raising=False)
     rng = random.Random()
     picked = {append_ending.pick_ending(rng).name for _ in range(500)}
     assert picked == {f"end{i}.mp4" for i in range(1, 6)}
@@ -146,3 +149,20 @@ def test_seed_is_repeatable_and_all_clips_can_be_picked(tmp_path, monkeypatch):
     video = make_clip(tmp_path / "video" / "final-1.mp4")
     choices = {assert_untouched(video, folder=tmp_path, seed="7").splitlines()[0] for _ in range(3)}
     assert len(choices) == 1 and choices.pop().startswith("ending: end")
+
+
+def test_endings_rotate_with_the_publish_slot(tmp_path, monkeypatch):
+    for index in range(1, 6):
+        (tmp_path / f"end{index}.mp4").touch()
+    monkeypatch.setenv("ENDING_DIR", str(tmp_path))
+    monkeypatch.setenv("PUBLISH_SLOTS_IST", "18:00,23:30")
+    picked = []
+    for day in range(1, 11):
+        for clock in ("12:30", "18:00"):
+            publish_at = f"2027-01-{day:02}T{clock}:00Z"
+            monkeypatch.setenv("YOUTUBE_PUBLISH_AT", publish_at)
+            slot = append_ending.rotation.slot_number_from_publish_at(publish_at, "18:00,23:30")
+            name = append_ending.pick_ending(random.Random()).name
+            assert name == f"end{append_ending.rotation.pick_index(5, slot, 'ending') + 1}.mp4"
+            picked.append(name)
+    assert all(a != b for a, b in zip(picked, picked[1:])) and len(set(picked)) == 5

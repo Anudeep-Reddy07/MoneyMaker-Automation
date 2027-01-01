@@ -38,11 +38,12 @@ concurrency:
 jobs:
   generate-and-upload:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 60
     env:
       PUBLISH_SLOTS_IST: '18:00,23:30'
       KOKORO_SUBTITLE_MODE: proportional
       APPEND_ENDING: "1"
+      THUMBNAIL_ENABLED: "1"
 
     permissions:
       contents: write  # Required to push topic_history.json back to the repo.
@@ -216,14 +217,6 @@ jobs:
           echo "| Video | \`$VIDEO_FILE\` |" >> "$GITHUB_STEP_SUMMARY"
           echo "| Size | ${FILE_SIZE_MB} MB |" >> "$GITHUB_STEP_SUMMARY"
 
-      # Adds a random clip from resource/endings/ to the finished video in place.
-      # Any problem keeps the original video, so this can never block the upload.
-      - name: Append ending clip
-        if: steps.time_check.outputs.skip_run != 'true' && steps.generate.outputs.video_file != ''
-        continue-on-error: true
-        timeout-minutes: 12
-        run: python scripts/append_ending.py "${{ steps.generate.outputs.video_file }}"
-
       - name: Mark generated
         if: steps.time_check.outputs.skip_run != 'true' && steps.generate.outputs.video_file != '' && hashFiles(format('{0}/animal_topic_id.txt', runner.temp)) != ''
         run: PYTHONPATH=scripts uv run python -m animal_topics.cli mark-generated --topic-id "$(cat $RUNNER_TEMP/animal_topic_id.txt)" --task-id "${{ steps.generate.outputs.task_id }}" --video-file "${{ steps.generate.outputs.video_file }}"
@@ -241,6 +234,41 @@ jobs:
           fi
           echo "YOUTUBE_PUBLISH_AT=$PUBLISH_AT" >> "$GITHUB_ENV"
           echo "scheduled publish at $PUBLISH_AT"
+
+      # The next steps run after the publish time is known, because the thumbnail look
+      # and the ending rotate with the publish slot.
+      # Thumbnail first, so that no frame of the ending clip can be used. The upload
+      # step finds the image next to the video.
+      - name: Make thumbnail
+        if: steps.time_check.outputs.skip_run != 'true' && steps.generate.outputs.video_file != ''
+        continue-on-error: true
+        timeout-minutes: 5
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          TITLE: ${{ steps.topic.outputs.topic }}
+          VIDEO_FILE: ${{ steps.generate.outputs.video_file }}
+        run: |
+          TASK_DIR="$(dirname "$VIDEO_FILE")"
+          uv run python scripts/make_thumbnail.py --video "$VIDEO_FILE" --title "$TITLE" \
+            --task-dir "$TASK_DIR" --out "$TASK_DIR/thumbnail.jpg"
+
+      - name: Save thumbnail for review
+        if: always() && steps.generate.outputs.video_file != ''
+        continue-on-error: true
+        uses: actions/upload-artifact@v4
+        with:
+          name: thumbnail
+          path: storage/tasks/${{ steps.generate.outputs.task_id }}/thumbnail.jpg
+          if-no-files-found: ignore
+          retention-days: 3
+
+      # Adds a clip from resource/endings/ to the finished video in place.
+      # Any problem keeps the original video, so this can never block the upload.
+      - name: Append ending clip
+        if: steps.time_check.outputs.skip_run != 'true' && steps.generate.outputs.video_file != ''
+        continue-on-error: true
+        timeout-minutes: 12
+        run: python scripts/append_ending.py "${{ steps.generate.outputs.video_file }}"
 
       # ── Upload to YouTube ─────────────────────────────────────────────
       - name: Upload to YouTube
