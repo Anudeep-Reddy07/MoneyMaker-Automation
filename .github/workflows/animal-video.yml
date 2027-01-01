@@ -44,6 +44,7 @@ jobs:
       KOKORO_SUBTITLE_MODE: proportional
       APPEND_ENDING: "1"
       THUMBNAIL_ENABLED: "1"
+      KOKORO_VOICE_ROTATION: "1"
 
     permissions:
       contents: write  # Required to push topic_history.json back to the repo.
@@ -158,6 +159,18 @@ jobs:
             fi
           fi
 
+      # Chooses the narration voice by publish slot. The slot itself is only set after
+      # the video is made, so scheduled runs predict it here without reserving it.
+      - name: Pick voice
+        id: voice
+        if: steps.time_check.outputs.skip_run != 'true' && env.KOKORO_VOICE_ROTATION == '1'
+        continue-on-error: true
+        env:
+          NEXT_SLOT: ${{ (github.event_name == 'schedule' || inputs.publish_timing == 'scheduled') && '--next-slot' || '' }}
+        run: |
+          VOICE_NAME=$(python scripts/pick_voice.py $NEXT_SLOT)
+          echo "voice_name=$VOICE_NAME" >> "$GITHUB_OUTPUT"
+
       # ── Generate the video ────────────────────────────────────────────
       - name: Generate video
         id: generate
@@ -177,7 +190,7 @@ jobs:
             --task-id "$TASK_ID" \
             --video-subject "${{ steps.topic.outputs.topic }}" \
             --video-language en-US \
-            --voice-name "kokoro:am_michael" \
+            --voice-name "${{ steps.voice.outputs.voice_name || 'kokoro:am_michael' }}" \
             --video-aspect 9:16 \
             --paragraph-number 3 \
             --video-count 1 \

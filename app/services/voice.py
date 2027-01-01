@@ -84,6 +84,24 @@ KOKORO_VOICES_URL = (
 )
 KOKORO_MODEL_MIN_BYTES = 90_000_000
 KOKORO_VOICES_MIN_BYTES = 27_000_000
+# Brings every voice of the rotation to the same loudness (the median, -21.7 LUFS).
+# Measured with ffmpeg loudnorm on the same narration for every voice.
+VOICE_GAIN_DB = {
+    "af_heart": 1.0,
+    "af_bella": 0.5,
+    "af_sarah": -1.0,
+    "af_kore": -3.0,
+    "af_river": 0.0,
+    "af_sky": 2.0,
+    "af_jessica": 0.5,
+    "am_michael": 2.5,
+    "am_fenrir": -2.5,
+    "am_puck": -3.0,
+    "am_eric": 0.0,
+    "am_liam": 0.0,
+    "bm_george": 0.0,
+    "bm_fable": 1.0,
+}
 # `none` 是 PR #981 里曾使用过的无配音标识。这里短期兼容这个值，避免
 # 已经手动调用过该分支的 API 用户升级后立即失效；WebUI 和新代码统一使用
 # 更明确的 `no-voice`。
@@ -400,6 +418,17 @@ def _ensure_kokoro_file(
             os.remove(temporary_path)
 
 
+def apply_kokoro_voice_gain(samples, kokoro_voice: str):
+    """Even out the loudness of rotating voices; the number of samples stays the same.
+
+    Without KOKORO_VOICE_ROTATION=1 the audio is returned unchanged.
+    """
+    gain_db = VOICE_GAIN_DB.get(kokoro_voice, 0.0)
+    if not gain_db or os.environ.get("KOKORO_VOICE_ROTATION", "").strip() != "1":
+        return samples
+    return (samples * 10 ** (gain_db / 20)).clip(-1.0, 1.0)
+
+
 def kokoro_tts(
     text: str,
     voice_name: str,
@@ -473,7 +502,7 @@ def kokoro_tts(
                 cursor += len(samples)
                 sentence_timings.append((sentence_texts[index], start, cursor / sample_rate))
                 joined.append(samples)
-            audio_samples = np.concatenate(joined)
+            audio_samples = apply_kokoro_voice_gain(np.concatenate(joined), kokoro_voice)
 
             ensure_file_path_exists(voice_file)
             wav_file = f"{voice_file}.kokoro.wav"
