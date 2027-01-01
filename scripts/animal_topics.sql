@@ -14,7 +14,7 @@ INSERT INTO "meta" VALUES('legacy_migrated','1');
 INSERT INTO "meta" VALUES('living_min_sitelinks','20');
 INSERT INTO "meta" VALUES('living_offset','2621');
 INSERT INTO "meta" VALUES('name_fix_v1','1');
-INSERT INTO "meta" VALUES('publish_slots_taken','2027-01-01T12:30:00Z,2027-01-01T18:00:00Z');
+INSERT INTO "meta" VALUES('publish_slots_taken','2027-01-01T12:30:00Z,2027-01-01T18:00:00Z,2027-01-02T12:30:00Z');
 INSERT INTO "meta" VALUES('text_refresh_v1','1');
 INSERT INTO "meta" VALUES('wishlist_unresolved','[]');
 INSERT INTO "groups" VALUES(1,'Mammal','class');
@@ -2755,7 +2755,7 @@ Timeline of troodontid research
 
 
 == External links ==
-Skull of IGM 100/1 at Digimorph','["bird skeleton", "dinosaur fossil"]',NULL,'done',1,'active',NULL,0,NULL,'2026-11-25T03:32:10.224166+00:00','wikidata_extinct');
+Skull of IGM 100/1 at Digimorph','["bird skeleton", "dinosaur fossil"]',NULL,'done',1,'active',NULL,1,'2027-01-01T10:40:33.032635+00:00','2026-11-25T03:32:10.224166+00:00','wikidata_extinct');
 INSERT INTO "species" VALUES(1139,'Q631645','Equus hydruntinus','European wild ass','European wild ass',1,21,3189,3.50379068305718099e+00,1.0,'The European wild ass (Equus hydruntinus or Equus hemionus hydruntinus) or hydruntine is an extinct equine from the Middle Pleistocene to Late Holocene of Europe and West Asia, and possibly North Africa. It is a member of the subgenus Asinus, and closely related to the living Asiatic wild ass. The specific epithet, hydruntinus, means from Otranto (Hydruntum in Latin).
 
 == Description ==
@@ -42228,6 +42228,7 @@ INSERT INTO "facts" VALUES(114,381,'The male jack snipe performs an aerial court
 INSERT INTO "facts" VALUES(115,1239,'Mealworms can degrade plastic waste and polystyrene, turning waste into biomass.','plastic degradation ability','2026-12-30T19:51:46.231838+00:00');
 INSERT INTO "facts" VALUES(116,545,'Ferrets use anal‑gland secretions to recognize individuals and determine sex.','anal gland identification','2026-12-31T18:03:51.928178+00:00');
 INSERT INTO "facts" VALUES(117,99,'Komodo dragons can sprint up to 20 km/h (12 mph) in short bursts.','short sprint speed','2026-12-31T21:38:27.847575+00:00');
+INSERT INTO "facts" VALUES(118,1138,'Zanabazar junior possessed a nearly complete skull and braincase, giving paleontologists rare insight into its sensory capabilities.','complete skull braincase','2027-01-01T10:40:33.032635+00:00');
 INSERT INTO "facts" VALUES(12,191,'Swans that signal with head bobs convince their flock to follow 61% of the time, versus 35% for non‑signaling birds.','signaling success rate','2026-11-14T15:07:46.052169+00:00');
 INSERT INTO "facts" VALUES(13,274,'The Colorado potato beetle is a major pest that can devastate potato crops.','major potato pest','2026-11-14T16:43:34.481689+00:00');
 INSERT INTO "facts" VALUES(14,286,'Anaeroplasma bacteria in the Iberian lynx''s gut help digest rabbit prey and may break down plant material from the rabbits'' stomachs.','gut bacteria digestion aid','2026-11-15T07:07:56.570359+00:00');
@@ -42490,6 +42491,7 @@ INSERT INTO "topics" VALUES(245,381,114,'How the Jack Snipe''s Courtship Sounds 
 INSERT INTO "topics" VALUES(246,1239,115,'How Mealworms Turn Plastic Waste Into Food','how mealworms turn plastic waste into food','reserved',0,0,'52827422246','2026-12-30T19:51:46.231838+00:00','2026-12-30T19:51:46.231838+00:00');
 INSERT INTO "topics" VALUES(247,545,116,'How Ferrets Identify Each Other With Scent Glands','how ferrets identify each other with scent glands','reserved',0,0,'53013447148','2026-12-31T18:03:51.928178+00:00','2026-12-31T18:03:51.928178+00:00');
 INSERT INTO "topics" VALUES(248,99,117,'Why the Komodo Dragon Can Sprint at 20 km/h','why the komodo dragon can sprint at 20 km h','reserved',0,0,'53041485195','2026-12-31T21:38:27.847575+00:00','2026-12-31T21:38:27.847575+00:00');
+INSERT INTO "topics" VALUES(249,1138,118,'How the Ancient Zanabazar Junior Reveals Dinosaur Senses','how the ancient zanabazar junior reveals dinosaur senses','reserved',0,0,'53126891680','2027-01-01T10:40:33.032635+00:00','2027-01-01T10:40:33.032635+00:00');
 INSERT INTO "topics" VALUES(25,NULL,NULL,'The jellyfish that is biologically immortal','the jellyfish that is biologically immortal','published',0,1,NULL,'2026-09-23T11:57:23.520652+00:00','2026-09-23T11:57:23.520652+00:00');
 INSERT INTO "topics" VALUES(26,NULL,NULL,'The snail that can sleep for three years','the snail that can sleep for three years','published',0,1,NULL,'2026-09-23T16:25:07.049120+00:00','2026-09-23T16:25:07.049120+00:00');
 INSERT INTO "topics" VALUES(27,NULL,NULL,'The chimp that beats humans at memory games','the chimp that beats humans at memory games','published',0,1,NULL,'2026-09-23T21:17:09.006650+00:00','2026-09-23T21:17:09.006650+00:00');
@@ -42572,7 +42574,7 @@ INSERT INTO "topics" VALUES(96,NULL,NULL,'Glowing Dragonfish: How Its Light Lure
 INSERT INTO "topics" VALUES(97,NULL,NULL,'Mossy Frog''s Toxic Skin: Nature''s Deadliest Defense','mossy frog s toxic skin nature s deadliest defense','published',0,1,NULL,'2026-10-18T09:51:26.748306+00:00','2026-10-18T09:51:26.748306+00:00');
 INSERT INTO "topics" VALUES(98,NULL,NULL,'How Gharial''s Needle‑Sharp Snout Slices Fish Instantly','how gharial s needle sharp snout slices fish instantly','published',0,1,NULL,'2026-10-18T14:07:52.138398+00:00','2026-10-18T14:07:52.138398+00:00');
 INSERT INTO "topics" VALUES(99,NULL,NULL,'Cheetah''s Secret Sprint Boost: How It Hits 70 MPH','cheetah s secret sprint boost how it hits 70 mph','published',0,1,NULL,'2026-10-18T18:16:00.393218+00:00','2026-10-18T18:16:00.393218+00:00');
-INSERT INTO "sqlite_sequence" VALUES('facts',117);
+INSERT INTO "sqlite_sequence" VALUES('facts',118);
 INSERT INTO "sqlite_sequence" VALUES('groups',18);
 INSERT INTO "sqlite_sequence" VALUES('species',2040);
-INSERT INTO "sqlite_sequence" VALUES('topics',248);
+INSERT INTO "sqlite_sequence" VALUES('topics',249);
