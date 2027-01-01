@@ -14,7 +14,7 @@ INSERT INTO "meta" VALUES('legacy_migrated','1');
 INSERT INTO "meta" VALUES('living_min_sitelinks','20');
 INSERT INTO "meta" VALUES('living_offset','2621');
 INSERT INTO "meta" VALUES('name_fix_v1','1');
-INSERT INTO "meta" VALUES('publish_slots_taken','2027-01-01T12:30:00Z,2027-01-01T18:00:00Z,2027-01-02T12:30:00Z');
+INSERT INTO "meta" VALUES('publish_slots_taken','2027-01-02T12:30:00Z');
 INSERT INTO "meta" VALUES('text_refresh_v1','1');
 INSERT INTO "meta" VALUES('wishlist_unresolved','[]');
 INSERT INTO "groups" VALUES(1,'Mammal','class');
@@ -19220,7 +19220,7 @@ Carcinus maenas has a carapace up to 60 mm (2.4 in) long and 90 mm (3.5 in) wide
 The colour of C. maenas varies greatly, from green to brown, grey, or red. This variation has a genetic component, but is largely due to local
 
 == Ecology ==
-Carcinus maenas can live in all types of protected and semiprotected marine and estuarine habitats, including those with mud, sand, or rock substrates, submerged aquatic vegetation, and emergent marsh, although soft bottoms are preferred. Adult specimens of C. maenas are euryhaline, meaning they can tolerate a wide range in salinity (from 4 to 52 ‰), and survive in temperatures of 0 to 30 °C (32 to 86 °F). The wide salinity range allows C. maenas to survive in the lower salinities found in estuaries, and the wide temperature range allows it to survive in extremely cold climates beneath the ice in winter. Early life stages are more constrained in their tolerances; for example, larvae survive from hatch to metamorphosis to megalopa at temperatures between 12 and 27 °C. A molecular biological study using the COI gene found genetic differentiation between the North Sea and the Bay of Biscay,','["Common shore crab", "green shore crab"]',NULL,'done',1,'active',NULL,0,NULL,'2026-12-11T10:11:40.987550+00:00','wikidata_living');
+Carcinus maenas can live in all types of protected and semiprotected marine and estuarine habitats, including those with mud, sand, or rock substrates, submerged aquatic vegetation, and emergent marsh, although soft bottoms are preferred. Adult specimens of C. maenas are euryhaline, meaning they can tolerate a wide range in salinity (from 4 to 52 ‰), and survive in temperatures of 0 to 30 °C (32 to 86 °F). The wide salinity range allows C. maenas to survive in the lower salinities found in estuaries, and the wide temperature range allows it to survive in extremely cold climates beneath the ice in winter. Early life stages are more constrained in their tolerances; for example, larvae survive from hatch to metamorphosis to megalopa at temperatures between 12 and 27 °C. A molecular biological study using the COI gene found genetic differentiation between the North Sea and the Bay of Biscay,','["Common shore crab", "green shore crab"]',NULL,'done',1,'active',NULL,1,'2027-01-01T18:27:59.354068+00:00','2026-12-11T10:11:40.987550+00:00','wikidata_living');
 INSERT INTO "species" VALUES(2015,'Q28106764','Spatula cyanoptera','Cinnamon teal','Cinnamon teal',0,42,3666,3.56431090996060273e+00,1.0,'The cinnamon teal (Spatula cyanoptera) is a species of duck found in western North and South America. It is a small dabbling duck, with bright reddish plumage on the male and duller brown plumage on the female. It lives in marshes and ponds, and feeds mostly on plants.
 
 
@@ -42229,6 +42229,7 @@ INSERT INTO "facts" VALUES(115,1239,'Mealworms can degrade plastic waste and pol
 INSERT INTO "facts" VALUES(116,545,'Ferrets use anal‑gland secretions to recognize individuals and determine sex.','anal gland identification','2026-12-31T18:03:51.928178+00:00');
 INSERT INTO "facts" VALUES(117,99,'Komodo dragons can sprint up to 20 km/h (12 mph) in short bursts.','short sprint speed','2026-12-31T21:38:27.847575+00:00');
 INSERT INTO "facts" VALUES(118,1138,'Zanabazar junior possessed a nearly complete skull and braincase, giving paleontologists rare insight into its sensory capabilities.','complete skull braincase','2027-01-01T10:40:33.032635+00:00');
+INSERT INTO "facts" VALUES(119,2014,'The crab can hitchhike on ships’ hulls, sea planes, and packing materials, enabling rapid global dispersal.','human‑assisted dispersal','2027-01-01T18:27:59.354068+00:00');
 INSERT INTO "facts" VALUES(12,191,'Swans that signal with head bobs convince their flock to follow 61% of the time, versus 35% for non‑signaling birds.','signaling success rate','2026-11-14T15:07:46.052169+00:00');
 INSERT INTO "facts" VALUES(13,274,'The Colorado potato beetle is a major pest that can devastate potato crops.','major potato pest','2026-11-14T16:43:34.481689+00:00');
 INSERT INTO "facts" VALUES(14,286,'Anaeroplasma bacteria in the Iberian lynx''s gut help digest rabbit prey and may break down plant material from the rabbits'' stomachs.','gut bacteria digestion aid','2026-11-15T07:07:56.570359+00:00');
@@ -42493,6 +42494,7 @@ INSERT INTO "topics" VALUES(247,545,116,'How Ferrets Identify Each Other With Sc
 INSERT INTO "topics" VALUES(248,99,117,'Why the Komodo Dragon Can Sprint at 20 km/h','why the komodo dragon can sprint at 20 km h','reserved',0,0,'53041485195','2026-12-31T21:38:27.847575+00:00','2026-12-31T21:38:27.847575+00:00');
 INSERT INTO "topics" VALUES(249,1138,118,'How the Ancient Zanabazar Junior Reveals Dinosaur Senses','how the ancient zanabazar junior reveals dinosaur senses','reserved',0,0,'53126891680','2027-01-01T10:40:33.032635+00:00','2027-01-01T10:40:33.032635+00:00');
 INSERT INTO "topics" VALUES(25,NULL,NULL,'The jellyfish that is biologically immortal','the jellyfish that is biologically immortal','published',0,1,NULL,'2026-09-23T11:57:23.520652+00:00','2026-09-23T11:57:23.520652+00:00');
+INSERT INTO "topics" VALUES(250,2014,119,'Why the Common Shore Crab Travels the World on Ships','why the common shore crab travels the world on ships','reserved',0,0,'53180527123','2027-01-01T18:27:59.354068+00:00','2027-01-01T18:27:59.354068+00:00');
 INSERT INTO "topics" VALUES(26,NULL,NULL,'The snail that can sleep for three years','the snail that can sleep for three years','published',0,1,NULL,'2026-09-23T16:25:07.049120+00:00','2026-09-23T16:25:07.049120+00:00');
 INSERT INTO "topics" VALUES(27,NULL,NULL,'The chimp that beats humans at memory games','the chimp that beats humans at memory games','published',0,1,NULL,'2026-09-23T21:17:09.006650+00:00','2026-09-23T21:17:09.006650+00:00');
 INSERT INTO "topics" VALUES(28,NULL,NULL,'The orca who carried her dead calf for weeks','the orca who carried her dead calf for weeks','published',0,1,NULL,'2026-09-24T03:51:37.786189+00:00','2026-09-24T03:51:37.786189+00:00');
@@ -42574,7 +42576,7 @@ INSERT INTO "topics" VALUES(96,NULL,NULL,'Glowing Dragonfish: How Its Light Lure
 INSERT INTO "topics" VALUES(97,NULL,NULL,'Mossy Frog''s Toxic Skin: Nature''s Deadliest Defense','mossy frog s toxic skin nature s deadliest defense','published',0,1,NULL,'2026-10-18T09:51:26.748306+00:00','2026-10-18T09:51:26.748306+00:00');
 INSERT INTO "topics" VALUES(98,NULL,NULL,'How Gharial''s Needle‑Sharp Snout Slices Fish Instantly','how gharial s needle sharp snout slices fish instantly','published',0,1,NULL,'2026-10-18T14:07:52.138398+00:00','2026-10-18T14:07:52.138398+00:00');
 INSERT INTO "topics" VALUES(99,NULL,NULL,'Cheetah''s Secret Sprint Boost: How It Hits 70 MPH','cheetah s secret sprint boost how it hits 70 mph','published',0,1,NULL,'2026-10-18T18:16:00.393218+00:00','2026-10-18T18:16:00.393218+00:00');
-INSERT INTO "sqlite_sequence" VALUES('facts',118);
+INSERT INTO "sqlite_sequence" VALUES('facts',119);
 INSERT INTO "sqlite_sequence" VALUES('groups',18);
 INSERT INTO "sqlite_sequence" VALUES('species',2040);
-INSERT INTO "sqlite_sequence" VALUES('topics',249);
+INSERT INTO "sqlite_sequence" VALUES('topics',250);
